@@ -1,10 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { config } from "./config.js";
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
 
 const {
     symbols: SYMBOLS,
@@ -45,7 +41,7 @@ function normalizeYahooPriceData(result) {
 }
 
 async function fetchPricesYahoo() {
-    const outputDir = path.resolve(__dirname, "../output");
+    const outputDir = config.files.pricesSingleOutputDir;
     await fs.mkdir(outputDir, { recursive: true });
 
     const allData = {};
@@ -108,10 +104,7 @@ async function fetchPricesYahoo() {
         data: allData,
     };
 
-    const combinedFilePath = path.join(
-        outputDir,
-        `prices_${SOURCE}_${RANGE}_${INTERVAL}.json`,
-    );
+    const combinedFilePath = config.files.pricesCombinedOutput;
 
     await fs.writeFile(
         combinedFilePath,

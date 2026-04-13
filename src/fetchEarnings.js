@@ -1,13 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
-import { fileURLToPath } from "node:url";
 import "dotenv/config";
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-
-const OUTPUT_DIR = path.resolve(__dirname, "../output");
+import { config } from "./config.js";
 
 function buildEarningsUrl({ from, to }) {
     const apiKey = process.env.FMP_API_KEY;
@@ -57,22 +52,16 @@ async function fetchEarnings({ from, to, symbols = [] }) {
     return filtered;
 }
 
-async function saveJson(filename, payload) {
-    await fs.mkdir(OUTPUT_DIR, { recursive: true });
+async function saveJson(filePath, payload) {
+    await fs.mkdir(path.dirname(filePath), { recursive: true });
+    await fs.writeFile(filePath, JSON.stringify(payload, null, 2), "utf-8");
 
-    const fullPath = path.join(OUTPUT_DIR, filename);
-    await fs.writeFile(fullPath, JSON.stringify(payload, null, 2), "utf-8");
-
-    return fullPath;
+    return filePath;
 }
 
 async function main() {
     try {
-        const from = "2025-10-01";
-        const to = "2025-10-31";
-
-        // bewusst klein halten für den ersten Test
-        const symbols = ["BKSY", "TALK", "ONDS", "EVGO"];
+        const { from, to, symbols, provider } = config.earnings;
 
         const earnings = await fetchEarnings({ from, to, symbols });
 
@@ -80,7 +69,7 @@ async function main() {
 
         const result = {
             meta: {
-                provider: "Financial Modeling Prep",
+                provider,
                 from,
                 to,
                 symbols,
@@ -90,7 +79,7 @@ async function main() {
             data: earnings,
         };
 
-        const filePath = await saveJson("earnings-test.json", result);
+        const filePath = await saveJson(config.files.earningsOutput, result);
 
         console.log(`Saved file: ${filePath}`);
     } catch (error) {

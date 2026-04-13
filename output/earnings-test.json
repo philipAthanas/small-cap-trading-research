@@ -1,0 +1,16 @@
+{
+    "data": [
+        {
+            "symbol": "MSFT",
+            "earningsDate": "2026-01-29"
+        },
+        {
+            "symbol": "NVDA",
+            "earningsDate": "2026-02-26"
+        },
+        {
+            "symbol": "AAPL",
+            "earningsDate": "2026-01-30"
+        }
+    ]
+}

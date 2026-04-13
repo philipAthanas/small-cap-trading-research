@@ -1,6 +1,34 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+const OUTPUT_DIR = path.resolve(__dirname, "../output");
+
 export const config = {
+    source: "yahoo",
     symbols: ["AAPL", "MSFT", "NVDA"],
     range: "2y",
     interval: "1d",
-    source: "yahoo",
+
+    earnings: {
+        from: "2025-10-01",
+        to: "2025-10-31",
+        symbols: ["BKSY", "TALK", "ONDS", "EVGO"],
+        provider: "Financial Modeling Prep",
+    },
+
+    files: {
+        earningsInput: path.join(OUTPUT_DIR, "earnings-test.json"),
+        pricesInput: path.join(OUTPUT_DIR, "prices_yahoo_2y_1d.json"),
+        datasetJsonOutput: path.join(OUTPUT_DIR, "import_raw_trades.json"),
+        datasetCsvOutput: path.join(OUTPUT_DIR, "import_raw_trades.csv"),
+        pricesSingleOutputDir: OUTPUT_DIR,
+        // pricesCombinedOutput: path.join(OUTPUT_DIR, "prices_yahoo_2y_1d.json"),
+        // earningsOutput: path.join(OUTPUT_DIR, "earnings-test.json"),
+    },
+
+    windows: [-20, -10, -5, -1, 0, 1, 5, 10, 20],
+    returnWindows: [-20, -10, -5, -1, 1, 5, 10, 20],
 };
