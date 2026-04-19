@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "createdAt": "2026-04-19T20:13:34.059Z",
+    "source": "fetchScreeningData.js",
+    "rowCount": 4,
+    "tickers": [
+      "TALK",
+      "EVGO",
+      "ONDS",
+      "BKSY"
+    ]
+  },
+  "data": [
+    {
+      "screeningId": "TALK_2025-12-31_2026-04-19T20-13-31Z",
+      "ticker": "TALK",
+      "company": "Talkspace, Inc.",
+      "earningsDate": "2025-12-31",
+      "marketCap": 865453680,
+      "price": 5.18,
+      "revenueGrowthYoY": 0.060911739445277106,
+      "avgDailyDollarVolume": null,
+      "priceFloorPass": null,
+      "liquidityPass": null,
+      "universePass": null,
+      "filterReason": null,
+      "dataSource": "FMP",
+      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "coverageQualityFlag": "OK"
+    },
+    {
+      "screeningId": "EVGO_2025-12-31_2026-04-19T20-13-31Z",
+      "ticker": "EVGO",
+      "company": "EVgo, Inc.",
+      "earningsDate": "2025-12-31",
+      "marketCap": 693011840,
+      "price": 2.21,
+      "revenueGrowthYoY": 0.28354586723583136,
+      "avgDailyDollarVolume": null,
+      "priceFloorPass": null,
+      "liquidityPass": null,
+      "universePass": null,
+      "filterReason": null,
+      "dataSource": "FMP",
+      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "coverageQualityFlag": "OK"
+    },
+    {
+      "screeningId": "ONDS_2025-12-31_2026-04-19T20-13-31Z",
+      "ticker": "ONDS",
+      "company": "Ondas Holdings Inc.",
+      "earningsDate": "2025-12-31",
+      "marketCap": 4671330000,
+      "price": 10,
+      "revenueGrowthYoY": 1.9817979444085199,
+      "avgDailyDollarVolume": null,
+      "priceFloorPass": null,
+      "liquidityPass": null,
+      "universePass": null,
+      "filterReason": null,
+      "dataSource": "FMP",
+      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "coverageQualityFlag": "OK"
+    },
+    {
+      "screeningId": "BKSY_2025-12-31_2026-04-19T20-13-31Z",
+      "ticker": "BKSY",
+      "company": "BlackSky Technology Inc.",
+      "earningsDate": "2025-12-31",
+      "marketCap": 1389894636,
+      "price": 37.57,
+      "revenueGrowthYoY": 0.7949841981853399,
+      "avgDailyDollarVolume": null,
+      "priceFloorPass": null,
+      "liquidityPass": null,
+      "universePass": null,
+      "filterReason": null,
+      "dataSource": "FMP",
+      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "coverageQualityFlag": "OK"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+/**
+ * fetchScreeningData.js
+ *
+ * Zweck:
+ * - lädt die externen Rohdaten für Import_Raw_Screening
+ * - bereitet den technischen Screening-Export in JSON und CSV vor
+ * - nutzt dafür die aktuell konfigurierte Fundamentals- und Marktdatenquelle
+ */
+
+import "dotenv/config";
+import fs from "node:fs/promises";
+import path from "node:path";
+import { config } from "../config.js";
+import { toIsoDate, createScreeningId } from "./utils/screeningUtils.js";
+
+/**
+ * Test-/Startuniversum für I14.
+ * Später wird diese Liste durch einen echten Screening-Input ersetzt.
+ */
+const SCREENING_TICKERS = ["TALK", "EVGO", "ONDS", "BKSY"];
+
+/**
+ * Liest den aktuell verwendeten FMP API Key.
+ * Für I14 nutzen wir FMP als Fundamentals-Quelle für
+ * Company, Market Cap und Revenue Growth YoY.
+ */
+const FMP_API_KEY = process.env.FMP_API_KEY;
+
+if (!FMP_API_KEY) {
+    console.error("Fehler: FMP_API_KEY fehlt in den Umgebungsvariablen.");
+    process.exit(1);
+}
+
+/**
+ * Baut eine FMP-URL aus Endpoint und Query-Parametern.
+ */
+function buildUrl(endpoint, params = {}) {
+    const url = new URL(`https://financialmodelingprep.com${endpoint}`);
+
+    Object.entries({
+        ...params,
+        apikey: FMP_API_KEY,
+    }).forEach(([key, value]) => {
+        if (value !== undefined && value !== null && value !== "") {
+            url.searchParams.set(key, value);
+        }
+    });
+
+    return url.toString();
+}
+
+/**
+ * Holt JSON von einer URL und bricht bei HTTP-Fehlern sauber ab.
+ */
+async function fetchJson(url) {
+    const response = await fetch(url);
+
+    if (!response.ok) {
+        throw new Error(`HTTP ${response.status} für ${url}`);
+    }
+
+    return response.json();
+}
+
+/**
+ * Lädt die externen Screening-Rohfelder für einen Ticker.
+ * Für I14 holen wir hier nur:
+ * - Company
+ * - Market Cap
+ * - Revenue Growth YoY
+ * - zusätzlich Price als Rohwert
+ */
+async function fetchScreeningRawFields(ticker, fetchedAt) {
+    const profileUrl = buildUrl("/stable/profile", { symbol: ticker });
+    const growthUrl = buildUrl("/stable/income-statement-growth", {
+        symbol: ticker,
+        period: "quarter",
+    });
+
+    const profileData = await fetchJson(profileUrl);
+    const growthData = await fetchJson(growthUrl);
+
+    const profile = Array.isArray(profileData)
+        ? profileData[0] ?? null
+        : profileData;
+    const growth = Array.isArray(growthData)
+        ? growthData[0] ?? null
+        : growthData;
+
+    return {
+        screeningId: createScreeningId(ticker, growth?.date, fetchedAt),
+        ticker,
+        company: profile?.companyName ?? null,
+        earningsDate: toIsoDate(growth?.date),
+        marketCap: profile?.marketCap ?? null,
+        price: profile?.price ?? null,
+        revenueGrowthYoY: growth?.growthRevenue ?? null,
+
+        avgDailyDollarVolume: null,
+        priceFloorPass: null,
+        liquidityPass: null,
+        universePass: null,
+        filterReason: null,
+
+        dataSource: "FMP",
+        fetchedAt,
+        coverageQualityFlag:
+            profile?.companyName &&
+            profile?.marketCap !== null &&
+            profile?.price !== null &&
+            growth?.growthRevenue !== null
+                ? "OK"
+                : "CHECK",
+    };
+}
+
+/**
+ * Lädt die Rohfelder für alle Testticker.
+ */
+async function fetchAllScreeningRawFields() {
+    const results = [];
+
+    const fetchedAt = new Date().toISOString();
+
+    for (const ticker of SCREENING_TICKERS) {
+        try {
+            console.log(`Lade Screening-Rohdaten für ${ticker} ...`);
+
+            const row = await fetchScreeningRawFields(ticker, fetchedAt);
+            results.push(row);
+        } catch (error) {
+            results.push({
+                ticker,
+                error: error.message,
+            });
+        }
+    }
+
+    return results;
+}
+
+/**
+ * Speichert JSON-Dateien.
+ */
+async function saveJson(filePath, payload) {
+    await fs.mkdir(path.dirname(filePath), { recursive: true });
+    await fs.writeFile(filePath, JSON.stringify(payload, null, 2), "utf-8");
+}
+
+/**
+ * Hauptlauf für I14:
+ * - lädt Rohfelder für die Testticker
+ * - speichert das Ergebnis als erste technische Screening-Rohdatei
+ */
+async function main() {
+    try {
+        const data = await fetchAllScreeningRawFields();
+
+        const payload = {
+            meta: {
+                createdAt: new Date().toISOString(),
+                source: "fetchScreeningData.js",
+                rowCount: data.length,
+                tickers: SCREENING_TICKERS,
+            },
+            data,
+        };
+
+        const outputPath = path.join(
+            path.resolve(process.cwd(), "output"),
+            "import_raw_screening_test.json",
+        );
+
+        await saveJson(outputPath, payload);
+
+        console.log(`Saved screening test JSON: ${outputPath}`);
+        console.log(JSON.stringify(data, null, 2));
+    } catch (error) {
+        console.error("fetchScreeningData failed:");
+        console.error(error);
+        process.exit(1);
+    }
+}
+
+main();
