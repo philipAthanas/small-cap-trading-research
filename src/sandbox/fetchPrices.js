@@ -1,3 +1,12 @@
+/**
+ * fetchPrices.js
+ *
+ * Zweck:
+ * - kleiner EODHD-Test für historische Preisdaten
+ * - dient nur zum Prüfen eines alternativen Datenanbieters
+ * - ist aktuell kein produktiver Bestandteil der Projekt-Pipeline
+ */
+
 import "dotenv/config";
 
 async function fetchPrices() {

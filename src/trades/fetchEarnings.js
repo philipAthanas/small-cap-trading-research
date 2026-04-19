@@ -1,8 +1,21 @@
+/**
+ * fetchEarnings.js
+ *
+ * Zweck:
+ * - lädt Earnings-Kalenderdaten für die aktuelle Trades-/Event-Pipeline
+ * - speichert die Rohdaten als JSON für die weitere Verarbeitung
+ * - nutzt aktuell den konfigurierten Anbieter für Earnings-Daten
+ *
+ * Hinweis:
+ * - die Datei gehört fachlich zur Trades-Pipeline
+ * - die zugrunde liegende Provider-Logik soll langfristig austauschbar bleiben
+ */
+
 import fs from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
 import "dotenv/config";
-import { config } from "./config.js";
+import { config } from "../config.js";
 
 function buildEarningsUrl({ from, to }) {
     const apiKey = process.env.FMP_API_KEY;

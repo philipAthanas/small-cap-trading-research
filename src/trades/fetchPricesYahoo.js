@@ -1,6 +1,19 @@
+/**
+ * fetchPricesYahoo.js
+ *
+ * Zweck:
+ * - lädt historische Preisdaten über den aktuell verwendeten Yahoo-Adapter
+ * - normalisiert die Yahoo-Antwort in das interne Preisformat des Projekts
+ * - dient als provider-spezifische Quelle innerhalb der Trades-Pipeline
+ *
+ * Hinweis:
+ * - die übergeordnete Preislogik des Projekts soll generisch bleiben
+ * - ein Anbieterwechsel soll später nicht die Pipeline-Logik, sondern nur den Adapter betreffen
+ */
+
 import fs from "node:fs/promises";
 import path from "node:path";
-import { config } from "./config.js";
+import { config } from "../config.js";
 
 const {
     symbols: SYMBOLS,

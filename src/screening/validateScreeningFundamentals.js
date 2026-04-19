@@ -1,21 +1,33 @@
+/**
+ * validateScreeningFundamentals.js
+ *
+ * Zweck:
+ * - validiert für eine kleine Testmenge von Tickern,
+ *   ob die aktuell konfigurierte Fundamentals-Quelle
+ *   die Screening-KPI Company, Market Cap und Growth-Daten
+ *   in brauchbarer Form liefert
+ * - dient nur der technischen Prüfung für I12
+ * - ist noch kein produktiver Pipeline-Baustein
+ */
+
 import "dotenv/config";
-import fs from "fs";
-import path from "path";
 
 const TICKERS = ["TALK", "EVGO", "ONDS", "BKSY"];
-const FMP_API_KEY = process.env.FMP_API_KEY;
 
-if (!FMP_API_KEY) {
-    console.error("Fehler: FMP_API_KEY fehlt in den Umgebungsvariablen.");
+const API_KEY = process.env.FMP_API_KEY;
+const API_BASE_URL = "https://financialmodelingprep.com";
+
+if (!API_KEY) {
+    console.error("Fehler: API_KEY fehlt in den Umgebungsvariablen.");
     process.exit(1);
 }
 
 function buildUrl(endpoint, params = {}) {
-    const url = new URL(`https://financialmodelingprep.com${endpoint}`);
+    const url = new URL(`${API_BASE_URL}${endpoint}`);
 
     Object.entries({
         ...params,
-        apikey: FMP_API_KEY,
+        apikey: API_KEY,
     }).forEach(([key, value]) => {
         if (value !== undefined && value !== null && value !== "") {
             url.searchParams.set(key, value);
@@ -37,7 +49,10 @@ async function fetchJson(url) {
 
 async function validateTicker(ticker) {
     const profileUrl = buildUrl(`/stable/profile`, { symbol: ticker });
-    const growthUrl = buildUrl(`/stable/financial-growth`, { symbol: ticker });
+    const growthUrl = buildUrl(`/stable/income-statement-growth`, {
+        symbol: ticker,
+        period: "quarter",
+    });
 
     console.log(`Prüfe ${ticker} ...`);
 
@@ -56,8 +71,9 @@ async function validateTicker(ticker) {
         company: profile?.companyName ?? null,
         marketCap: profile?.marketCap ?? null,
         price: profile?.price ?? null,
-        growthRawKeys: growth ? Object.keys(growth) : [],
-        growthRawPreview: growth,
+        revenueGrowthYoY: growth?.growthRevenue ?? null,
+        growthPeriod: growth?.period ?? null,
+        growthDate: growth?.date ?? null,
     };
 }
 

@@ -1,3 +1,12 @@
+/**
+ * calcReturns.js
+ *
+ * Zweck:
+ * - kleiner Test zur Berechnung einfacher Forward-Returns auf Basis einer Preisdatei
+ * - dient nur zum Prüfen der Return-Logik an Beispieldaten
+ * - ist aktuell kein produktiver Bestandteil der Projekt-Pipeline
+ */
+
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
