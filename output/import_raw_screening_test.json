@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-04-19T20:13:34.059Z",
+    "createdAt": "2026-04-19T20:16:06.328Z",
     "source": "fetchScreeningData.js",
     "rowCount": 4,
     "tickers": [
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "screeningId": "TALK_2025-12-31_2026-04-19T20-13-31Z",
+      "screeningId": "TALK_2025-12-31_2026-04-19T20-16-03Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
       "earningsDate": "2025-12-31",
@@ -20,16 +20,16 @@
       "price": 5.18,
       "revenueGrowthYoY": 0.060911739445277106,
       "avgDailyDollarVolume": null,
-      "priceFloorPass": null,
+      "priceFloorPass": true,
       "liquidityPass": null,
       "universePass": null,
       "filterReason": null,
       "dataSource": "FMP",
-      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "fetchedAt": "2026-04-19T20:16:03.740Z",
       "coverageQualityFlag": "OK"
     },
     {
-      "screeningId": "EVGO_2025-12-31_2026-04-19T20-13-31Z",
+      "screeningId": "EVGO_2025-12-31_2026-04-19T20-16-03Z",
       "ticker": "EVGO",
       "company": "EVgo, Inc.",
       "earningsDate": "2025-12-31",
@@ -37,16 +37,16 @@
       "price": 2.21,
       "revenueGrowthYoY": 0.28354586723583136,
       "avgDailyDollarVolume": null,
-      "priceFloorPass": null,
+      "priceFloorPass": true,
       "liquidityPass": null,
       "universePass": null,
       "filterReason": null,
       "dataSource": "FMP",
-      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "fetchedAt": "2026-04-19T20:16:03.740Z",
       "coverageQualityFlag": "OK"
     },
     {
-      "screeningId": "ONDS_2025-12-31_2026-04-19T20-13-31Z",
+      "screeningId": "ONDS_2025-12-31_2026-04-19T20-16-03Z",
       "ticker": "ONDS",
       "company": "Ondas Holdings Inc.",
       "earningsDate": "2025-12-31",
@@ -54,16 +54,16 @@
       "price": 10,
       "revenueGrowthYoY": 1.9817979444085199,
       "avgDailyDollarVolume": null,
-      "priceFloorPass": null,
+      "priceFloorPass": true,
       "liquidityPass": null,
       "universePass": null,
       "filterReason": null,
       "dataSource": "FMP",
-      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "fetchedAt": "2026-04-19T20:16:03.740Z",
       "coverageQualityFlag": "OK"
     },
     {
-      "screeningId": "BKSY_2025-12-31_2026-04-19T20-13-31Z",
+      "screeningId": "BKSY_2025-12-31_2026-04-19T20-16-03Z",
       "ticker": "BKSY",
       "company": "BlackSky Technology Inc.",
       "earningsDate": "2025-12-31",
@@ -71,12 +71,12 @@
       "price": 37.57,
       "revenueGrowthYoY": 0.7949841981853399,
       "avgDailyDollarVolume": null,
-      "priceFloorPass": null,
+      "priceFloorPass": true,
       "liquidityPass": null,
       "universePass": null,
       "filterReason": null,
       "dataSource": "FMP",
-      "fetchedAt": "2026-04-19T20:13:31.616Z",
+      "fetchedAt": "2026-04-19T20:16:03.740Z",
       "coverageQualityFlag": "OK"
     }
   ]

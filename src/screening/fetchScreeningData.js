@@ -63,6 +63,18 @@ async function fetchJson(url) {
 }
 
 /**
+ * Prüft, ob ein Preis die definierte Mindestschwelle erfüllt.
+ * Für den aktuellen Stand nutzen wir 2 USD als einfache V1-Grenze.
+ */
+function calculatePriceFloorPass(price, minimumPrice = 2) {
+    if (typeof price !== "number") {
+        return null;
+    }
+
+    return price >= minimumPrice;
+}
+
+/**
  * Lädt die externen Screening-Rohfelder für einen Ticker.
  * Für I14 holen wir hier nur:
  * - Company
@@ -97,7 +109,7 @@ async function fetchScreeningRawFields(ticker, fetchedAt) {
         revenueGrowthYoY: growth?.growthRevenue ?? null,
 
         avgDailyDollarVolume: null,
-        priceFloorPass: null,
+        priceFloorPass: calculatePriceFloorPass(profile?.price),
         liquidityPass: null,
         universePass: null,
         filterReason: null,
