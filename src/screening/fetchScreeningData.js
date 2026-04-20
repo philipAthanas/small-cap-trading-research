@@ -65,13 +65,35 @@ async function fetchJson(url) {
 /**
  * Prüft, ob ein Preis die definierte Mindestschwelle erfüllt.
  * Für den aktuellen Stand nutzen wir 2 USD als einfache V1-Grenze.
+ * Wert kommt aus config.
  */
-function calculatePriceFloorPass(price, minimumPrice = 2) {
+function calculatePriceFloorPass(price) {
+    const minimumPrice = config.screening.minimumPrice;
+
     if (typeof price !== "number") {
         return null;
     }
 
     return price >= minimumPrice;
+}
+
+function calculateLiquidityPass(avgDailyDollarVolume) {
+    const minimumAvgDailyDollarVolume =
+        config.screening.minimumAvgDailyDollarVolume;
+
+    if (typeof avgDailyDollarVolume !== "number") {
+        return null;
+    }
+
+    return avgDailyDollarVolume >= minimumAvgDailyDollarVolume;
+}
+
+function calculateUniversePass(priceFloorPass, liquidityPass) {
+    if (priceFloorPass === null || liquidityPass === null) {
+        return null;
+    }
+
+    return priceFloorPass === true && liquidityPass === true;
 }
 
 /**
@@ -100,19 +122,40 @@ async function fetchScreeningRawFields(ticker, fetchedAt) {
         : growthData;
 
     return {
-        screeningId: createScreeningId(ticker, growth?.date, fetchedAt),
+        screeningId: createScreeningId(ticker, null, fetchedAt),
         ticker,
         company: profile?.companyName ?? null,
-        earningsDate: toIsoDate(growth?.date),
+        earningsDate: null,
         marketCap: profile?.marketCap ?? null,
         price: profile?.price ?? null,
+        averageVolume: profile?.averageVolume ?? null,
         revenueGrowthYoY: growth?.growthRevenue ?? null,
 
-        avgDailyDollarVolume: null,
+        avgDailyDollarVolume:
+            typeof profile?.price === "number" &&
+            typeof profile?.averageVolume === "number"
+                ? profile.price * profile.averageVolume
+                : null,
         priceFloorPass: calculatePriceFloorPass(profile?.price),
-        liquidityPass: null,
-        universePass: null,
-        filterReason: null,
+        liquidityPass: calculateLiquidityPass(
+            typeof profile?.price === "number" &&
+                typeof profile?.averageVolume === "number"
+                ? profile.price * profile.averageVolume
+                : null,
+        ),
+        universePass: calculateUniversePass(
+            calculatePriceFloorPass(profile?.price),
+            calculateLiquidityPass(
+                typeof profile?.price === "number" &&
+                    typeof profile?.averageVolume === "number"
+                    ? profile.price * profile.averageVolume
+                    : null,
+            ),
+        ),
+        filterReason:
+            calculatePriceFloorPass(profile?.price) === false
+                ? "price_below_floor"
+                : null,
 
         dataSource: "FMP",
         fetchedAt,

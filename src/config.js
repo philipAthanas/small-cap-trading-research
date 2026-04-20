@@ -29,6 +29,11 @@ export const config = {
         // earningsOutput: path.join(OUTPUT_DIR, "earnings-test.json"),
     },
 
+    screening: {
+        minimumPrice: 2,
+        minimumAvgDailyDollarVolume: 5000000,
+    },
+
     windows: [-20, -10, -5, -1, 0, 1, 5, 10, 20],
     returnWindows: [-20, -10, -5, -1, 1, 5, 10, 20],
 };

@@ -60,8 +60,12 @@ export function createScreeningId(ticker, earningsDate, fetchedAt) {
     const normalizedEarningsDate = toIsoDate(earningsDate);
     const normalizedFetchedAt = toIdTimestamp(fetchedAt);
 
-    if (!normalizedTicker || !normalizedEarningsDate || !normalizedFetchedAt) {
+    if (!normalizedTicker || !normalizedFetchedAt) {
         return null;
+    }
+
+    if (!normalizedEarningsDate) {
+        return `${normalizedTicker}_PENDING_${normalizedFetchedAt}`;
     }
 
     return `${normalizedTicker}_${normalizedEarningsDate}_${normalizedFetchedAt}`;
