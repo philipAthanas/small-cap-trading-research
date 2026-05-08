@@ -11,7 +11,7 @@ import "dotenv/config";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { config } from "../config.js";
-import { toIsoDate, createScreeningId } from "./utils/screeningUtils.js";
+import { createScreeningId } from "./utils/screeningUtils.js";
 
 /**
  * Test-/Startuniversum für I14.
@@ -96,6 +96,73 @@ function calculateUniversePass(priceFloorPass, liquidityPass) {
     return priceFloorPass === true && liquidityPass === true;
 }
 
+function calculateCoverageQualityFlag({
+    company,
+    marketCap,
+    price,
+    revenueGrowthYoY,
+    earningsDate,
+}) {
+    if (
+        company &&
+        marketCap !== null &&
+        price !== null &&
+        revenueGrowthYoY !== null &&
+        earningsDate
+    ) {
+        return "OK";
+    }
+
+    return "CHECK";
+}
+
+function escapeCsvValue(value) {
+    if (value === null || value === undefined) {
+        return "";
+    }
+
+    const stringValue = String(value);
+
+    if (
+        stringValue.includes(",") ||
+        stringValue.includes('"') ||
+        stringValue.includes("\n")
+    ) {
+        return `"${stringValue.replaceAll('"', '""')}"`;
+    }
+
+    return stringValue;
+}
+
+function buildScreeningCsv(rows) {
+    const headers = [
+        "screeningId",
+        "ticker",
+        "company",
+        "earningsDate",
+        "marketCap",
+        "price",
+        "averageVolume",
+        "revenueGrowthYoY",
+        "avgDailyDollarVolume",
+        "priceFloorPass",
+        "liquidityPass",
+        "universePass",
+        "filterReason",
+        "dataSource",
+        "fetchedAt",
+        "coverageQualityFlag",
+    ];
+
+    const csvHeader = headers.join(",");
+
+    const csvRows = rows.map((row) =>
+        headers.map((header) => escapeCsvValue(row[header])).join(","),
+    );
+
+    return [csvHeader, ...csvRows].join("\n");
+}
+
 /**
  * Lädt die externen Screening-Rohfelder für einen Ticker.
  * Für I14 holen wir hier nur:
@@ -159,13 +226,13 @@ async function fetchScreeningRawFields(ticker, fetchedAt) {
 
         dataSource: "FMP",
         fetchedAt,
-        coverageQualityFlag:
-            profile?.companyName &&
-            profile?.marketCap !== null &&
-            profile?.price !== null &&
-            growth?.growthRevenue !== null
-                ? "OK"
-                : "CHECK",
+        coverageQualityFlag: calculateCoverageQualityFlag({
+            company: profile?.companyName ?? null,
+            marketCap: profile?.marketCap ?? null,
+            price: profile?.price ?? null,
+            revenueGrowthYoY: growth?.growthRevenue ?? null,
+            earningsDate: null,
+        }),
     };
 }
 
@@ -202,6 +269,11 @@ async function saveJson(filePath, payload) {
     await fs.writeFile(filePath, JSON.stringify(payload, null, 2), "utf-8");
 }
 
+async function saveCsv(filePath, csvContent) {
+    await fs.mkdir(path.dirname(filePath), { recursive: true });
+    await fs.writeFile(filePath, csvContent, "utf-8");
+}
+
 /**
  * Hauptlauf für I14:
  * - lädt Rohfelder für die Testticker
@@ -221,14 +293,25 @@ async function main() {
             data,
         };
 
-        const outputPath = path.join(
-            path.resolve(process.cwd(), "output"),
+        const outputDir = path.resolve(process.cwd(), "output");
+
+        const jsonOutputPath = path.join(
+            outputDir,
             "import_raw_screening_test.json",
         );
 
-        await saveJson(outputPath, payload);
+        const csvOutputPath = path.join(
+            outputDir,
+            "import_raw_screening_test.csv",
+        );
 
-        console.log(`Saved screening test JSON: ${outputPath}`);
+        await saveJson(jsonOutputPath, payload);
+
+        const csvContent = buildScreeningCsv(data);
+        await saveCsv(csvOutputPath, csvContent);
+
+        console.log(`Saved screening test JSON: ${jsonOutputPath}`);
+        console.log(`Saved screening test CSV: ${csvOutputPath}`);
         console.log(JSON.stringify(data, null, 2));
     } catch (error) {
         console.error("fetchScreeningData failed:");
