@@ -6,6 +6,11 @@ const __dirname = path.dirname(__filename);
 
 const OUTPUT_DIR = path.resolve(__dirname, "../output");
 
+const currentYear = new Date().getFullYear();
+
+const CURRENT_YEAR_START = `${currentYear}-01-01`;
+const CURRENT_YEAR_END = `${currentYear}-12-31`;
+
 export const config = {
     source: "yahoo",
     symbols: ["AAPL", "MSFT", "NVDA"],
@@ -13,8 +18,8 @@ export const config = {
     interval: "1d",
 
     earnings: {
-        from: "2025-10-01",
-        to: "2025-10-31",
+        from: CURRENT_YEAR_START,
+        to: CURRENT_YEAR_END,
         symbols: ["BKSY", "TALK", "ONDS", "EVGO"],
         provider: "Financial Modeling Prep",
     },
@@ -26,7 +31,7 @@ export const config = {
         datasetCsvOutput: path.join(OUTPUT_DIR, "import_raw_trades.csv"),
         pricesSingleOutputDir: OUTPUT_DIR,
         // pricesCombinedOutput: path.join(OUTPUT_DIR, "prices_yahoo_2y_1d.json"),
-        // earningsOutput: path.join(OUTPUT_DIR, "earnings-test.json"),
+        earningsOutput: path.join(OUTPUT_DIR, "earnings-test.json"),
     },
 
     screening: {

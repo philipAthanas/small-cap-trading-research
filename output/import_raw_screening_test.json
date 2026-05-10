@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-05-08T22:01:05.211Z",
+    "createdAt": "2026-05-10T20:09:04.293Z",
     "source": "fetchScreeningData.js",
     "rowCount": 4,
     "tickers": [
@@ -12,28 +12,28 @@
   },
   "data": [
     {
-      "screeningId": "TALK_PENDING_2026-05-08T22-01-02Z",
+      "screeningId": "TALK_2026-08-10_2026-05-10T20-09-01Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
-      "earningsDate": null,
+      "earningsDate": "2026-08-10",
       "marketCap": 869390218,
       "price": 5.19,
-      "averageVolume": 4122350,
+      "averageVolume": 4147429,
       "revenueGrowthYoY": 0.060911739445277106,
-      "avgDailyDollarVolume": 21394996.5,
+      "avgDailyDollarVolume": 21525156.51,
       "priceFloorPass": true,
       "liquidityPass": true,
       "universePass": true,
       "filterReason": null,
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-08T22:01:02.771Z",
-      "coverageQualityFlag": "CHECK"
+      "fetchedAt": "2026-05-10T20:09:01.118Z",
+      "coverageQualityFlag": "OK"
     },
     {
-      "screeningId": "EVGO_PENDING_2026-05-08T22-01-02Z",
+      "screeningId": "EVGO_2026-08-04_2026-05-10T20-09-01Z",
       "ticker": "EVGO",
       "company": "EVgo, Inc.",
-      "earningsDate": null,
+      "earningsDate": "2026-08-04",
       "marketCap": 617752582,
       "price": 1.97,
       "averageVolume": 4257832,
@@ -44,44 +44,44 @@
       "universePass": false,
       "filterReason": "price_below_floor",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-08T22:01:02.771Z",
-      "coverageQualityFlag": "CHECK"
+      "fetchedAt": "2026-05-10T20:09:01.118Z",
+      "coverageQualityFlag": "OK"
     },
     {
-      "screeningId": "ONDS_PENDING_2026-05-08T22-01-02Z",
+      "screeningId": "ONDS_PENDING_2026-05-10T20-09-01Z",
       "ticker": "ONDS",
       "company": "Ondas Holdings Inc.",
       "earningsDate": null,
       "marketCap": 4395404640,
       "price": 9.06,
-      "averageVolume": 74473865,
+      "averageVolume": 73069806,
       "revenueGrowthYoY": 1.9817979444085199,
-      "avgDailyDollarVolume": 674733216.9000001,
+      "avgDailyDollarVolume": 662012442.36,
       "priceFloorPass": true,
       "liquidityPass": true,
       "universePass": true,
       "filterReason": null,
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-08T22:01:02.771Z",
+      "fetchedAt": "2026-05-10T20:09:01.118Z",
       "coverageQualityFlag": "CHECK"
     },
     {
-      "screeningId": "BKSY_PENDING_2026-05-08T22-01-02Z",
+      "screeningId": "BKSY_2026-08-06_2026-05-10T20-09-01Z",
       "ticker": "BKSY",
       "company": "BlackSky Technology Inc.",
-      "earningsDate": null,
+      "earningsDate": "2026-08-06",
       "marketCap": 1463950050,
       "price": 39.45,
-      "averageVolume": 1826537,
+      "averageVolume": 1772298,
       "revenueGrowthYoY": -0.4100641790197081,
-      "avgDailyDollarVolume": 72056884.65,
+      "avgDailyDollarVolume": 69917156.10000001,
       "priceFloorPass": true,
       "liquidityPass": true,
       "universePass": true,
       "filterReason": null,
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-08T22:01:02.771Z",
-      "coverageQualityFlag": "CHECK"
+      "fetchedAt": "2026-05-10T20:09:01.118Z",
+      "coverageQualityFlag": "OK"
     }
   ]
 }

@@ -34,7 +34,7 @@ function buildEarningsUrl({ from, to }) {
     return url.toString();
 }
 
-async function fetchEarnings({ from, to, symbols = [] }) {
+export async function fetchEarnings({ from, to, symbols = [] }) {
     const url = buildEarningsUrl({ from, to });
 
     const response = await fetch(url);
@@ -102,4 +102,6 @@ async function main() {
     }
 }
 
-main();
+if (import.meta.url === `file://${process.argv[1]}`) {
+    main();
+}

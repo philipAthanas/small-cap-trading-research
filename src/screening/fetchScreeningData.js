@@ -12,6 +12,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { config } from "../config.js";
 import { createScreeningId } from "./utils/screeningUtils.js";
+import { fetchEarnings } from "../trades/fetchEarnings.js";
 
 /**
  * Test-/Startuniversum für I14.
@@ -171,7 +172,7 @@ function buildScreeningCsv(rows) {
  * - Revenue Growth YoY
  * - zusätzlich Price als Rohwert
  */
-async function fetchScreeningRawFields(ticker, fetchedAt) {
+async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
     const profileUrl = buildUrl("/stable/profile", { symbol: ticker });
     const growthUrl = buildUrl("/stable/income-statement-growth", {
         symbol: ticker,
@@ -189,10 +190,10 @@ async function fetchScreeningRawFields(ticker, fetchedAt) {
         : growthData;
 
     return {
-        screeningId: createScreeningId(ticker, null, fetchedAt),
+        screeningId: createScreeningId(ticker, earningsDate, fetchedAt),
         ticker,
         company: profile?.companyName ?? null,
-        earningsDate: null,
+        earningsDate,
         marketCap: profile?.marketCap ?? null,
         price: profile?.price ?? null,
         averageVolume: profile?.averageVolume ?? null,
@@ -231,7 +232,7 @@ async function fetchScreeningRawFields(ticker, fetchedAt) {
             marketCap: profile?.marketCap ?? null,
             price: profile?.price ?? null,
             revenueGrowthYoY: growth?.growthRevenue ?? null,
-            earningsDate: null,
+            earningsDate,
         }),
     };
 }
@@ -244,11 +245,30 @@ async function fetchAllScreeningRawFields() {
 
     const fetchedAt = new Date().toISOString();
 
+    const earningsRows = await fetchEarnings({
+        from: config.earnings.from,
+        to: config.earnings.to,
+        symbols: SCREENING_TICKERS,
+    });
+
+    const earningsByTicker = new Map(
+        earningsRows.map((row) => [
+            String(row.symbol || "").toUpperCase(),
+            row.date ?? null,
+        ]),
+    );
+
     for (const ticker of SCREENING_TICKERS) {
         try {
             console.log(`Lade Screening-Rohdaten für ${ticker} ...`);
 
-            const row = await fetchScreeningRawFields(ticker, fetchedAt);
+            const earningsDate = earningsByTicker.get(ticker) ?? null;
+
+            const row = await fetchScreeningRawFields(
+                ticker,
+                fetchedAt,
+                earningsDate,
+            );
             results.push(row);
         } catch (error) {
             results.push({
