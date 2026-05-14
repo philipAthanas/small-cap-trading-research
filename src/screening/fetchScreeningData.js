@@ -18,7 +18,7 @@ import { fetchEarnings } from "../trades/fetchEarnings.js";
  * Test-/Startuniversum für I14.
  * Später wird diese Liste durch einen echten Screening-Input ersetzt.
  */
-const SCREENING_TICKERS = ["TALK", "EVGO", "ONDS", "BKSY"];
+const SCREENING_TICKERS = config.earnings.symbols;
 
 /**
  * Liest den aktuell verwendeten FMP API Key.
@@ -89,12 +89,23 @@ function calculateLiquidityPass(avgDailyDollarVolume) {
     return avgDailyDollarVolume >= minimumAvgDailyDollarVolume;
 }
 
-function calculateUniversePass(priceFloorPass, liquidityPass) {
-    if (priceFloorPass === null || liquidityPass === null) {
+function calculateMarketCapPass(marketCap) {
+    const minimumMarketCap = config.screening.minimumMarketCap;
+    const maximumMarketCap = config.screening.maximumMarketCap;
+
+    if (typeof marketCap !== "number") {
         return null;
     }
 
-    return priceFloorPass === true && liquidityPass === true;
+    return marketCap >= minimumMarketCap && marketCap <= maximumMarketCap;
+}
+
+function calculateUniversePass(marketCapPass) {
+    if (marketCapPass === null) {
+        return null;
+    }
+
+    return marketCapPass === true;
 }
 
 function calculateCoverageQualityFlag({
@@ -164,6 +175,32 @@ function buildScreeningCsv(rows) {
     return [csvHeader, ...csvRows].join("\n");
 }
 
+function calculateFilterReason({ priceFloorPass, liquidityPass, marketCap }) {
+    const reasons = [];
+
+    if (priceFloorPass === false) {
+        reasons.push("price_below_floor");
+    }
+
+    if (liquidityPass === false) {
+        reasons.push("liquidity_below_min");
+    }
+
+    if (typeof marketCap !== "number") {
+        reasons.push("missing_market_cap");
+    } else {
+        if (marketCap < config.screening.minimumMarketCap) {
+            reasons.push("market_cap_below_min");
+        }
+
+        if (marketCap > config.screening.maximumMarketCap) {
+            reasons.push("market_cap_above_max");
+        }
+    }
+
+    return reasons.length > 0 ? reasons.join(",") : null;
+}
+
 /**
  * Lädt die externen Screening-Rohfelder für einen Ticker.
  * Für I14 holen wir hier nur:
@@ -189,49 +226,48 @@ async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
         ? growthData[0] ?? null
         : growthData;
 
+    const price = profile?.price ?? null;
+    const averageVolume = profile?.averageVolume ?? null;
+    const marketCap = profile?.marketCap ?? null;
+    const revenueGrowthYoY = growth?.growthRevenue ?? null;
+
+    const avgDailyDollarVolume =
+        typeof price === "number" && typeof averageVolume === "number"
+            ? price * averageVolume
+            : null;
+
+    const priceFloorPass = calculatePriceFloorPass(price);
+    const liquidityPass = calculateLiquidityPass(avgDailyDollarVolume);
+    const marketCapPass = calculateMarketCapPass(marketCap);
+    const universePass = calculateUniversePass(marketCapPass);
+
+    const filterReason = calculateFilterReason({
+        priceFloorPass,
+        liquidityPass,
+        marketCap,
+    });
+
     return {
         screeningId: createScreeningId(ticker, earningsDate, fetchedAt),
         ticker,
         company: profile?.companyName ?? null,
         earningsDate,
-        marketCap: profile?.marketCap ?? null,
-        price: profile?.price ?? null,
-        averageVolume: profile?.averageVolume ?? null,
-        revenueGrowthYoY: growth?.growthRevenue ?? null,
-
-        avgDailyDollarVolume:
-            typeof profile?.price === "number" &&
-            typeof profile?.averageVolume === "number"
-                ? profile.price * profile.averageVolume
-                : null,
-        priceFloorPass: calculatePriceFloorPass(profile?.price),
-        liquidityPass: calculateLiquidityPass(
-            typeof profile?.price === "number" &&
-                typeof profile?.averageVolume === "number"
-                ? profile.price * profile.averageVolume
-                : null,
-        ),
-        universePass: calculateUniversePass(
-            calculatePriceFloorPass(profile?.price),
-            calculateLiquidityPass(
-                typeof profile?.price === "number" &&
-                    typeof profile?.averageVolume === "number"
-                    ? profile.price * profile.averageVolume
-                    : null,
-            ),
-        ),
-        filterReason:
-            calculatePriceFloorPass(profile?.price) === false
-                ? "price_below_floor"
-                : null,
-
+        marketCap,
+        price,
+        averageVolume,
+        revenueGrowthYoY,
+        avgDailyDollarVolume,
+        priceFloorPass,
+        liquidityPass,
+        universePass,
+        filterReason,
         dataSource: "FMP",
         fetchedAt,
         coverageQualityFlag: calculateCoverageQualityFlag({
             company: profile?.companyName ?? null,
-            marketCap: profile?.marketCap ?? null,
-            price: profile?.price ?? null,
-            revenueGrowthYoY: growth?.growthRevenue ?? null,
+            marketCap,
+            price,
+            revenueGrowthYoY,
             earningsDate,
         }),
     };
@@ -317,13 +353,10 @@ async function main() {
 
         const jsonOutputPath = path.join(
             outputDir,
-            "import_raw_screening_test.json",
+            "import_raw_screening.json",
         );
 
-        const csvOutputPath = path.join(
-            outputDir,
-            "import_raw_screening_test.csv",
-        );
+        const csvOutputPath = path.join(outputDir, "import_raw_screening.csv");
 
         await saveJson(jsonOutputPath, payload);
 
