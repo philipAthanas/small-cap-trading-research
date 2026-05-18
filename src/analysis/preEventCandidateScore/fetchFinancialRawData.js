@@ -231,6 +231,13 @@ export async function fetchFinancialRawData({ ticker, apiKey, decisionDate }) {
 
     const freeCashFlowTtm = sumField(cashFlowStatementTtmRows, "freeCashFlow");
 
+    const cashBurnProxy =
+        cashAndEquivalents !== null &&
+        freeCashFlowTtm !== null &&
+        freeCashFlowTtm < 0
+            ? cashAndEquivalents / Math.abs(freeCashFlowTtm)
+            : null;
+
     const operatingMarginTtm =
         operatingIncomeTtm !== null && revenueTtm
             ? operatingIncomeTtm / revenueTtm
@@ -283,6 +290,7 @@ export async function fetchFinancialRawData({ ticker, apiKey, decisionDate }) {
 
         freeCashFlowQuarter,
         freeCashFlowTtm,
+        cashBurnProxy,
 
         operatingIncomeQuarter,
         operatingIncomeTtm,
@@ -305,6 +313,11 @@ export async function fetchFinancialRawData({ ticker, apiKey, decisionDate }) {
             incomeStatement: Boolean(incomeStatement),
             balanceSheet: Boolean(balanceSheet),
             cashFlowStatement: Boolean(cashFlowStatement),
+            incomeStatementTtmQuarters: incomeStatementTtmRows.length,
+            cashFlowStatementTtmQuarters: cashFlowStatementTtmRows.length,
+            hasFullTtmData:
+                incomeStatementTtmRows.length === 4 &&
+                cashFlowStatementTtmRows.length === 4,
         },
     };
 }
