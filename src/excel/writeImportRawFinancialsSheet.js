@@ -3,12 +3,12 @@ import ExcelJS from "exceljs";
 
 import { fetchFinancialRawData } from "../analysis/preEventCandidateScore/fetchFinancialRawData.js";
 
-const INPUT_EXCEL_PATH = "excel/import_raw_financials_test_sheet_aligned.xlsx";
+const INPUT_EXCEL_PATH =
+    "excel/import_raw_financials_target_formula_aligned.xlsx";
 const OUTPUT_EXCEL_PATH = "output/import_raw_financials_test_written.xlsx";
 const TARGET_SHEET_NAME = "Import_Raw_Financials";
 
 const TEST_INPUT = {
-    screeningId: "ONDS_2026-05-20_2026-05-18T00-00-00Z",
     ticker: "ONDS",
     decisionDate: "2026-05-18T00:00:00",
 };
@@ -64,26 +64,19 @@ async function main() {
 
     const targetRow = worksheet.getRow(4);
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Screening_ID",
-        TEST_INPUT.screeningId,
-    );
-
     writeValueByHeader(targetRow, headerMap, "Ticker", financialRawData.ticker);
 
     writeValueByHeader(
         targetRow,
         headerMap,
-        "Decision_Date",
+        "Decision Date",
         TEST_INPUT.decisionDate,
     );
 
     writeValueByHeader(
         targetRow,
         headerMap,
-        "Cash & Equivalents",
+        "Cash & Eq",
         financialRawData.cashAndEquivalents,
     );
 
