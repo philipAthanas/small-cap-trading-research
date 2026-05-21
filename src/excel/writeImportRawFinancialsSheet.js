@@ -3,15 +3,20 @@ import ExcelJS from "exceljs";
 
 import { fetchFinancialRawData } from "../analysis/preEventCandidateScore/fetchFinancialRawData.js";
 
-const INPUT_EXCEL_PATH =
-    "excel/import_raw_financials_target_formula_aligned.xlsx";
+const INPUT_EXCEL_PATH = "excel/import_raw_financials_exceljs_template.xlsx";
 const OUTPUT_EXCEL_PATH = "output/import_raw_financials_test_written.xlsx";
 const TARGET_SHEET_NAME = "Import_Raw_Financials";
 
-const TEST_INPUT = {
-    ticker: "ONDS",
-    decisionDate: "2026-05-18T00:00:00",
-};
+const TEST_INPUTS = [
+    {
+        ticker: "ONDS",
+        decisionDate: "2026-05-18T00:00:00",
+    },
+    {
+        ticker: "BKSY",
+        decisionDate: "2026-05-18T00:00:00",
+    },
+];
 
 function findHeaderMap(worksheet, headerRowNumber = 2) {
     const headerMap = {};
@@ -44,12 +49,6 @@ async function main() {
         throw new Error("FMP_API_KEY fehlt in .env");
     }
 
-    const financialRawData = await fetchFinancialRawData({
-        ticker: TEST_INPUT.ticker,
-        apiKey,
-        decisionDate: TEST_INPUT.decisionDate,
-    });
-
     const workbook = new ExcelJS.Workbook();
 
     await workbook.xlsx.readFile(INPUT_EXCEL_PATH);
@@ -62,187 +61,205 @@ async function main() {
 
     const headerMap = findHeaderMap(worksheet, 2);
 
-    const targetRow = worksheet.getRow(4);
+    let currentRowNumber = 4;
 
-    writeValueByHeader(targetRow, headerMap, "Ticker", financialRawData.ticker);
+    for (const input of TEST_INPUTS) {
+        console.log(`Lade Financial Raw Data für ${input.ticker} ...`);
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Decision Date",
-        TEST_INPUT.decisionDate,
-    );
+        const financialRawData = await fetchFinancialRawData({
+            ticker: input.ticker,
+            apiKey,
+            decisionDate: input.decisionDate,
+        });
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Cash & Eq",
-        financialRawData.cashAndEquivalents,
-    );
+        const targetRow = worksheet.getRow(currentRowNumber);
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Total Debt",
-        financialRawData.totalDebt,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Ticker",
+            financialRawData.ticker,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Net Cash",
-        financialRawData.netCash,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Decision Date",
+            input.decisionDate,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Net Cash Ratio",
-        financialRawData.netCashRatio,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Cash & Eq",
+            financialRawData.cashAndEquivalents,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Revenue Quarter",
-        financialRawData.revenueQuarter,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Total Debt",
+            financialRawData.totalDebt,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Revenue TTM",
-        financialRawData.revenueTtm,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Revenue Base TTM",
+            financialRawData.revenueTtm,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Free Cash Flow Quarter",
-        financialRawData.freeCashFlowQuarter,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Free Cash Flow TTM",
+            financialRawData.freeCashFlowTtm,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Free Cash Flow TTM",
-        financialRawData.freeCashFlowTtm,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Operating Income TTM",
+            financialRawData.operatingIncomeTtm,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Cash Burn Proxy",
-        financialRawData.cashBurnProxy,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Operating Margin TTM",
+            financialRawData.operatingMarginTtm,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Operating Income Quarter",
-        financialRawData.operatingIncomeQuarter,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Gross Margin TTM",
+            financialRawData.grossMarginTtm,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Operating Income TTM",
-        financialRawData.operatingIncomeTtm,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Cash Burn Proxy",
+            financialRawData.cashBurnProxy,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Operating Margin TTM",
-        financialRawData.operatingMarginTtm,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Node Net Cash",
+            financialRawData.netCash,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Gross Margin TTM",
-        financialRawData.grossMarginTtm,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Node Net Cash / Revenue TTM",
+            financialRawData.netCashRatio,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial Period End Date",
-        financialRawData.financialPeriodEndDate,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Revenue Quarter",
+            financialRawData.revenueQuarter,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial Period",
-        financialRawData.financialPeriod,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Free Cash Flow Quarter",
+            financialRawData.freeCashFlowQuarter,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial Fiscal Year",
-        financialRawData.financialFiscalYear,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Operating Income Quarter",
+            financialRawData.operatingIncomeQuarter,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial Accepted Date",
-        financialRawData.financialAcceptedDate,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial Period End Date",
+            financialRawData.financialPeriodEndDate,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial Data Frequency",
-        financialRawData.financialDataFrequency,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial Period",
+            financialRawData.financialPeriod,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial Data Known At Screening",
-        financialRawData.financialDataKnownAtScreening,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial Fiscal Year",
+            financialRawData.financialFiscalYear,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial TTM Quarter Count",
-        financialRawData.financialTtmQuarterCount,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial Accepted Date",
+            financialRawData.financialAcceptedDate,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Financial TTM Quarters",
-        JSON.stringify(financialRawData.financialTtmQuarters),
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial Data Frequency",
+            financialRawData.financialDataFrequency,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Data Source",
-        financialRawData.dataSource,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial Data Known At Screening",
+            financialRawData.financialDataKnownAtScreening,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Fetched At",
-        financialRawData.fetchedAt,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial TTM Quarter Count",
+            financialRawData.financialTtmQuarterCount,
+        );
 
-    writeValueByHeader(
-        targetRow,
-        headerMap,
-        "Has Full TTM Data",
-        financialRawData.rawAvailability.hasFullTtmData,
-    );
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Financial TTM Quarters",
+            JSON.stringify(financialRawData.financialTtmQuarters),
+        );
 
-    targetRow.commit();
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Data Source",
+            financialRawData.dataSource,
+        );
 
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Fetched At",
+            financialRawData.fetchedAt,
+        );
+
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Has Full TTM Data",
+            financialRawData.rawAvailability.hasFullTtmData,
+        );
+
+        targetRow.commit();
+
+        currentRowNumber += 1;
+    }
     await workbook.xlsx.writeFile(OUTPUT_EXCEL_PATH);
 
     console.log(`Import_Raw_Financials geschrieben: ${OUTPUT_EXCEL_PATH}`);
