@@ -4,7 +4,7 @@
  * Zweck:
  * - lädt Financial-Raw-KPIs für den Pre_Event_Candidate_Score
  * - nutzt quartalsweise FMP-Statements
- * - wählt nur das neueste Quartal, das zum decisionDate bereits bekannt war
+ * - wählt nur das neueste Quartal, das zum screeningDate bereits bekannt war
  * - verhindert Look-ahead Bias über acceptedDate
  *
  * Keine Score-Logik.
@@ -59,9 +59,9 @@ function parseDate(value) {
     return Number.isNaN(date.getTime()) ? null : date;
 }
 
-function isKnownBeforeDecisionDate(financialAcceptedDate, decisionDate) {
+function isKnownBeforeScreeningDate(financialAcceptedDate, screeningDate) {
     const accepted = parseDate(financialAcceptedDate);
-    const decision = parseDate(decisionDate);
+    const decision = parseDate(screeningDate);
 
     if (!accepted || !decision) {
         return false;
@@ -70,7 +70,7 @@ function isKnownBeforeDecisionDate(financialAcceptedDate, decisionDate) {
     return accepted <= decision;
 }
 
-function getKnownRowsSortedByAcceptedDate(rows, decisionDate) {
+function getKnownRowsSortedByAcceptedDate(rows, screeningDate) {
     if (!Array.isArray(rows)) {
         return [];
     }
@@ -78,7 +78,7 @@ function getKnownRowsSortedByAcceptedDate(rows, decisionDate) {
     return rows
         .filter((row) => row.acceptedDate)
         .filter((row) =>
-            isKnownBeforeDecisionDate(row.acceptedDate, decisionDate),
+            isKnownBeforeScreeningDate(row.acceptedDate, screeningDate),
         )
         .sort((a, b) => {
             const dateA = parseDate(a.acceptedDate);
@@ -88,12 +88,15 @@ function getKnownRowsSortedByAcceptedDate(rows, decisionDate) {
         });
 }
 
-function selectLatestKnownQuarter(rows, decisionDate) {
-    return getKnownRowsSortedByAcceptedDate(rows, decisionDate)[0] ?? null;
+function selectLatestKnownQuarter(rows, screeningDate) {
+    return getKnownRowsSortedByAcceptedDate(rows, screeningDate)[0] ?? null;
 }
 
-function selectLatestKnownQuarters(rows, decisionDate, count = 4) {
-    return getKnownRowsSortedByAcceptedDate(rows, decisionDate).slice(0, count);
+function selectLatestKnownQuarters(rows, screeningDate, count = 4) {
+    return getKnownRowsSortedByAcceptedDate(rows, screeningDate).slice(
+        0,
+        count,
+    );
 }
 
 function sumField(rows, fieldName) {
@@ -125,7 +128,7 @@ function mapQuarterMeta(rows) {
     }));
 }
 
-export async function fetchFinancialRawData({ ticker, apiKey, decisionDate }) {
+export async function fetchFinancialRawData({ ticker, apiKey, screeningDate }) {
     if (!ticker) {
         throw new Error("Ticker fehlt für fetchFinancialRawData.");
     }
@@ -134,8 +137,8 @@ export async function fetchFinancialRawData({ ticker, apiKey, decisionDate }) {
         throw new Error("FMP_API_KEY fehlt.");
     }
 
-    if (!decisionDate) {
-        throw new Error("decisionDate fehlt für fetchFinancialRawData.");
+    if (!screeningDate) {
+        throw new Error("screeningDate fehlt für fetchFinancialRawData.");
     }
 
     const normalizedTicker = String(ticker).trim().toUpperCase();
@@ -173,28 +176,28 @@ export async function fetchFinancialRawData({ ticker, apiKey, decisionDate }) {
 
     const incomeStatement = selectLatestKnownQuarter(
         incomeStatementRows,
-        decisionDate,
+        screeningDate,
     );
 
     const balanceSheet = selectLatestKnownQuarter(
         balanceSheetRows,
-        decisionDate,
+        screeningDate,
     );
 
     const cashFlowStatement = selectLatestKnownQuarter(
         cashFlowStatementRows,
-        decisionDate,
+        screeningDate,
     );
 
     const incomeStatementTtmRows = selectLatestKnownQuarters(
         incomeStatementRows,
-        decisionDate,
+        screeningDate,
         4,
     );
 
     const cashFlowStatementTtmRows = selectLatestKnownQuarters(
         cashFlowStatementRows,
-        decisionDate,
+        screeningDate,
         4,
     );
 
@@ -274,7 +277,7 @@ export async function fetchFinancialRawData({ ticker, apiKey, decisionDate }) {
 
     const financialDataKnownAtScreening =
         financialAcceptedDate !== null
-            ? isKnownBeforeDecisionDate(financialAcceptedDate, decisionDate)
+            ? isKnownBeforeScreeningDate(financialAcceptedDate, screeningDate)
             : false;
 
     return {

@@ -7,7 +7,7 @@ const SHEET_NAME = "Import_Raw_Financials";
 const sections = [
     {
         label: "JOIN_KEYS",
-        headers: ["Ticker", "Decision Date"],
+        headers: ["Screening ID", "Ticker", "Screening Timestamp"],
     },
     {
         label: "TARGET_FINANCIAL_RAW_FOR_PRE_EVENT",

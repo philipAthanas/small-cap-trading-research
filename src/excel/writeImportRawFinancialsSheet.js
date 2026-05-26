@@ -9,12 +9,14 @@ const TARGET_SHEET_NAME = "Import_Raw_Financials";
 
 const TEST_INPUTS = [
     {
+        screeningId: "ONDS_PENDING_2026-05-18T00-00-00Z",
         ticker: "ONDS",
-        decisionDate: "2026-05-18T00:00:00",
+        screeningTimestamp: "2026-05-18T00:00:00Z",
     },
     {
+        screeningId: "BKSY_PENDING_2026-05-18T00-00-00Z",
         ticker: "BKSY",
-        decisionDate: "2026-05-18T00:00:00",
+        screeningTimestamp: "2026-05-18T00:00:00Z",
     },
 ];
 
@@ -69,10 +71,17 @@ async function main() {
         const financialRawData = await fetchFinancialRawData({
             ticker: input.ticker,
             apiKey,
-            decisionDate: input.decisionDate,
+            screeningDate: input.screeningTimestamp,
         });
 
         const targetRow = worksheet.getRow(currentRowNumber);
+
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Screening ID",
+            input.screeningId,
+        );
 
         writeValueByHeader(
             targetRow,
@@ -84,8 +93,8 @@ async function main() {
         writeValueByHeader(
             targetRow,
             headerMap,
-            "Decision Date",
-            input.decisionDate,
+            "Screening Timestamp",
+            input.screeningTimestamp,
         );
 
         writeValueByHeader(

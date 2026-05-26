@@ -41,9 +41,9 @@ function parseDate(value) {
     return Number.isNaN(date.getTime()) ? null : date;
 }
 
-function isKnownBeforeDecisionDate(financialAcceptedDate, decisionDate) {
+function isKnownBeforeScreeningDate(financialAcceptedDate, screeningDate) {
     const accepted = parseDate(financialAcceptedDate);
-    const decision = parseDate(decisionDate);
+    const decision = parseDate(screeningDate);
 
     if (!accepted || !decision) {
         return false;
@@ -52,7 +52,7 @@ function isKnownBeforeDecisionDate(financialAcceptedDate, decisionDate) {
     return accepted <= decision;
 }
 
-function selectLatestKnownQuarter(rows, decisionDate) {
+function selectLatestKnownQuarter(rows, screeningDate) {
     if (!Array.isArray(rows)) {
         return null;
     }
@@ -60,7 +60,7 @@ function selectLatestKnownQuarter(rows, decisionDate) {
     const validRows = rows
         .filter((row) => row.acceptedDate)
         .filter((row) =>
-            isKnownBeforeDecisionDate(row.acceptedDate, decisionDate),
+            isKnownBeforeScreeningDate(row.acceptedDate, screeningDate),
         )
         .sort((a, b) => {
             const dateA = parseDate(a.acceptedDate);
@@ -72,11 +72,11 @@ function selectLatestKnownQuarter(rows, decisionDate) {
     return validRows[0] ?? null;
 }
 
-function printQuarterSelectionResult(label, rows, decisionDate) {
+function printQuarterSelectionResult(label, rows, screeningDate) {
     console.log("\n========================================");
     console.log(label);
     console.log("========================================");
-    console.log("Decision Date:", decisionDate);
+    console.log("Decision Date:", screeningDate);
     console.log("Geladene Quartale:", rows.length);
 
     console.log("\nAlle geladenen Quartale:");
@@ -86,14 +86,14 @@ function printQuarterSelectionResult(label, rows, decisionDate) {
             fiscalYear: row.fiscalYear,
             period: row.period,
             acceptedDate: row.acceptedDate,
-            knownBeforeDecisionDate: isKnownBeforeDecisionDate(
+            knownBeforeScreeningDate: isKnownBeforeScreeningDate(
                 row.acceptedDate,
-                decisionDate,
+                screeningDate,
             ),
         });
     });
 
-    const selectedQuarter = selectLatestKnownQuarter(rows, decisionDate);
+    const selectedQuarter = selectLatestKnownQuarter(rows, screeningDate);
 
     console.log("\nAusgewähltes Quartal:");
 

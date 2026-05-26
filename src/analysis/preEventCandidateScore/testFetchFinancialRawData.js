@@ -9,7 +9,7 @@ async function main() {
     const result = await fetchFinancialRawData({
         ticker,
         apiKey,
-        decisionDate: "2026-05-18T00:00:00",
+        screeningDate: "2026-05-18T00:00:00",
     });
 
     console.log(JSON.stringify(result, null, 2));
