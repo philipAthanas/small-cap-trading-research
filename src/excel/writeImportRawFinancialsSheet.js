@@ -107,6 +107,20 @@ async function main() {
         writeValueByHeader(
             targetRow,
             headerMap,
+            "Net Cash",
+            financialRawData.netCash,
+        );
+
+        writeValueByHeader(
+            targetRow,
+            headerMap,
+            "Net Cash Ratio",
+            financialRawData.netCashRatio,
+        );
+
+        writeValueByHeader(
+            targetRow,
+            headerMap,
             "Total Debt",
             financialRawData.totalDebt,
         );
@@ -153,19 +167,19 @@ async function main() {
             financialRawData.cashBurnProxy,
         );
 
-        writeValueByHeader(
-            targetRow,
-            headerMap,
-            "Node Net Cash",
-            financialRawData.netCash,
-        );
+        // writeValueByHeader(
+        //     targetRow,
+        //     headerMap,
+        //     "Node Net Cash",
+        //     financialRawData.netCash,
+        // );
 
-        writeValueByHeader(
-            targetRow,
-            headerMap,
-            "Node Net Cash / Revenue TTM",
-            financialRawData.netCashRatio,
-        );
+        // writeValueByHeader(
+        //     targetRow,
+        //     headerMap,
+        //     "Node Net Cash / Revenue TTM",
+        //     financialRawData.netCashRatio,
+        // );
 
         writeValueByHeader(
             targetRow,

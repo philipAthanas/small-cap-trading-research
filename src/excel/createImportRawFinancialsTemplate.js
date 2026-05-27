@@ -14,6 +14,8 @@ const sections = [
         headers: [
             "Cash & Eq",
             "Total Debt",
+            "Net Cash",
+            "Net Cash Ratio",
             "Revenue Base TTM",
             "Free Cash Flow TTM",
             "Operating Income TTM",
@@ -25,8 +27,6 @@ const sections = [
     {
         label: "AUDIT_NODE_CALCULATIONS",
         headers: [
-            "Node Net Cash",
-            "Node Net Cash / Revenue TTM",
             "Revenue Quarter",
             "Free Cash Flow Quarter",
             "Operating Income Quarter",
