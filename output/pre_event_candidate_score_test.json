@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-05-27T20:11:02.036Z",
+    "createdAt": "2026-05-27T21:02:32.643Z",
     "source": "buildCandidateScore.js",
     "inputPath": "output/import_raw_screening.json",
     "totalInputRows": 25,
@@ -77,8 +77,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:10:59.924Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:30.511Z",
+      "hasFullTtmData": true,
+      "growthSignal": 0,
+      "netCashSignal": 1,
+      "netCashRatioSignal": 0,
+      "cashFlowQualitySignal": 1,
+      "operatingDisciplineSignal": 1,
+      "grossMarginSignal": 1,
+      "cashRunwaySignal": 1,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 1,
+      "freeCashFlowToRevenue": -0.027235199355618203,
+      "rawSignalScore": 7,
+      "normalizedScore": 7.777777777777778,
+      "scoreZone": "HIGH"
     },
     {
       "screeningId": "EVGO_PENDING_2026-05-14T21-59-02Z",
@@ -144,8 +157,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:11:00.168Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:30.652Z",
+      "hasFullTtmData": true,
+      "growthSignal": 0,
+      "netCashSignal": 1,
+      "netCashRatioSignal": 0,
+      "cashFlowQualitySignal": 1,
+      "operatingDisciplineSignal": 1,
+      "grossMarginSignal": 0,
+      "cashRunwaySignal": 0,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 0,
+      "freeCashFlowToRevenue": -0.3947601176104989,
+      "rawSignalScore": 4,
+      "normalizedScore": 4.444444444444445,
+      "scoreZone": "NEUTRAL"
     },
     {
       "screeningId": "BKSY_PENDING_2026-05-14T21-59-02Z",
@@ -211,8 +237,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:11:00.360Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:30.797Z",
+      "hasFullTtmData": true,
+      "growthSignal": 0,
+      "netCashSignal": 1,
+      "netCashRatioSignal": 0,
+      "cashFlowQualitySignal": 0,
+      "operatingDisciplineSignal": 1,
+      "grossMarginSignal": 1,
+      "cashRunwaySignal": 0,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 1,
+      "freeCashFlowToRevenue": -0.8732682378201524,
+      "rawSignalScore": 5,
+      "normalizedScore": 5.555555555555555,
+      "scoreZone": "NEUTRAL"
     },
     {
       "screeningId": "BLDE_PENDING_2026-05-14T21-59-02Z",
@@ -278,8 +317,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:11:00.567Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:32.052Z",
+      "hasFullTtmData": true,
+      "growthSignal": 1,
+      "netCashSignal": 1,
+      "netCashRatioSignal": 1,
+      "cashFlowQualitySignal": 1,
+      "operatingDisciplineSignal": 1,
+      "grossMarginSignal": 0,
+      "cashRunwaySignal": 0,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 1,
+      "freeCashFlowToRevenue": -0.27581712404682734,
+      "rawSignalScore": 7,
+      "normalizedScore": 7.777777777777778,
+      "scoreZone": "HIGH"
     },
     {
       "screeningId": "DNA_2026-08-06_2026-05-14T21-59-02Z",
@@ -345,8 +397,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:11:00.781Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:32.192Z",
+      "hasFullTtmData": true,
+      "growthSignal": 0,
+      "netCashSignal": 0,
+      "netCashRatioSignal": 0,
+      "cashFlowQualitySignal": 0,
+      "operatingDisciplineSignal": 0,
+      "grossMarginSignal": 1,
+      "cashRunwaySignal": 0,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 1,
+      "freeCashFlowToRevenue": -1.2969054072223676,
+      "rawSignalScore": 3,
+      "normalizedScore": 3.333333333333333,
+      "scoreZone": "LOW"
     },
     {
       "screeningId": "RXRX_PENDING_2026-05-14T21-59-02Z",
@@ -412,8 +477,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:11:01.379Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:32.327Z",
+      "hasFullTtmData": true,
+      "growthSignal": 0,
+      "netCashSignal": 1,
+      "netCashRatioSignal": 1,
+      "cashFlowQualitySignal": 0,
+      "operatingDisciplineSignal": 0,
+      "grossMarginSignal": 0,
+      "cashRunwaySignal": 1,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 1,
+      "freeCashFlowToRevenue": -4.915625754284335,
+      "rawSignalScore": 5,
+      "normalizedScore": 5.555555555555555,
+      "scoreZone": "NEUTRAL"
     },
     {
       "screeningId": "BBAI_2026-08-10_2026-05-14T21-59-02Z",
@@ -479,8 +557,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:11:01.713Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:32.511Z",
+      "hasFullTtmData": true,
+      "growthSignal": 1,
+      "netCashSignal": 1,
+      "netCashRatioSignal": 1,
+      "cashFlowQualitySignal": 1,
+      "operatingDisciplineSignal": 1,
+      "grossMarginSignal": 0,
+      "cashRunwaySignal": 1,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 1,
+      "freeCashFlowToRevenue": -0.4425049077345897,
+      "rawSignalScore": 8,
+      "normalizedScore": 8.88888888888889,
+      "scoreZone": "HIGH"
     },
     {
       "screeningId": "AI_PENDING_2026-05-14T21-59-02Z",
@@ -546,8 +637,21 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-27T20:11:02.036Z",
-      "hasFullTtmData": true
+      "financialFetchedAt": "2026-05-27T21:02:32.643Z",
+      "hasFullTtmData": true,
+      "growthSignal": 0,
+      "netCashSignal": 1,
+      "netCashRatioSignal": 1,
+      "cashFlowQualitySignal": 1,
+      "operatingDisciplineSignal": 0,
+      "grossMarginSignal": 1,
+      "cashRunwaySignal": 0,
+      "liquiditySignal": 1,
+      "priceFloorSignal": 1,
+      "freeCashFlowToRevenue": -0.41330748135111306,
+      "rawSignalScore": 6,
+      "normalizedScore": 6.666666666666666,
+      "scoreZone": "HIGH"
     }
   ],
   "diagnostics": {

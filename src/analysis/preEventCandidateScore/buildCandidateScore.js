@@ -1,6 +1,7 @@
 import "dotenv/config";
 import fs from "node:fs/promises";
 import { fetchFinancialRawData } from "./fetchFinancialRawData.js";
+import { scoreConfig } from "./scoreConfig.js";
 
 const INPUT_PATH = "output/import_raw_screening.json";
 const OUTPUT_PATH = "output/pre_event_candidate_score_test.json";
@@ -57,7 +58,6 @@ function buildCandidateRow(row) {
         screeningFetchedAt: row.fetchedAt,
     };
 }
-
 async function enrichCandidateWithFinancials(candidate, apiKey) {
     const financialRawData = await fetchFinancialRawData({
         ticker: candidate.ticker,
@@ -65,7 +65,7 @@ async function enrichCandidateWithFinancials(candidate, apiKey) {
         screeningDate: candidate.screeningFetchedAt,
     });
 
-    return {
+    const enrichedCandidate = {
         ...candidate,
 
         cashAndEquivalents: financialRawData.cashAndEquivalents,
@@ -98,6 +98,102 @@ async function enrichCandidateWithFinancials(candidate, apiKey) {
         financialDataSource: financialRawData.dataSource,
         financialFetchedAt: financialRawData.fetchedAt,
         hasFullTtmData: financialRawData.rawAvailability.hasFullTtmData,
+    };
+
+    return {
+        ...enrichedCandidate,
+        ...buildBinarySignals(enrichedCandidate),
+    };
+}
+
+function buildBinarySignals(candidate) {
+    const { thresholds, scoreZones } = scoreConfig;
+
+    const growthSignal =
+        candidate.revenueGrowthYoY !== null &&
+        candidate.revenueGrowthYoY >= thresholds.revenueGrowthYoYMin
+            ? 1
+            : 0;
+
+    const netCashSignal =
+        candidate.netCash !== null && candidate.netCash > thresholds.netCashMin
+            ? 1
+            : 0;
+
+    const netCashRatioSignal =
+        candidate.netCashRatio !== null &&
+        candidate.netCashRatio >= thresholds.netCashRatioMin
+            ? 1
+            : 0;
+
+    const freeCashFlowToRevenue =
+        candidate.freeCashFlowTtm !== null && candidate.revenueTtm
+            ? candidate.freeCashFlowTtm / candidate.revenueTtm
+            : null;
+
+    const cashFlowQualitySignal =
+        freeCashFlowToRevenue !== null &&
+        freeCashFlowToRevenue >= thresholds.freeCashFlowToRevenueMin
+            ? 1
+            : 0;
+
+    const operatingDisciplineSignal =
+        candidate.operatingMarginTtm !== null &&
+        candidate.operatingMarginTtm >= thresholds.operatingMarginTtmMin
+            ? 1
+            : 0;
+
+    const grossMarginSignal =
+        candidate.grossMarginTtm !== null &&
+        candidate.grossMarginTtm >= thresholds.grossMarginTtmMin
+            ? 1
+            : 0;
+
+    const cashRunwaySignal =
+        candidate.freeCashFlowTtm !== null &&
+        (candidate.freeCashFlowTtm >= 0 ||
+            (candidate.cashBurnProxy !== null &&
+                candidate.cashBurnProxy >= thresholds.cashBurnProxyMin))
+            ? 1
+            : 0;
+
+    const liquiditySignal = candidate.liquidityPass === true ? 1 : 0;
+
+    const priceFloorSignal = candidate.priceFloorPass === true ? 1 : 0;
+
+    const signals = {
+        growthSignal,
+        netCashSignal,
+        netCashRatioSignal,
+        cashFlowQualitySignal,
+        operatingDisciplineSignal,
+        grossMarginSignal,
+        cashRunwaySignal,
+        liquiditySignal,
+        priceFloorSignal,
+    };
+
+    const rawSignalScore = Object.values(signals).reduce(
+        (sum, value) => sum + value,
+        0,
+    );
+
+    const normalizedScore = (rawSignalScore / 9) * 10;
+
+    let scoreZone = "NEUTRAL";
+
+    if (normalizedScore >= scoreZones.highMin) {
+        scoreZone = "HIGH";
+    } else if (normalizedScore <= scoreZones.lowMax) {
+        scoreZone = "LOW";
+    }
+
+    return {
+        ...signals,
+        freeCashFlowToRevenue,
+        rawSignalScore,
+        normalizedScore,
+        scoreZone,
     };
 }
 
