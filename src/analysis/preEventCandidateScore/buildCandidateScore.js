@@ -5,7 +5,7 @@ import { fetchFinancialRawData } from "./fetchFinancialRawData.js";
 import { scoreConfig } from "./scoreConfig.js";
 
 const INPUT_PATH = path.resolve("output/screening.json");
-const OUTPUT_PATH = "output/pre_event_candidate_score_test.json";
+const OUTPUT_PATH = path.resolve("output/pre_event_candidate_score.json");
 
 const INCLUDED_ANALYSIS_READINESS = new Set([
     "READY",
@@ -257,7 +257,7 @@ async function main() {
 
     await fs.writeFile(OUTPUT_PATH, JSON.stringify(output, null, 2), "utf8");
 
-    console.log(`Candidate Score Testdaten erzeugt: ${OUTPUT_PATH}`);
+    console.log(`Candidate Score erzeugt: ${OUTPUT_PATH}`);
     console.log("Input Rows:", output.meta.totalInputRows);
     console.log("Included Rows:", output.meta.includedRows);
     console.log("Excluded Rows:", output.meta.excludedRows);
