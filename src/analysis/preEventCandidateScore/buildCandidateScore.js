@@ -1,9 +1,10 @@
 import "dotenv/config";
 import fs from "node:fs/promises";
+import path from "node:path";
 import { fetchFinancialRawData } from "./fetchFinancialRawData.js";
 import { scoreConfig } from "./scoreConfig.js";
 
-const INPUT_PATH = "output/import_raw_screening.json";
+const INPUT_PATH = path.resolve("output/screening.json");
 const OUTPUT_PATH = "output/pre_event_candidate_score_test.json";
 
 const INCLUDED_ANALYSIS_READINESS = new Set([
@@ -33,7 +34,7 @@ function getAnalysisReadiness(row) {
 }
 
 function buildCandidateRow(row) {
-    const analysisReadiness = getAnalysisReadiness(row);
+    const analysisReadiness = row.analysisReadiness ?? "PIPELINE_ERROR";
 
     return {
         screeningId: row.screeningId,
@@ -51,6 +52,7 @@ function buildCandidateRow(row) {
 
         priceFloorPass: row.priceFloorPass,
         liquidityPass: row.liquidityPass,
+        marketCapPass: row.marketCapPass,
         universePass: row.universePass,
         coverageQualityFlag: row.coverageQualityFlag,
 
@@ -58,6 +60,7 @@ function buildCandidateRow(row) {
         screeningFetchedAt: row.fetchedAt,
     };
 }
+
 async function enrichCandidateWithFinancials(candidate, apiKey) {
     const financialRawData = await fetchFinancialRawData({
         ticker: candidate.ticker,
@@ -208,7 +211,7 @@ async function main() {
     const screeningJson = JSON.parse(fileContent);
 
     if (!Array.isArray(screeningJson.data)) {
-        throw new Error("import_raw_screening.json enthält kein data-Array.");
+        throw new Error("screening.json enthält kein data-Array.");
     }
 
     const allRows = screeningJson.data.map(buildCandidateRow);
