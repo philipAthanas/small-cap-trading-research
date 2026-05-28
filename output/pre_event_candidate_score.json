@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-05-28T10:35:30.048Z",
+    "createdAt": "2026-05-28T13:08:56.541Z",
     "source": "buildCandidateScore.js",
     "inputPath": "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\output\\screening.json",
     "totalInputRows": 25,
@@ -78,7 +78,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:28.728Z",
+      "financialFetchedAt": "2026-05-28T13:08:55.481Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -92,7 +92,9 @@
       "freeCashFlowToRevenue": -0.027235199355618203,
       "rawSignalScore": 7,
       "normalizedScore": 7.777777777777778,
-      "scoreZone": "HIGH"
+      "scoreZone": "HIGH",
+      "directionHypothesis": "LONG_CANDIDATE",
+      "nextStageEligible": "YES"
     },
     {
       "screeningId": "EVGO_PENDING_2026-05-28T10-27-52Z",
@@ -159,7 +161,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:28.899Z",
+      "financialFetchedAt": "2026-05-28T13:08:55.631Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -173,7 +175,9 @@
       "freeCashFlowToRevenue": -0.3947601176104989,
       "rawSignalScore": 5,
       "normalizedScore": 5.555555555555555,
-      "scoreZone": "NEUTRAL"
+      "scoreZone": "NEUTRAL",
+      "directionHypothesis": "NONE",
+      "nextStageEligible": "NO"
     },
     {
       "screeningId": "BKSY_PENDING_2026-05-28T10-27-52Z",
@@ -240,7 +244,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:29.100Z",
+      "financialFetchedAt": "2026-05-28T13:08:55.803Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -254,7 +258,9 @@
       "freeCashFlowToRevenue": -0.8732682378201524,
       "rawSignalScore": 5,
       "normalizedScore": 5.555555555555555,
-      "scoreZone": "NEUTRAL"
+      "scoreZone": "NEUTRAL",
+      "directionHypothesis": "NONE",
+      "nextStageEligible": "NO"
     },
     {
       "screeningId": "BLDE_PENDING_2026-05-28T10-27-52Z",
@@ -321,7 +327,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:29.244Z",
+      "financialFetchedAt": "2026-05-28T13:08:55.951Z",
       "hasFullTtmData": true,
       "growthSignal": 1,
       "netCashSignal": 1,
@@ -335,7 +341,9 @@
       "freeCashFlowToRevenue": -0.27581712404682734,
       "rawSignalScore": 7,
       "normalizedScore": 7.777777777777778,
-      "scoreZone": "HIGH"
+      "scoreZone": "HIGH",
+      "directionHypothesis": "LONG_CANDIDATE",
+      "nextStageEligible": "YES"
     },
     {
       "screeningId": "DNA_PENDING_2026-05-28T10-27-52Z",
@@ -402,7 +410,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:29.386Z",
+      "financialFetchedAt": "2026-05-28T13:08:56.101Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -416,7 +424,9 @@
       "freeCashFlowToRevenue": -1.2969054072223676,
       "rawSignalScore": 3,
       "normalizedScore": 3.333333333333333,
-      "scoreZone": "LOW"
+      "scoreZone": "LOW",
+      "directionHypothesis": "SHORT_CANDIDATE",
+      "nextStageEligible": "YES"
     },
     {
       "screeningId": "RXRX_PENDING_2026-05-28T10-27-52Z",
@@ -483,7 +493,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:29.704Z",
+      "financialFetchedAt": "2026-05-28T13:08:56.246Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -497,7 +507,9 @@
       "freeCashFlowToRevenue": -4.915625754284335,
       "rawSignalScore": 5,
       "normalizedScore": 5.555555555555555,
-      "scoreZone": "NEUTRAL"
+      "scoreZone": "NEUTRAL",
+      "directionHypothesis": "NONE",
+      "nextStageEligible": "NO"
     },
     {
       "screeningId": "BBAI_PENDING_2026-05-28T10-27-52Z",
@@ -564,7 +576,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:29.911Z",
+      "financialFetchedAt": "2026-05-28T13:08:56.389Z",
       "hasFullTtmData": true,
       "growthSignal": 1,
       "netCashSignal": 1,
@@ -578,7 +590,9 @@
       "freeCashFlowToRevenue": -0.4425049077345897,
       "rawSignalScore": 8,
       "normalizedScore": 8.88888888888889,
-      "scoreZone": "HIGH"
+      "scoreZone": "HIGH",
+      "directionHypothesis": "LONG_CANDIDATE",
+      "nextStageEligible": "YES"
     },
     {
       "screeningId": "AI_PENDING_2026-05-28T10-27-52Z",
@@ -645,7 +659,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-05-28T10:35:30.048Z",
+      "financialFetchedAt": "2026-05-28T13:08:56.541Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -659,7 +673,9 @@
       "freeCashFlowToRevenue": -0.41330748135111306,
       "rawSignalScore": 6,
       "normalizedScore": 6.666666666666666,
-      "scoreZone": "HIGH"
+      "scoreZone": "HIGH",
+      "directionHypothesis": "LONG_CANDIDATE",
+      "nextStageEligible": "YES"
     }
   ],
   "diagnostics": {

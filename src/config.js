@@ -67,6 +67,11 @@ export const config = {
         maximumMarketCap: 2000000000,
     },
 
+    excel: {
+        templatePath: "excel/small_cap_v26.xlsx",
+        outputPath: "output/small_cap_v26_written.xlsx",
+    },
+
     windows: [-20, -10, -5, -1, 0, 1, 5, 10, 20],
     returnWindows: [-20, -10, -5, -1, 1, 5, 10, 20],
 };

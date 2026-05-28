@@ -191,12 +191,37 @@ function buildBinarySignals(candidate) {
         scoreZone = "LOW";
     }
 
+    const directionHypothesis = getDirectionHypothesis(scoreZone);
+    const nextStageEligible = getNextStageEligible(scoreZone);
+
+    function getDirectionHypothesis(scoreZone) {
+        if (scoreZone === "HIGH") {
+            return "LONG_CANDIDATE";
+        }
+
+        if (scoreZone === "LOW") {
+            return "SHORT_CANDIDATE";
+        }
+
+        return "NONE";
+    }
+
+    function getNextStageEligible(scoreZone) {
+        if (scoreZone === "HIGH" || scoreZone === "LOW") {
+            return "YES";
+        }
+
+        return "NO";
+    }
+
     return {
         ...signals,
         freeCashFlowToRevenue,
         rawSignalScore,
         normalizedScore,
         scoreZone,
+        directionHypothesis,
+        nextStageEligible,
     };
 }
 

@@ -1,9 +1,10 @@
 import ExcelJS from "exceljs";
 import fs from "node:fs/promises";
+import { config } from "../config.js";
 
 const INPUT_JSON_PATH = "output/pre_event_candidate_score.json";
-const INPUT_EXCEL_PATH = "excel/small_cap_v27_node_only_template.xlsx";
-const OUTPUT_EXCEL_PATH = "output/small_cap_v27_candidate_score_written.xlsx";
+const INPUT_EXCEL_PATH = config.excel.templatePath;
+const OUTPUT_EXCEL_PATH = config.excel.outputPath;
 
 const TARGET_SHEET_NAME = "Pre_Event_Candidate_Score";
 
