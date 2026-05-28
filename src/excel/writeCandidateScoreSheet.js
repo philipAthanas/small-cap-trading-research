@@ -1,7 +1,7 @@
 import ExcelJS from "exceljs";
 import fs from "node:fs/promises";
 
-const INPUT_JSON_PATH = "output/pre_event_candidate_score_test.json";
+const INPUT_JSON_PATH = "output/pre_event_candidate_score.json";
 const INPUT_EXCEL_PATH = "excel/small_cap_v27_node_only_template.xlsx";
 const OUTPUT_EXCEL_PATH = "output/small_cap_v27_candidate_score_written.xlsx";
 
@@ -93,7 +93,7 @@ async function readCandidateScoreJson() {
 
     if (!Array.isArray(candidateScoreJson.data)) {
         throw new Error(
-            "pre_event_candidate_score_test.json enthält kein data-Array.",
+            "pre_event_candidate_score.json enthält kein data-Array.",
         );
     }
 
