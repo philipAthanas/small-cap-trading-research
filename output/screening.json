@@ -1,13 +1,13 @@
 {
   "meta": {
-    "createdAt": "2026-05-28T10:29:55.893Z",
+    "createdAt": "2026-05-28T13:23:29.680Z",
     "source": "buildScreening.js",
     "input": "output/import_raw_screening.json",
     "rowCount": 25
   },
   "data": [
     {
-      "screeningId": "TALK_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "TALK_PENDING_2026-05-28T13-23-21Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
       "earningsDate": null,
@@ -23,11 +23,11 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "EVGO_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "EVGO_PENDING_2026-05-28T13-23-21Z",
       "ticker": "EVGO",
       "company": "EVgo, Inc.",
       "earningsDate": null,
@@ -43,14 +43,14 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "ONDS_2026-08-11_2026-05-28T10-27-52Z",
+      "screeningId": "ONDS_PENDING_2026-05-28T13-23-21Z",
       "ticker": "ONDS",
       "company": "Ondas Holdings Inc.",
-      "earningsDate": "2026-08-11",
+      "earningsDate": null,
       "marketCap": 5354240400,
       "price": 10.8,
       "averageVolume": 85695089,
@@ -61,13 +61,13 @@
       "marketCapPass": false,
       "universePass": false,
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
-      "coverageQualityFlag": "OK",
+      "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "BKSY_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "BKSY_PENDING_2026-05-28T13-23-21Z",
       "ticker": "BKSY",
       "company": "BlackSky Technology Inc.",
       "earningsDate": null,
@@ -83,11 +83,11 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "SOUN_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "SOUN_PENDING_2026-05-28T13-23-21Z",
       "ticker": "SOUN",
       "company": "SoundHound AI, Inc.",
       "earningsDate": null,
@@ -103,11 +103,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "LUNR_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "LUNR_PENDING_2026-05-28T13-23-21Z",
       "ticker": "LUNR",
       "company": "Intuitive Machines, Inc.",
       "earningsDate": null,
@@ -123,11 +123,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "RKLB_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "RKLB_PENDING_2026-05-28T13-23-21Z",
       "ticker": "RKLB",
       "company": "Rocket Lab USA, Inc.",
       "earningsDate": null,
@@ -143,11 +143,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "ACHR_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "ACHR_PENDING_2026-05-28T13-23-21Z",
       "ticker": "ACHR",
       "company": "Archer Aviation Inc.",
       "earningsDate": null,
@@ -163,11 +163,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "JOBY_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "JOBY_PENDING_2026-05-28T13-23-21Z",
       "ticker": "JOBY",
       "company": "Joby Aviation, Inc.",
       "earningsDate": null,
@@ -183,11 +183,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "BLDE_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "BLDE_PENDING_2026-05-28T13-23-21Z",
       "ticker": "BLDE",
       "company": "Blade Air Mobility, Inc.",
       "earningsDate": null,
@@ -203,11 +203,11 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "ASTS_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "ASTS_PENDING_2026-05-28T13-23-21Z",
       "ticker": "ASTS",
       "company": "AST SpaceMobile, Inc.",
       "earningsDate": null,
@@ -223,11 +223,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "KULR_2026-08-13_2026-05-28T10-27-52Z",
+      "screeningId": "KULR_2026-08-13_2026-05-28T13-23-21Z",
       "ticker": "KULR",
       "company": "KULR Technology Group, Inc.",
       "earningsDate": "2026-08-13",
@@ -243,18 +243,18 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "OK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "IONQ_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "IONQ_PENDING_2026-05-28T13-23-21Z",
       "ticker": "IONQ",
       "company": "IonQ, Inc.",
       "earningsDate": null,
       "marketCap": 24411854599,
       "price": 65.4,
-      "averageVolume": 29314541,
-      "avgDailyDollarVolume": 1917170981.4,
+      "averageVolume": 29343281,
+      "avgDailyDollarVolume": 1919050577.4,
       "revenueGrowthYoY": 0.044886088221037325,
       "priceFloorPass": true,
       "liquidityPass": true,
@@ -263,14 +263,14 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "RGTI_2026-08-11_2026-05-28T10-27-52Z",
+      "screeningId": "RGTI_PENDING_2026-05-28T13-23-21Z",
       "ticker": "RGTI",
       "company": "Rigetti Computing, Inc.",
-      "earningsDate": "2026-08-11",
+      "earningsDate": null,
       "marketCap": 8183658628,
       "price": 24.62,
       "averageVolume": 33416081,
@@ -281,13 +281,13 @@
       "marketCapPass": false,
       "universePass": false,
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
-      "coverageQualityFlag": "OK",
+      "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "QBTS_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "QBTS_PENDING_2026-05-28T13-23-21Z",
       "ticker": "QBTS",
       "company": "D-Wave Quantum Inc.",
       "earningsDate": null,
@@ -303,11 +303,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "DNA_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "DNA_PENDING_2026-05-28T13-23-21Z",
       "ticker": "DNA",
       "company": "Ginkgo Bioworks Holdings, Inc.",
       "earningsDate": null,
@@ -323,11 +323,11 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "RXRX_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "RXRX_PENDING_2026-05-28T13-23-21Z",
       "ticker": "RXRX",
       "company": "Recursion Pharmaceuticals, Inc.",
       "earningsDate": null,
@@ -343,11 +343,11 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "BBAI_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "BBAI_PENDING_2026-05-28T13-23-21Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "earningsDate": null,
@@ -363,18 +363,18 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "AI_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "AI_PENDING_2026-05-28T13-23-21Z",
       "ticker": "AI",
       "company": "C3.ai, Inc.",
       "earningsDate": null,
       "marketCap": 1359775690,
       "price": 9.59,
-      "averageVolume": 5055816,
-      "avgDailyDollarVolume": 48485275.44,
+      "averageVolume": 4956506,
+      "avgDailyDollarVolume": 47532892.54,
       "revenueGrowthYoY": -0.2912558052883016,
       "priceFloorPass": true,
       "liquidityPass": true,
@@ -383,11 +383,11 @@
       "filterReason": null,
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "MANUAL_EARNINGS_CHECK"
     },
     {
-      "screeningId": "HIMS_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "HIMS_PENDING_2026-05-28T13-23-21Z",
       "ticker": "HIMS",
       "company": "Hims & Hers Health, Inc.",
       "earningsDate": null,
@@ -403,11 +403,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "SOFI_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "SOFI_PENDING_2026-05-28T13-23-21Z",
       "ticker": "SOFI",
       "company": "SoFi Technologies, Inc.",
       "earningsDate": null,
@@ -423,11 +423,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "OPEN_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "OPEN_PENDING_2026-05-28T13-23-21Z",
       "ticker": "OPEN",
       "company": "Opendoor Technologies Inc.",
       "earningsDate": null,
@@ -443,11 +443,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "WOLF_2026-08-19_2026-05-28T10-27-52Z",
+      "screeningId": "WOLF_2026-08-19_2026-05-28T13-23-21Z",
       "ticker": "WOLF",
       "company": "Wolfspeed, Inc.",
       "earningsDate": "2026-08-19",
@@ -463,11 +463,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "OK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "PLUG_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "PLUG_PENDING_2026-05-28T13-23-21Z",
       "ticker": "PLUG",
       "company": "Plug Power Inc.",
       "earningsDate": null,
@@ -483,11 +483,11 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "CHPT_PENDING_2026-05-28T10-27-52Z",
+      "screeningId": "CHPT_PENDING_2026-05-28T13-23-21Z",
       "ticker": "CHPT",
       "company": "ChargePoint Holdings, Inc.",
       "earningsDate": null,
@@ -503,7 +503,7 @@
       "filterReason": "MARKET_CAP_OUT_OF_RANGE",
       "coverageQualityFlag": "CHECK",
       "dataSource": "FMP",
-      "fetchedAt": "2026-05-28T10:27:52.287Z",
+      "fetchedAt": "2026-05-28T13:23:21.204Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     }
   ]

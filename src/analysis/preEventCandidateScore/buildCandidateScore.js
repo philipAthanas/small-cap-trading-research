@@ -191,8 +191,66 @@ function buildBinarySignals(candidate) {
         scoreZone = "LOW";
     }
 
+    function getDilutionRiskFlag() {
+        return "NOT_AVAILABLE";
+    }
+
+    function getValuationContextFlag() {
+        return "NOT_AVAILABLE";
+    }
+
+    function getFundingRiskFlag({ freeCashFlowTtm, cashBurnProxy }) {
+        if (typeof freeCashFlowTtm !== "number") {
+            return "UNKNOWN";
+        }
+
+        if (freeCashFlowTtm >= 0) {
+            return "NO";
+        }
+
+        if (typeof cashBurnProxy !== "number") {
+            return "UNKNOWN";
+        }
+
+        if (cashBurnProxy < 1.0) {
+            return "YES";
+        }
+
+        return "NO";
+    }
+
+    function getBalanceSheetRiskFlag({ netCash, netCashRatio }) {
+        if (typeof netCash !== "number") {
+            return "UNKNOWN";
+        }
+
+        if (netCash < 0) {
+            return "YES";
+        }
+
+        if (typeof netCashRatio === "number" && netCashRatio < 0) {
+            return "YES";
+        }
+
+        return "NO";
+    }
+
     const directionHypothesis = getDirectionHypothesis(scoreZone);
     const nextStageEligible = getNextStageEligible(scoreZone);
+
+    const dilutionRiskFlag = getDilutionRiskFlag();
+
+    const fundingRiskFlag = getFundingRiskFlag({
+        freeCashFlowTtm: candidate.freeCashFlowTtm,
+        cashBurnProxy: candidate.cashBurnProxy,
+    });
+
+    const valuationContextFlag = getValuationContextFlag();
+
+    const balanceSheetRiskFlag = getBalanceSheetRiskFlag({
+        netCash: candidate.netCash,
+        netCashRatio: candidate.netCashRatio,
+    });
 
     function getDirectionHypothesis(scoreZone) {
         if (scoreZone === "HIGH") {
@@ -222,6 +280,10 @@ function buildBinarySignals(candidate) {
         scoreZone,
         directionHypothesis,
         nextStageEligible,
+        dilutionRiskFlag,
+        fundingRiskFlag,
+        valuationContextFlag,
+        balanceSheetRiskFlag,
     };
 }
 
