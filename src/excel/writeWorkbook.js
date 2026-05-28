@@ -161,7 +161,7 @@ async function readDataArray(filePath) {
 }
 
 function toExcelValue(value) {
-    if (value === undefined || value === "") {
+    if (value === null || value === undefined || value === "") {
         return null;
     }
 

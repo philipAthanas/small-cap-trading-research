@@ -35,8 +35,10 @@ function getAnalysisReadiness(row) {
 
 function buildCandidateRow(row) {
     const analysisReadiness = row.analysisReadiness ?? "PIPELINE_ERROR";
+    const analysisId = `AN_${row.screeningId}`;
 
     return {
+        analysisId,
         screeningId: row.screeningId,
         ticker: row.ticker,
         company: row.company,
