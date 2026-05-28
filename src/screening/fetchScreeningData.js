@@ -2,9 +2,9 @@
  * fetchScreeningData.js
  *
  * Zweck:
- * - lädt die externen Rohdaten für Import_Raw_Screening
- * - bereitet den technischen Screening-Export in JSON und CSV vor
- * - nutzt dafür die aktuell konfigurierte Fundamentals- und Marktdatenquelle
+ * - lädt externe Import-/Rohdaten für Import_Raw_Screening
+ * - erzeugt output/import_raw_screening.json und output/import_raw_screening.csv
+ * - berechnet keine Screening-Statuslogik
  */
 
 import "dotenv/config";
@@ -14,17 +14,8 @@ import { config } from "../config.js";
 import { createScreeningId } from "./utils/screeningUtils.js";
 import { fetchEarnings } from "../trades/fetchEarnings.js";
 
-/**
- * Test-/Startuniversum für I14.
- * Später wird diese Liste durch einen echten Screening-Input ersetzt.
- */
 const SCREENING_TICKERS = config.earnings.symbols;
 
-/**
- * Liest den aktuell verwendeten FMP API Key.
- * Für I14 nutzen wir FMP als Fundamentals-Quelle für
- * Company, Market Cap und Revenue Growth YoY.
- */
 const FMP_API_KEY = process.env.FMP_API_KEY;
 
 if (!FMP_API_KEY) {
@@ -32,9 +23,6 @@ if (!FMP_API_KEY) {
     process.exit(1);
 }
 
-/**
- * Baut eine FMP-URL aus Endpoint und Query-Parametern.
- */
 function buildUrl(endpoint, params = {}) {
     const url = new URL(`https://financialmodelingprep.com${endpoint}`);
 
@@ -50,9 +38,6 @@ function buildUrl(endpoint, params = {}) {
     return url.toString();
 }
 
-/**
- * Holt JSON von einer URL und bricht bei HTTP-Fehlern sauber ab.
- */
 async function fetchJson(url) {
     const response = await fetch(url);
 
@@ -61,71 +46,6 @@ async function fetchJson(url) {
     }
 
     return response.json();
-}
-
-/**
- * Prüft, ob ein Preis die definierte Mindestschwelle erfüllt.
- * Für den aktuellen Stand nutzen wir 2 USD als einfache V1-Grenze.
- * Wert kommt aus config.
- */
-function calculatePriceFloorPass(price) {
-    const minimumPrice = config.screening.minimumPrice;
-
-    if (typeof price !== "number") {
-        return null;
-    }
-
-    return price >= minimumPrice;
-}
-
-function calculateLiquidityPass(avgDailyDollarVolume) {
-    const minimumAvgDailyDollarVolume =
-        config.screening.minimumAvgDailyDollarVolume;
-
-    if (typeof avgDailyDollarVolume !== "number") {
-        return null;
-    }
-
-    return avgDailyDollarVolume >= minimumAvgDailyDollarVolume;
-}
-
-function calculateMarketCapPass(marketCap) {
-    const minimumMarketCap = config.screening.minimumMarketCap;
-    const maximumMarketCap = config.screening.maximumMarketCap;
-
-    if (typeof marketCap !== "number") {
-        return null;
-    }
-
-    return marketCap >= minimumMarketCap && marketCap <= maximumMarketCap;
-}
-
-function calculateUniversePass(marketCapPass) {
-    if (marketCapPass === null) {
-        return null;
-    }
-
-    return marketCapPass === true;
-}
-
-function calculateCoverageQualityFlag({
-    company,
-    marketCap,
-    price,
-    revenueGrowthYoY,
-    earningsDate,
-}) {
-    if (
-        company &&
-        marketCap !== null &&
-        price !== null &&
-        revenueGrowthYoY !== null &&
-        earningsDate
-    ) {
-        return "OK";
-    }
-
-    return "CHECK";
 }
 
 function escapeCsvValue(value) {
@@ -157,13 +77,8 @@ function buildScreeningCsv(rows) {
         "averageVolume",
         "revenueGrowthYoY",
         "avgDailyDollarVolume",
-        "priceFloorPass",
-        "liquidityPass",
-        "universePass",
-        "filterReason",
         "dataSource",
         "fetchedAt",
-        "coverageQualityFlag",
     ];
 
     const csvHeader = headers.join(",");
@@ -175,39 +90,13 @@ function buildScreeningCsv(rows) {
     return [csvHeader, ...csvRows].join("\n");
 }
 
-function calculateFilterReason({ priceFloorPass, liquidityPass, marketCap }) {
-    const reasons = [];
-
-    if (priceFloorPass === false) {
-        reasons.push("price_below_floor");
-    }
-
-    if (liquidityPass === false) {
-        reasons.push("liquidity_below_min");
-    }
-
-    if (typeof marketCap !== "number") {
-        reasons.push("missing_market_cap");
-    } else {
-        if (marketCap < config.screening.minimumMarketCap) {
-            reasons.push("market_cap_below_min");
-        }
-
-        if (marketCap > config.screening.maximumMarketCap) {
-            reasons.push("market_cap_above_max");
-        }
-    }
-
-    return reasons.length > 0 ? reasons.join(",") : null;
-}
-
 /**
  * Lädt die externen Screening-Rohfelder für einen Ticker.
- * Für I14 holen wir hier nur:
- * - Company
- * - Market Cap
- * - Revenue Growth YoY
- * - zusätzlich Price als Rohwert
+ *
+ * Wichtig:
+ * Diese Funktion berechnet nur technische Import-/Rohfelder.
+ * Keine Screening-Entscheidungen wie priceFloorPass, liquidityPass,
+ * universePass, filterReason oder coverageQualityFlag.
  */
 async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
     const profileUrl = buildUrl("/stable/profile", { symbol: ticker });
@@ -222,6 +111,7 @@ async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
     const profile = Array.isArray(profileData)
         ? profileData[0] ?? null
         : profileData;
+
     const growth = Array.isArray(growthData)
         ? growthData[0] ?? null
         : growthData;
@@ -236,17 +126,6 @@ async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
             ? price * averageVolume
             : null;
 
-    const priceFloorPass = calculatePriceFloorPass(price);
-    const liquidityPass = calculateLiquidityPass(avgDailyDollarVolume);
-    const marketCapPass = calculateMarketCapPass(marketCap);
-    const universePass = calculateUniversePass(marketCapPass);
-
-    const filterReason = calculateFilterReason({
-        priceFloorPass,
-        liquidityPass,
-        marketCap,
-    });
-
     return {
         screeningId: createScreeningId(ticker, earningsDate, fetchedAt),
         ticker,
@@ -257,25 +136,11 @@ async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
         averageVolume,
         revenueGrowthYoY,
         avgDailyDollarVolume,
-        priceFloorPass,
-        liquidityPass,
-        universePass,
-        filterReason,
         dataSource: "FMP",
         fetchedAt,
-        coverageQualityFlag: calculateCoverageQualityFlag({
-            company: profile?.companyName ?? null,
-            marketCap,
-            price,
-            revenueGrowthYoY,
-            earningsDate,
-        }),
     };
 }
 
-/**
- * Lädt die Rohfelder für alle Testticker.
- */
 async function fetchAllScreeningRawFields() {
     const results = [];
 
@@ -298,17 +163,29 @@ async function fetchAllScreeningRawFields() {
         try {
             console.log(`Lade Screening-Rohdaten für ${ticker} ...`);
 
-            const earningsDate = earningsByTicker.get(ticker) ?? null;
+            const normalizedTicker = String(ticker).toUpperCase();
+            const earningsDate = earningsByTicker.get(normalizedTicker) ?? null;
 
             const row = await fetchScreeningRawFields(
-                ticker,
+                normalizedTicker,
                 fetchedAt,
                 earningsDate,
             );
+
             results.push(row);
         } catch (error) {
             results.push({
+                screeningId: createScreeningId(ticker, null, fetchedAt),
                 ticker,
+                company: null,
+                earningsDate: null,
+                marketCap: null,
+                price: null,
+                averageVolume: null,
+                revenueGrowthYoY: null,
+                avgDailyDollarVolume: null,
+                dataSource: "FMP",
+                fetchedAt,
                 error: error.message,
             });
         }
@@ -317,9 +194,6 @@ async function fetchAllScreeningRawFields() {
     return results;
 }
 
-/**
- * Speichert JSON-Dateien.
- */
 async function saveJson(filePath, payload) {
     await fs.mkdir(path.dirname(filePath), { recursive: true });
     await fs.writeFile(filePath, JSON.stringify(payload, null, 2), "utf-8");
@@ -330,11 +204,6 @@ async function saveCsv(filePath, csvContent) {
     await fs.writeFile(filePath, csvContent, "utf-8");
 }
 
-/**
- * Hauptlauf für I14:
- * - lädt Rohfelder für die Testticker
- * - speichert das Ergebnis als erste technische Screening-Rohdatei
- */
 async function main() {
     try {
         const data = await fetchAllScreeningRawFields();
@@ -363,9 +232,9 @@ async function main() {
         const csvContent = buildScreeningCsv(data);
         await saveCsv(csvOutputPath, csvContent);
 
-        console.log(`Saved screening test JSON: ${jsonOutputPath}`);
-        console.log(`Saved screening test CSV: ${csvOutputPath}`);
-        console.log(JSON.stringify(data, null, 2));
+        console.log(`Saved screening raw JSON: ${jsonOutputPath}`);
+        console.log(`Saved screening raw CSV: ${csvOutputPath}`);
+        console.log(`Rows: ${data.length}`);
     } catch (error) {
         console.error("fetchScreeningData failed:");
         console.error(error);
