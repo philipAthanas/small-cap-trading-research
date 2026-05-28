@@ -2,8 +2,8 @@ import ExcelJS from "exceljs";
 import fs from "node:fs/promises";
 
 const INPUT_JSON_PATH = "output/pre_event_candidate_score_test.json";
-const INPUT_EXCEL_PATH = "excel/small_cap_v25_with_import_raw_financials.xlsx";
-const OUTPUT_EXCEL_PATH = "output/small_cap_v25_candidate_score_written.xlsx";
+const INPUT_EXCEL_PATH = "excel/small_cap_v27_node_only_template.xlsx";
+const OUTPUT_EXCEL_PATH = "output/small_cap_v27_candidate_score_written.xlsx";
 
 const TARGET_SHEET_NAME = "Pre_Event_Candidate_Score";
 
@@ -100,50 +100,31 @@ async function readCandidateScoreJson() {
     return candidateScoreJson;
 }
 
-function clearExistingDataRows(worksheet, startRowNumber) {
-    const lastRowNumber = worksheet.actualRowCount;
+function clearExistingDataRows(
+    worksheet,
+    headerMap,
+    startRowNumber,
+    maxRows = 500,
+) {
+    const mappedColumnNumbers = columnMappings
+        .map(([headerName]) => headerMap[headerName])
+        .filter(Boolean);
+
+    const endRowNumber = startRowNumber + maxRows - 1;
 
     for (
         let rowNumber = startRowNumber;
-        rowNumber <= lastRowNumber;
+        rowNumber <= endRowNumber;
         rowNumber += 1
     ) {
         const row = worksheet.getRow(rowNumber);
 
-        row.eachCell({ includeEmpty: true }, (cell) => {
-            cell.value = null;
-        });
+        for (const colNumber of mappedColumnNumbers) {
+            row.getCell(colNumber).value = null;
+        }
 
         row.commit();
     }
-}
-
-function copyRowStyle(sourceRow, targetRow) {
-    sourceRow.eachCell({ includeEmpty: true }, (sourceCell, colNumber) => {
-        const targetCell = targetRow.getCell(colNumber);
-
-        targetCell.style = { ...sourceCell.style };
-
-        if (sourceCell.numFmt) {
-            targetCell.numFmt = sourceCell.numFmt;
-        }
-
-        if (sourceCell.alignment) {
-            targetCell.alignment = { ...sourceCell.alignment };
-        }
-
-        if (sourceCell.border) {
-            targetCell.border = { ...sourceCell.border };
-        }
-
-        if (sourceCell.fill) {
-            targetCell.fill = { ...sourceCell.fill };
-        }
-
-        if (sourceCell.font) {
-            targetCell.font = { ...sourceCell.font };
-        }
-    });
 }
 
 async function main() {
@@ -167,17 +148,13 @@ async function main() {
         throw new Error(`Keine Header in Zeile ${HEADER_ROW_NUMBER} gefunden.`);
     }
 
-    clearExistingDataRows(worksheet, FIRST_DATA_ROW_NUMBER);
-
-    const templateRow = worksheet.getRow(FIRST_DATA_ROW_NUMBER);
+    clearExistingDataRows(worksheet, headerMap, FIRST_DATA_ROW_NUMBER);
 
     let currentRowNumber = FIRST_DATA_ROW_NUMBER;
 
     for (const candidate of candidateScoreJson.data) {
         const preparedCandidate = prepareCandidateForExcel(candidate);
         const targetRow = worksheet.getRow(currentRowNumber);
-
-        copyRowStyle(templateRow, targetRow);
 
         for (const [headerName, fieldName] of columnMappings) {
             writeValueByHeader(
