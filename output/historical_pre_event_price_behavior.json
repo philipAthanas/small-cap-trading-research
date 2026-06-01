@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-06-01T19:26:14.183Z",
+    "createdAt": "2026-06-01T20:29:50.841Z",
     "source": "buildPreEarningsBehavior.js",
     "analysisLayer": "Historical_Pre_Event_Price_Behavior",
     "purpose": "Measure raw pre-earnings price behavior from D-20 to D0 without interpretation or scoring.",
@@ -22,8 +22,8 @@
   },
   "data": [
     {
-      "analysisId": "AN_TALK_PENDING_2026-06-01T14-43-54Z",
-      "screeningId": "TALK_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_TALK_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "TALK_PENDING_2026-06-01T20-29-37Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
       "screeningDate": "2026-05-28",
@@ -63,14 +63,14 @@
       "preEventLowDayOffset": null,
       "preEventLowReturnFromD20Pct": null,
       "priceDataSource": "FMP",
-      "priceFetchedAt": "2026-06-01T19:26:12.737Z",
+      "priceFetchedAt": "2026-06-01T20:29:49.155Z",
       "priceDataStatus": "PENDING",
       "priceDataQualityFlag": "FUTURE_EVENT_PRICE_DATA_NOT_AVAILABLE",
       "notes": "Resolved earnings date is in the future. Historical D-20 to D0 price behavior cannot be measured yet."
     },
     {
-      "analysisId": "AN_DNA_PENDING_2026-06-01T14-43-54Z",
-      "screeningId": "DNA_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_DNA_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "DNA_PENDING_2026-06-01T20-29-37Z",
       "ticker": "DNA",
       "company": "Ginkgo Bioworks Holdings, Inc.",
       "screeningDate": "2026-05-28",
@@ -110,14 +110,14 @@
       "preEventLowDayOffset": null,
       "preEventLowReturnFromD20Pct": null,
       "priceDataSource": "FMP",
-      "priceFetchedAt": "2026-06-01T19:26:13.504Z",
+      "priceFetchedAt": "2026-06-01T20:29:49.774Z",
       "priceDataStatus": "PENDING",
       "priceDataQualityFlag": "FUTURE_EVENT_PRICE_DATA_NOT_AVAILABLE",
       "notes": "Resolved earnings date is in the future. Historical D-20 to D0 price behavior cannot be measured yet."
     },
     {
-      "analysisId": "AN_BBAI_PENDING_2026-06-01T14-43-54Z",
-      "screeningId": "BBAI_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_BBAI_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "BBAI_PENDING_2026-06-01T20-29-37Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "screeningDate": "2026-05-28",
@@ -157,14 +157,14 @@
       "preEventLowDayOffset": null,
       "preEventLowReturnFromD20Pct": null,
       "priceDataSource": "FMP",
-      "priceFetchedAt": "2026-06-01T19:26:13.876Z",
+      "priceFetchedAt": "2026-06-01T20:29:50.571Z",
       "priceDataStatus": "PENDING",
       "priceDataQualityFlag": "FUTURE_EVENT_PRICE_DATA_NOT_AVAILABLE",
       "notes": "Resolved earnings date is in the future. Historical D-20 to D0 price behavior cannot be measured yet."
     },
     {
-      "analysisId": "AN_AI_PENDING_2026-06-01T14-43-54Z",
-      "screeningId": "AI_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_AI_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "AI_PENDING_2026-06-01T20-29-37Z",
       "ticker": "AI",
       "company": "C3.ai, Inc.",
       "screeningDate": "2026-05-28",
@@ -204,7 +204,7 @@
       "preEventLowDayOffset": -7,
       "preEventLowReturnFromD20Pct": -3.5674,
       "priceDataSource": "FMP",
-      "priceFetchedAt": "2026-06-01T19:26:13.997Z",
+      "priceFetchedAt": "2026-06-01T20:29:50.696Z",
       "priceDataStatus": "OK",
       "priceDataQualityFlag": "COMPLETE",
       "notes": "Pre-event price behavior measured successfully."
