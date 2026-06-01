@@ -1,6 +1,6 @@
 import ExcelJS from "exceljs";
 import fs from "node:fs/promises";
-import { config } from "../config.js";
+import { config } from "../../config.js";
 
 const INPUT_JSON_PATH = "output/pre_event_candidate_score.json";
 const INPUT_EXCEL_PATH = config.excel.templatePath;

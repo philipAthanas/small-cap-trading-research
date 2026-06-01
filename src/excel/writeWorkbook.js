@@ -6,6 +6,9 @@
  * - schreibt Import_Raw_Screening aus output/import_raw_screening.json
  * - schreibt Screening aus output/screening.json
  * - schreibt Pre_Event_Candidate_Score aus output/pre_event_candidate_score.json
+ * - schreibt Pre_Event_Behavior aus output/historical_pre_event_price_behavior.json
+ * - schreibt Post_Event_Behavior aus output/historical_post_event_price_behavior.json
+ * - schreibt Pre_Post_Combined aus output/pre_post_behavior_preview.json
  *
  * Wichtig:
  * - keine alte Excel-Vorlage
@@ -23,6 +26,9 @@ const INPUTS = {
     importRawScreening: "output/import_raw_screening.json",
     screening: "output/screening.json",
     candidateScore: "output/pre_event_candidate_score.json",
+    preEventBehavior: "output/historical_pre_event_price_behavior.json",
+    postEventBehavior: "output/historical_post_event_price_behavior.json",
+    prePostCombined: "output/pre_post_behavior_preview.json",
 };
 
 const SHEETS = {
@@ -37,13 +43,18 @@ const SHEETS = {
             { header: "screeningId", key: "screeningId" },
             { header: "ticker", key: "ticker" },
             { header: "company", key: "company" },
+            { header: "sector", key: "sector" },
+            { header: "industry", key: "industry" },
+            { header: "screeningDate", key: "screeningDate" },
+            { header: "researchPeriod", key: "researchPeriod" },
             { header: "earningsDate", key: "earningsDate" },
             { header: "marketCap", key: "marketCap" },
             { header: "price", key: "price" },
             { header: "averageVolume", key: "averageVolume" },
             { header: "revenueGrowthYoY", key: "revenueGrowthYoY" },
             { header: "avgDailyDollarVolume", key: "avgDailyDollarVolume" },
-            { header: "dataSource", key: "dataSource" },
+            { header: "screeningDataSource", key: "screeningDataSource" },
+            { header: "earningsDateSource", key: "earningsDateSource" },
             { header: "fetchedAt", key: "fetchedAt" },
         ],
     },
@@ -59,6 +70,10 @@ const SHEETS = {
             { header: "Screening ID", key: "screeningId" },
             { header: "Ticker", key: "ticker" },
             { header: "Company", key: "company" },
+            { header: "Sector", key: "sector" },
+            { header: "Industry", key: "industry" },
+            { header: "Screening Date", key: "screeningDate" },
+            { header: "Research Period", key: "researchPeriod" },
             { header: "Earnings Date", key: "earningsDate" },
             { header: "Market Cap", key: "marketCap" },
             { header: "Price", key: "price" },
@@ -71,7 +86,8 @@ const SHEETS = {
             { header: "Universe Pass?", key: "universePass" },
             { header: "Filter Reason", key: "filterReason" },
             { header: "Coverage Quality Flag", key: "coverageQualityFlag" },
-            { header: "Data Source", key: "dataSource" },
+            { header: "Screening Data Source", key: "screeningDataSource" },
+            { header: "Earnings Date Source", key: "earningsDateSource" },
             { header: "Last Update", key: "fetchedAt" },
             { header: "Analysis Readiness", key: "analysisReadiness" },
         ],
@@ -90,6 +106,8 @@ const SHEETS = {
             { header: "Screening ID", key: "screeningId" },
             { header: "Ticker", key: "ticker" },
             { header: "Company", key: "company" },
+            { header: "Sector", key: "sector" },
+            { header: "Industry", key: "industry" },
             { header: "Earnings Date", key: "earningsDate" },
             { header: "Analysis Readiness", key: "analysisReadiness" },
             { header: "Filter Reason", key: "filterReason" },
@@ -136,15 +154,284 @@ const SHEETS = {
             { header: "Next Stage Eligible", key: "nextStageEligible" },
         ],
         groups: [
-            { label: "IDENTITY", from: 1, to: 4 },
-            { label: "EVENT_READINESS", from: 5, to: 7 },
-            { label: "TRADABILITY_RAW", from: 8, to: 10 },
-            { label: "GROWTH_RAW", from: 11, to: 11 },
-            { label: "FINANCIAL_RAW", from: 12, to: 21 },
-            { label: "BINARY_SIGNALS", from: 22, to: 30 },
-            { label: "RISK_CONTEXT_FLAGS", from: 31, to: 34 },
-            { label: "PRE_EVENT_SCORE", from: 35, to: 36 },
-            { label: "RESULT", from: 37, to: 39 },
+            { label: "IDENTITY", from: 1, to: 6 },
+            { label: "EVENT_READINESS", from: 7, to: 9 },
+            { label: "TRADABILITY_RAW", from: 10, to: 12 },
+            { label: "GROWTH_RAW", from: 13, to: 13 },
+            { label: "FINANCIAL_RAW", from: 14, to: 23 },
+            { label: "BINARY_SIGNALS", from: 24, to: 32 },
+            { label: "RISK_CONTEXT_FLAGS", from: 33, to: 36 },
+            { label: "PRE_EVENT_SCORE", from: 37, to: 38 },
+            { label: "RESULT", from: 39, to: 41 },
+        ],
+    },
+
+    preEventBehavior: {
+        name: "Pre_Event_Behavior",
+        title: "Pre-Event Behavior",
+        description:
+            "Node-only behavior sheet. Measures raw pre-earnings price behavior from D-20 to D0.",
+        headerRow: 4,
+        firstDataRow: 5,
+        columns: [
+            { header: "Analysis ID", key: "analysisId" },
+            { header: "Screening ID", key: "screeningId" },
+            { header: "Ticker", key: "ticker" },
+            { header: "Company", key: "company" },
+            { header: "Screening Date", key: "screeningDate" },
+            { header: "Research Period", key: "researchPeriod" },
+            { header: "Resolved Earnings Date", key: "resolvedEarningsDate" },
+            { header: "Earnings Time", key: "earningsTime" },
+            { header: "Earnings Date Status", key: "earningsDateStatus" },
+            { header: "Earnings Date Source", key: "earningsDateSource" },
+
+            { header: "Pre Event D20 Date", key: "preEventD20Date" },
+            { header: "Pre Event D20 Price", key: "preEventD20Price" },
+
+            { header: "Price D-20", key: "priceDMinus20" },
+            {
+                header: "Return D-20 from D-20 %",
+                key: "returnDMinus20FromD20Pct",
+            },
+            { header: "Price D-15", key: "priceDMinus15" },
+            {
+                header: "Return D-15 from D-20 %",
+                key: "returnDMinus15FromD20Pct",
+            },
+            { header: "Price D-10", key: "priceDMinus10" },
+            {
+                header: "Return D-10 from D-20 %",
+                key: "returnDMinus10FromD20Pct",
+            },
+            { header: "Price D-7", key: "priceDMinus7" },
+            {
+                header: "Return D-7 from D-20 %",
+                key: "returnDMinus7FromD20Pct",
+            },
+            { header: "Price D-5", key: "priceDMinus5" },
+            {
+                header: "Return D-5 from D-20 %",
+                key: "returnDMinus5FromD20Pct",
+            },
+            { header: "Price D-4", key: "priceDMinus4" },
+            {
+                header: "Return D-4 from D-20 %",
+                key: "returnDMinus4FromD20Pct",
+            },
+            { header: "Price D-3", key: "priceDMinus3" },
+            {
+                header: "Return D-3 from D-20 %",
+                key: "returnDMinus3FromD20Pct",
+            },
+            { header: "Price D-2", key: "priceDMinus2" },
+            {
+                header: "Return D-2 from D-20 %",
+                key: "returnDMinus2FromD20Pct",
+            },
+            { header: "Price D-1", key: "priceDMinus1" },
+            {
+                header: "Return D-1 from D-20 %",
+                key: "returnDMinus1FromD20Pct",
+            },
+            { header: "Price D0", key: "priceD0" },
+            { header: "Return D0 from D-20 %", key: "returnD0FromD20Pct" },
+
+            { header: "Pre Event High Price", key: "preEventHighPrice" },
+            { header: "Pre Event High Date", key: "preEventHighDate" },
+            {
+                header: "Pre Event High Day Offset",
+                key: "preEventHighDayOffset",
+            },
+            {
+                header: "Pre Event High Return from D-20 %",
+                key: "preEventHighReturnFromD20Pct",
+            },
+            { header: "Pre Event Low Price", key: "preEventLowPrice" },
+            { header: "Pre Event Low Date", key: "preEventLowDate" },
+            { header: "Pre Event Low Day Offset", key: "preEventLowDayOffset" },
+            {
+                header: "Pre Event Low Return from D-20 %",
+                key: "preEventLowReturnFromD20Pct",
+            },
+
+            { header: "Price Data Source", key: "priceDataSource" },
+            { header: "Price Fetched At", key: "priceFetchedAt" },
+            { header: "Price Data Status", key: "priceDataStatus" },
+            { header: "Price Data Quality Flag", key: "priceDataQualityFlag" },
+            { header: "Notes", key: "notes" },
+        ],
+    },
+
+    postEventBehavior: {
+        name: "Post_Event_Behavior",
+        title: "Post-Event Behavior",
+        description:
+            "Node-only behavior sheet. Measures raw post-earnings price behavior from D0 to D+20.",
+        headerRow: 4,
+        firstDataRow: 5,
+        columns: [
+            { header: "Analysis ID", key: "analysisId" },
+            { header: "Screening ID", key: "screeningId" },
+            { header: "Ticker", key: "ticker" },
+            { header: "Company", key: "company" },
+            { header: "Screening Date", key: "screeningDate" },
+            { header: "Research Period", key: "researchPeriod" },
+            { header: "Resolved Earnings Date", key: "resolvedEarningsDate" },
+            { header: "Earnings Time", key: "earningsTime" },
+            { header: "Earnings Date Status", key: "earningsDateStatus" },
+            { header: "Earnings Date Source", key: "earningsDateSource" },
+
+            { header: "Post Event D0 Date", key: "postEventD0Date" },
+            { header: "Post Event D0 Price", key: "postEventD0Price" },
+
+            { header: "Price D0", key: "priceD0" },
+            { header: "Return D0 from D0 %", key: "returnD0FromD0Pct" },
+            { header: "Price D+1", key: "priceDPlus1" },
+            { header: "Return D+1 from D0 %", key: "returnDPlus1FromD0Pct" },
+            { header: "Price D+2", key: "priceDPlus2" },
+            { header: "Return D+2 from D0 %", key: "returnDPlus2FromD0Pct" },
+            { header: "Price D+3", key: "priceDPlus3" },
+            { header: "Return D+3 from D0 %", key: "returnDPlus3FromD0Pct" },
+            { header: "Price D+4", key: "priceDPlus4" },
+            { header: "Return D+4 from D0 %", key: "returnDPlus4FromD0Pct" },
+            { header: "Price D+5", key: "priceDPlus5" },
+            { header: "Return D+5 from D0 %", key: "returnDPlus5FromD0Pct" },
+            { header: "Price D+7", key: "priceDPlus7" },
+            { header: "Return D+7 from D0 %", key: "returnDPlus7FromD0Pct" },
+            { header: "Price D+10", key: "priceDPlus10" },
+            { header: "Return D+10 from D0 %", key: "returnDPlus10FromD0Pct" },
+            { header: "Price D+15", key: "priceDPlus15" },
+            { header: "Return D+15 from D0 %", key: "returnDPlus15FromD0Pct" },
+            { header: "Price D+20", key: "priceDPlus20" },
+            { header: "Return D+20 from D0 %", key: "returnDPlus20FromD0Pct" },
+
+            { header: "Post Event High Price", key: "postEventHighPrice" },
+            { header: "Post Event High Date", key: "postEventHighDate" },
+            {
+                header: "Post Event High Day Offset",
+                key: "postEventHighDayOffset",
+            },
+            {
+                header: "Post Event High Return from D0 %",
+                key: "postEventHighReturnFromD0Pct",
+            },
+            { header: "Post Event Low Price", key: "postEventLowPrice" },
+            { header: "Post Event Low Date", key: "postEventLowDate" },
+            {
+                header: "Post Event Low Day Offset",
+                key: "postEventLowDayOffset",
+            },
+            {
+                header: "Post Event Low Return from D0 %",
+                key: "postEventLowReturnFromD0Pct",
+            },
+
+            { header: "Price Data Source", key: "priceDataSource" },
+            { header: "Price Fetched At", key: "priceFetchedAt" },
+            { header: "Price Data Status", key: "priceDataStatus" },
+            { header: "Price Data Quality Flag", key: "priceDataQualityFlag" },
+            { header: "Notes", key: "notes" },
+        ],
+    },
+
+    prePostCombined: {
+        name: "Pre_Post_Combined",
+        title: "Pre/Post Combined",
+        description:
+            "Node-only preview sheet. Joins normalizedScore, Sector/Industry and raw Pre/Post Earnings return curves. No trading signals.",
+        headerRow: 4,
+        firstDataRow: 5,
+        columns: [
+            { header: "Analysis ID", key: "analysisId" },
+            { header: "Screening ID", key: "screeningId" },
+            { header: "Ticker", key: "ticker" },
+            { header: "Company", key: "company" },
+            { header: "Sector", key: "sector" },
+            { header: "Industry", key: "industry" },
+            { header: "Screening Date", key: "screeningDate" },
+            { header: "Research Period", key: "researchPeriod" },
+            { header: "Resolved Earnings Date", key: "resolvedEarningsDate" },
+            { header: "Earnings Time", key: "earningsTime" },
+            { header: "Normalized Score", key: "normalizedScore" },
+
+            {
+                header: "Return D-20 from D-20 %",
+                key: "returnDMinus20FromD20Pct",
+            },
+            {
+                header: "Return D-15 from D-20 %",
+                key: "returnDMinus15FromD20Pct",
+            },
+            {
+                header: "Return D-10 from D-20 %",
+                key: "returnDMinus10FromD20Pct",
+            },
+            {
+                header: "Return D-7 from D-20 %",
+                key: "returnDMinus7FromD20Pct",
+            },
+            {
+                header: "Return D-5 from D-20 %",
+                key: "returnDMinus5FromD20Pct",
+            },
+            {
+                header: "Return D-4 from D-20 %",
+                key: "returnDMinus4FromD20Pct",
+            },
+            {
+                header: "Return D-3 from D-20 %",
+                key: "returnDMinus3FromD20Pct",
+            },
+            {
+                header: "Return D-2 from D-20 %",
+                key: "returnDMinus2FromD20Pct",
+            },
+            {
+                header: "Return D-1 from D-20 %",
+                key: "returnDMinus1FromD20Pct",
+            },
+            { header: "Return D0 from D-20 %", key: "returnD0FromD20Pct" },
+            {
+                header: "Pre High Return from D-20 %",
+                key: "preEventHighReturnFromD20Pct",
+            },
+            { header: "Pre High Day Offset", key: "preEventHighDayOffset" },
+            {
+                header: "Pre Low Return from D-20 %",
+                key: "preEventLowReturnFromD20Pct",
+            },
+            { header: "Pre Low Day Offset", key: "preEventLowDayOffset" },
+            { header: "Pre Price Data Status", key: "prePriceDataStatus" },
+            {
+                header: "Pre Price Data Quality Flag",
+                key: "prePriceDataQualityFlag",
+            },
+
+            { header: "Return D0 from D0 %", key: "returnD0FromD0Pct" },
+            { header: "Return D+1 from D0 %", key: "returnDPlus1FromD0Pct" },
+            { header: "Return D+2 from D0 %", key: "returnDPlus2FromD0Pct" },
+            { header: "Return D+3 from D0 %", key: "returnDPlus3FromD0Pct" },
+            { header: "Return D+4 from D0 %", key: "returnDPlus4FromD0Pct" },
+            { header: "Return D+5 from D0 %", key: "returnDPlus5FromD0Pct" },
+            { header: "Return D+7 from D0 %", key: "returnDPlus7FromD0Pct" },
+            { header: "Return D+10 from D0 %", key: "returnDPlus10FromD0Pct" },
+            { header: "Return D+15 from D0 %", key: "returnDPlus15FromD0Pct" },
+            { header: "Return D+20 from D0 %", key: "returnDPlus20FromD0Pct" },
+            {
+                header: "Post High Return from D0 %",
+                key: "postEventHighReturnFromD0Pct",
+            },
+            { header: "Post High Day Offset", key: "postEventHighDayOffset" },
+            {
+                header: "Post Low Return from D0 %",
+                key: "postEventLowReturnFromD0Pct",
+            },
+            { header: "Post Low Day Offset", key: "postEventLowDayOffset" },
+            { header: "Post Price Data Status", key: "postPriceDataStatus" },
+            {
+                header: "Post Price Data Quality Flag",
+                key: "postPriceDataQualityFlag",
+            },
         ],
     },
 };
@@ -363,6 +650,10 @@ async function main() {
     const screeningRows = await readDataArray(INPUTS.screening);
     const candidateScoreRows = await readDataArray(INPUTS.candidateScore);
 
+    const preEventBehaviorRows = await readDataArray(INPUTS.preEventBehavior);
+    const postEventBehaviorRows = await readDataArray(INPUTS.postEventBehavior);
+    const prePostCombinedRows = await readDataArray(INPUTS.prePostCombined);
+
     const workbook = new ExcelJS.Workbook();
 
     workbook.creator = "small-cap-trading-app";
@@ -371,6 +662,9 @@ async function main() {
     createSheet(workbook, SHEETS.importRawScreening, importRawScreeningRows);
     createSheet(workbook, SHEETS.screening, screeningRows);
     createSheet(workbook, SHEETS.candidateScore, candidateScoreRows);
+    createSheet(workbook, SHEETS.preEventBehavior, preEventBehaviorRows);
+    createSheet(workbook, SHEETS.postEventBehavior, postEventBehaviorRows);
+    createSheet(workbook, SHEETS.prePostCombined, prePostCombinedRows);
 
     await workbook.xlsx.writeFile(OUTPUT_EXCEL_PATH);
 
@@ -382,6 +676,9 @@ async function main() {
     console.log(
         `Pre_Event_Candidate_Score Zeilen: ${candidateScoreRows.length}`,
     );
+    console.log(`Pre_Event_Behavior Zeilen: ${preEventBehaviorRows.length}`);
+    console.log(`Post_Event_Behavior Zeilen: ${postEventBehaviorRows.length}`);
+    console.log(`Pre_Post_Combined Zeilen: ${prePostCombinedRows.length}`);
 }
 
 main().catch((error) => {

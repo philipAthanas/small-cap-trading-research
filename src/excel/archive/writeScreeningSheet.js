@@ -10,7 +10,7 @@
 
 import ExcelJS from "exceljs";
 import fs from "node:fs/promises";
-import { config } from "../config.js";
+import { config } from "../../config.js";
 
 const INPUT_JSON_PATH = "output/screening.json";
 const OUTPUT_EXCEL_PATH = config.excel.outputPath;

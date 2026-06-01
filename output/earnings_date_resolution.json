@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-06-01T10:49:51.441Z",
+    "createdAt": "2026-06-01T19:26:11.914Z",
     "source": "EARNINGS_DATE_RESOLUTION",
     "inputFile": "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\output\\pre_event_candidate_score.json",
     "rowCountInput": 8,
@@ -10,8 +10,8 @@
   },
   "data": [
     {
-      "screeningId": "TALK_PENDING_2026-06-01T10-16-43Z",
-      "analysisId": "AN_TALK_PENDING_2026-06-01T10-16-43Z",
+      "screeningId": "TALK_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_TALK_PENDING_2026-06-01T14-43-54Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
       "screeningDate": "2026-05-28",
@@ -24,12 +24,12 @@
       "earningsDateConfidence": "MEDIUM",
       "providerAgreement": false,
       "cacheHit": true,
-      "resolvedAt": "2026-06-01T10:49:51.441Z",
+      "resolvedAt": "2026-06-01T19:26:11.914Z",
       "notes": "Earnings date resolved by external provider."
     },
     {
-      "screeningId": "BLDE_PENDING_2026-06-01T10-16-43Z",
-      "analysisId": "AN_BLDE_PENDING_2026-06-01T10-16-43Z",
+      "screeningId": "BLDE_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_BLDE_PENDING_2026-06-01T14-43-54Z",
       "ticker": "BLDE",
       "company": "Blade Air Mobility, Inc.",
       "screeningDate": "2026-05-28",
@@ -42,12 +42,12 @@
       "earningsDateConfidence": "NONE",
       "providerAgreement": false,
       "cacheHit": true,
-      "resolvedAt": "2026-06-01T10:49:51.441Z",
+      "resolvedAt": "2026-06-01T19:26:11.914Z",
       "notes": "EarningsAPI request failed: 404 Not Found - {\"error\":\"Symbol snapshot not found\"}"
     },
     {
-      "screeningId": "DNA_PENDING_2026-06-01T10-16-43Z",
-      "analysisId": "AN_DNA_PENDING_2026-06-01T10-16-43Z",
+      "screeningId": "DNA_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_DNA_PENDING_2026-06-01T14-43-54Z",
       "ticker": "DNA",
       "company": "Ginkgo Bioworks Holdings, Inc.",
       "screeningDate": "2026-05-28",
@@ -60,12 +60,12 @@
       "earningsDateConfidence": "MEDIUM",
       "providerAgreement": false,
       "cacheHit": true,
-      "resolvedAt": "2026-06-01T10:49:51.441Z",
+      "resolvedAt": "2026-06-01T19:26:11.914Z",
       "notes": "Earnings date resolved by external provider."
     },
     {
-      "screeningId": "BBAI_PENDING_2026-06-01T10-16-43Z",
-      "analysisId": "AN_BBAI_PENDING_2026-06-01T10-16-43Z",
+      "screeningId": "BBAI_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_BBAI_PENDING_2026-06-01T14-43-54Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "screeningDate": "2026-05-28",
@@ -78,12 +78,12 @@
       "earningsDateConfidence": "MEDIUM",
       "providerAgreement": false,
       "cacheHit": true,
-      "resolvedAt": "2026-06-01T10:49:51.441Z",
+      "resolvedAt": "2026-06-01T19:26:11.914Z",
       "notes": "Earnings date resolved by external provider."
     },
     {
-      "screeningId": "AI_PENDING_2026-06-01T10-16-43Z",
-      "analysisId": "AN_AI_PENDING_2026-06-01T10-16-43Z",
+      "screeningId": "AI_PENDING_2026-06-01T14-43-54Z",
+      "analysisId": "AN_AI_PENDING_2026-06-01T14-43-54Z",
       "ticker": "AI",
       "company": "C3.ai, Inc.",
       "screeningDate": "2026-05-28",
@@ -96,7 +96,7 @@
       "earningsDateConfidence": "HIGH",
       "providerAgreement": false,
       "cacheHit": true,
-      "resolvedAt": "2026-06-01T10:49:51.441Z",
+      "resolvedAt": "2026-06-01T19:26:11.914Z",
       "notes": "Earnings date resolved by external provider."
     }
   ]
