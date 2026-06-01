@@ -1,0 +1,1115 @@
+{
+  "EARNINGS_API:TALK:2026-05-01": {
+    "ticker": "TALK",
+    "company": "Talkspace, Inc.",
+    "resolvedEarningsDate": "2026-05-26",
+    "earningsTime": "UNKNOWN",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "MEDIUM",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-26",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": null,
+        "epsEstimate": 0.02,
+        "eps": 0,
+        "revenue": 61679000,
+        "revenueEstimate": 63323490
+      },
+      {
+        "date": "2026-02-19",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.03,
+        "revenue": 62998000,
+        "revenueEstimate": 61919200
+      },
+      {
+        "date": "2025-10-30",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.02,
+        "revenue": 59381000,
+        "revenueEstimate": 57451860
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.01,
+        "eps": 0,
+        "revenue": 54310000,
+        "revenueEstimate": 57568830
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0,
+        "eps": 0,
+        "revenue": 52182000,
+        "revenueEstimate": 54105570
+      },
+      {
+        "date": "2025-02-20",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.01,
+        "eps": 0.01,
+        "revenue": 48720000,
+        "revenueEstimate": 54373000
+      },
+      {
+        "date": "2024-10-29",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.01,
+        "eps": 0.01,
+        "revenue": 47399000,
+        "revenueEstimate": 49671670
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0,
+        "eps": 0,
+        "revenue": 46058000,
+        "revenueEstimate": 45410000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.02,
+        "eps": -0.01,
+        "revenue": 45416000,
+        "revenueEstimate": 44500000
+      },
+      {
+        "date": "2024-02-22",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.04,
+        "eps": -0.01,
+        "revenue": 42418000,
+        "revenueEstimate": 38790000
+      },
+      {
+        "date": "2023-11-02",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.03,
+        "eps": -0.03,
+        "revenue": 38646000,
+        "revenueEstimate": 36170000
+      },
+      {
+        "date": "2023-07-27",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.06,
+        "eps": -0.03,
+        "revenue": 35645000,
+        "revenueEstimate": 36170000
+      },
+      {
+        "date": "2023-05-02",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.07,
+        "eps": -0.05,
+        "revenue": 33336000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-21",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.08,
+        "revenue": 30241000,
+        "revenueEstimate": 31060000
+      },
+      {
+        "date": "2022-11-08",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.13,
+        "eps": -0.11,
+        "revenue": 29332000,
+        "revenueEstimate": 29754250
+      },
+      {
+        "date": "2022-08-08",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.15,
+        "revenue": 29844000,
+        "revenueEstimate": 31023750
+      },
+      {
+        "date": "2022-05-03",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.14,
+        "eps": -0.13,
+        "revenue": 30150000,
+        "revenueEstimate": 29185400
+      },
+      {
+        "date": "2022-02-22",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.14,
+        "eps": -0.17,
+        "revenue": 29172000,
+        "revenueEstimate": 28802000
+      },
+      {
+        "date": "2021-11-15",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.12,
+        "revenue": 26359000,
+        "revenueEstimate": 31920000
+      },
+      {
+        "date": "2021-08-09",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -1.15,
+        "revenue": 30983000,
+        "revenueEstimate": 30983000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:TALK:2026-05-28": {
+    "ticker": "TALK",
+    "company": "Talkspace, Inc.",
+    "resolvedEarningsDate": "2026-08-04",
+    "earningsTime": "UNKNOWN",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "MEDIUM",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-26",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": null,
+        "epsEstimate": 0.02,
+        "eps": 0,
+        "revenue": 61679000,
+        "revenueEstimate": 63323490
+      },
+      {
+        "date": "2026-02-19",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.03,
+        "revenue": 62998000,
+        "revenueEstimate": 61919200
+      },
+      {
+        "date": "2025-10-30",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.02,
+        "revenue": 59381000,
+        "revenueEstimate": 57451860
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.01,
+        "eps": 0,
+        "revenue": 54310000,
+        "revenueEstimate": 57568830
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0,
+        "eps": 0,
+        "revenue": 52182000,
+        "revenueEstimate": 54105570
+      },
+      {
+        "date": "2025-02-20",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.01,
+        "eps": 0.01,
+        "revenue": 48720000,
+        "revenueEstimate": 54373000
+      },
+      {
+        "date": "2024-10-29",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.01,
+        "eps": 0.01,
+        "revenue": 47399000,
+        "revenueEstimate": 49671670
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0,
+        "eps": 0,
+        "revenue": 46058000,
+        "revenueEstimate": 45410000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.02,
+        "eps": -0.01,
+        "revenue": 45416000,
+        "revenueEstimate": 44500000
+      },
+      {
+        "date": "2024-02-22",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.04,
+        "eps": -0.01,
+        "revenue": 42418000,
+        "revenueEstimate": 38790000
+      },
+      {
+        "date": "2023-11-02",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.03,
+        "eps": -0.03,
+        "revenue": 38646000,
+        "revenueEstimate": 36170000
+      },
+      {
+        "date": "2023-07-27",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.06,
+        "eps": -0.03,
+        "revenue": 35645000,
+        "revenueEstimate": 36170000
+      },
+      {
+        "date": "2023-05-02",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.07,
+        "eps": -0.05,
+        "revenue": 33336000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-21",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.08,
+        "revenue": 30241000,
+        "revenueEstimate": 31060000
+      },
+      {
+        "date": "2022-11-08",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.13,
+        "eps": -0.11,
+        "revenue": 29332000,
+        "revenueEstimate": 29754250
+      },
+      {
+        "date": "2022-08-08",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.15,
+        "revenue": 29844000,
+        "revenueEstimate": 31023750
+      },
+      {
+        "date": "2022-05-03",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.14,
+        "eps": -0.13,
+        "revenue": 30150000,
+        "revenueEstimate": 29185400
+      },
+      {
+        "date": "2022-02-22",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.14,
+        "eps": -0.17,
+        "revenue": 29172000,
+        "revenueEstimate": 28802000
+      },
+      {
+        "date": "2021-11-15",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.12,
+        "revenue": 26359000,
+        "revenueEstimate": 31920000
+      },
+      {
+        "date": "2021-08-09",
+        "symbol": "TALK",
+        "name": "Talkspace, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -1.15,
+        "revenue": 30983000,
+        "revenueEstimate": 30983000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:BLDE:2026-05-28": {
+    "ticker": "BLDE",
+    "company": "Blade Air Mobility, Inc.",
+    "resolvedEarningsDate": null,
+    "earningsTime": "UNKNOWN",
+    "earningsDateStatus": "MISSING",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "NONE",
+    "providerAgreement": false,
+    "rawProviderResponse": null,
+    "error": "EarningsAPI request failed: 404 Not Found - {\"error\":\"Symbol snapshot not found\"}",
+    "cacheHit": false
+  },
+  "EARNINGS_API:DNA:2026-05-28": {
+    "ticker": "DNA",
+    "company": "Ginkgo Bioworks Holdings, Inc.",
+    "resolvedEarningsDate": "2026-08-06",
+    "earningsTime": "UNKNOWN",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "MEDIUM",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.21115,
+        "eps": -1.28,
+        "revenue": 19474000,
+        "revenueEstimate": 42928270
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.8,
+        "eps": -1.42,
+        "revenue": 33000000,
+        "revenueEstimate": 37091530
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.24,
+        "eps": -1.45,
+        "revenue": 38837000,
+        "revenueEstimate": 37567540
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.44,
+        "eps": -1.1,
+        "revenue": 49604000,
+        "revenueEstimate": 38945100
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.23,
+        "eps": -1.58,
+        "revenue": 48318000,
+        "revenueEstimate": 41595180
+      },
+      {
+        "date": "2025-02-25",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.45,
+        "eps": -1.82,
+        "revenue": 43847000,
+        "revenueEstimate": 38695200
+      },
+      {
+        "date": "2024-11-12",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -2.4,
+        "eps": -1.08,
+        "revenue": 89046000,
+        "revenueEstimate": 44428250
+      },
+      {
+        "date": "2024-08-08",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.08,
+        "revenue": 56206000,
+        "revenueEstimate": 45000000
+      },
+      {
+        "date": "2024-05-09",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.08,
+        "revenue": 37944000,
+        "revenueEstimate": 43710000
+      },
+      {
+        "date": "2024-02-29",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.09,
+        "revenue": 34755000,
+        "revenueEstimate": 46040000
+      },
+      {
+        "date": "2023-11-08",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.09,
+        "revenue": 55430000,
+        "revenueEstimate": 42530000
+      },
+      {
+        "date": "2023-08-09",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.09,
+        "revenue": 80568000,
+        "revenueEstimate": 52190000
+      },
+      {
+        "date": "2023-05-10",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.08,
+        "revenue": 80702000,
+        "revenueEstimate": 71580000
+      },
+      {
+        "date": "2023-03-01",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.3,
+        "eps": -0.04,
+        "revenue": 98285000,
+        "revenueEstimate": 71680000
+      },
+      {
+        "date": "2022-11-14",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.25,
+        "eps": -0.4,
+        "revenue": 66398000,
+        "revenueEstimate": 60351257
+      },
+      {
+        "date": "2022-08-15",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.41,
+        "revenue": 144618000,
+        "revenueEstimate": 78833366
+      },
+      {
+        "date": "2022-05-16",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": -0.05,
+        "revenue": 168405000,
+        "revenueEstimate": 105665606
+      },
+      {
+        "date": "2022-03-28",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.01,
+        "revenue": 148494000,
+        "revenueEstimate": 94813556
+      },
+      {
+        "date": "2021-11-15",
+        "symbol": "DNA",
+        "name": "Ginkgo Bioworks Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.04,
+        "eps": -0.07,
+        "revenue": 77610000,
+        "revenueEstimate": 55200000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:BBAI:2026-05-28": {
+    "ticker": "BBAI",
+    "company": "BigBear.ai Holdings, Inc.",
+    "resolvedEarningsDate": "2026-08-10",
+    "earningsTime": "UNKNOWN",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "MEDIUM",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-10",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.08,
+        "revenue": 34435000,
+        "revenueEstimate": 33598330
+      },
+      {
+        "date": "2026-03-02",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.04,
+        "revenue": 27300000,
+        "revenueEstimate": 33315670
+      },
+      {
+        "date": "2025-11-10",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.06,
+        "eps": -0.07,
+        "revenue": 33143000,
+        "revenueEstimate": 33308670
+      },
+      {
+        "date": "2025-08-11",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.06,
+        "revenue": 32472000,
+        "revenueEstimate": 40412000
+      },
+      {
+        "date": "2025-05-01",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.06,
+        "eps": -0.1,
+        "revenue": 34757000,
+        "revenueEstimate": 36262000
+      },
+      {
+        "date": "2025-03-06",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.04,
+        "revenue": 43827000,
+        "revenueEstimate": 54618000
+      },
+      {
+        "date": "2024-11-05",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.05,
+        "revenue": 41505000,
+        "revenueEstimate": 53549000
+      },
+      {
+        "date": "2024-08-01",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.04,
+        "revenue": 39783000,
+        "revenueEstimate": 46030000
+      },
+      {
+        "date": "2024-05-02",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.22,
+        "revenue": 33121000,
+        "revenueEstimate": 47240000
+      },
+      {
+        "date": "2024-03-07",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.14,
+        "revenue": 40563000,
+        "revenueEstimate": 42750000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": 0.03,
+        "revenue": 33988000,
+        "revenueEstimate": 42630000
+      },
+      {
+        "date": "2023-08-08",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.12,
+        "revenue": 38459000,
+        "revenueEstimate": 39310000
+      },
+      {
+        "date": "2023-05-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.19,
+        "revenue": 42154000,
+        "revenueEstimate": 39310000
+      },
+      {
+        "date": "2023-03-13",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.1,
+        "eps": -0.23,
+        "revenue": 40357000,
+        "revenueEstimate": 37370000
+      },
+      {
+        "date": "2022-11-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.13,
+        "revenue": 40651000,
+        "revenueEstimate": 39912000
+      },
+      {
+        "date": "2022-08-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.45,
+        "revenue": 37613000,
+        "revenueEstimate": 40870000
+      },
+      {
+        "date": "2022-05-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.09,
+        "revenue": 36390000,
+        "revenueEstimate": 35522667
+      },
+      {
+        "date": "2022-03-17",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.02,
+        "eps": -0.7,
+        "revenue": 33478000,
+        "revenueEstimate": 42229000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:AI:2026-05-28": {
+    "ticker": "AI",
+    "company": "C3.ai, Inc.",
+    "resolvedEarningsDate": "2026-05-27",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-05-27",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.74,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": 51600000
+      },
+      {
+        "date": "2026-02-25",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.73,
+        "eps": -0.94,
+        "revenue": 53260000,
+        "revenueEstimate": 75559960
+      },
+      {
+        "date": "2025-12-03",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.76,
+        "eps": -0.75,
+        "revenue": 75147000,
+        "revenueEstimate": 74870278
+      },
+      {
+        "date": "2025-09-03",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.81,
+        "eps": -0.86,
+        "revenue": 70261000,
+        "revenueEstimate": 74860300
+      },
+      {
+        "date": "2025-05-28",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.67,
+        "eps": -0.59,
+        "revenue": 108723000,
+        "revenueEstimate": 107760154
+      },
+      {
+        "date": "2025-02-26",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.7,
+        "eps": -0.62,
+        "revenue": 98782000,
+        "revenueEstimate": 108293160
+      },
+      {
+        "date": "2024-12-09",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.59,
+        "eps": -0.52,
+        "revenue": 94338000,
+        "revenueEstimate": 91021466
+      },
+      {
+        "date": "2024-09-04",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.58,
+        "eps": -0.5,
+        "revenue": 87213000,
+        "revenueEstimate": 86938868
+      },
+      {
+        "date": "2024-05-29",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.77,
+        "eps": -0.59,
+        "revenue": 86590000,
+        "revenueEstimate": 84388009
+      },
+      {
+        "date": "2024-02-28",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.73,
+        "eps": -0.6,
+        "revenue": 78401000,
+        "revenueEstimate": 76140000
+      },
+      {
+        "date": "2023-12-06",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.65,
+        "eps": -0.59,
+        "revenue": 73229000,
+        "revenueEstimate": 74330000
+      },
+      {
+        "date": "2023-09-06",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.62,
+        "eps": -0.56,
+        "revenue": 72362000,
+        "revenueEstimate": 71590000
+      },
+      {
+        "date": "2023-05-31",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.66,
+        "eps": -0.58,
+        "revenue": 72410000,
+        "revenueEstimate": 71320000
+      },
+      {
+        "date": "2023-03-02",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.69,
+        "eps": -0.57,
+        "revenue": 66669000,
+        "revenueEstimate": 64222309
+      },
+      {
+        "date": "2022-12-07",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.61,
+        "eps": -0.63,
+        "revenue": 62408000,
+        "revenueEstimate": 60814764
+      },
+      {
+        "date": "2022-08-31",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.56,
+        "eps": -0.67,
+        "revenue": 65308000,
+        "revenueEstimate": 66021179
+      },
+      {
+        "date": "2022-06-01",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.58,
+        "eps": -0.55,
+        "revenue": 72317000,
+        "revenueEstimate": 71265387
+      },
+      {
+        "date": "2022-03-02",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.63,
+        "eps": -0.38,
+        "revenue": 69773000,
+        "revenueEstimate": 67157964
+      },
+      {
+        "date": "2021-12-01",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.47,
+        "eps": -0.23,
+        "revenue": 58263000,
+        "revenueEstimate": 66780000
+      },
+      {
+        "date": "2021-09-01",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.32,
+        "eps": -0.23,
+        "revenue": 52406000,
+        "revenueEstimate": 67145187
+      },
+      {
+        "date": "2021-06-02",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.29,
+        "eps": -0.24,
+        "revenue": 52284000,
+        "revenueEstimate": 56305846
+      },
+      {
+        "date": "2021-03-01",
+        "symbol": "AI",
+        "name": "C3.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.17,
+        "eps": -0.23,
+        "revenue": 49109000,
+        "revenueEstimate": 58316937
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  }
+}

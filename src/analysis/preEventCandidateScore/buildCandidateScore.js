@@ -42,7 +42,9 @@ function buildCandidateRow(row) {
         screeningId: row.screeningId,
         ticker: row.ticker,
         company: row.company,
-        earningsDate: row.earningsDate,
+        screeningDate: row.screeningDate ?? null,
+        researchPeriod: row.researchPeriod ?? null,
+        earningsDate: row.earningsDate ?? null,
 
         analysisReadiness,
         filterReason: row.filterReason,
@@ -58,7 +60,8 @@ function buildCandidateRow(row) {
         universePass: row.universePass,
         coverageQualityFlag: row.coverageQualityFlag,
 
-        dataSource: row.dataSource,
+        screeningDataSource: row.screeningDataSource ?? null,
+        earningsDateSource: row.earningsDateSource ?? null,
         screeningFetchedAt: row.fetchedAt,
     };
 }
@@ -67,7 +70,7 @@ async function enrichCandidateWithFinancials(candidate, apiKey) {
     const financialRawData = await fetchFinancialRawData({
         ticker: candidate.ticker,
         apiKey,
-        screeningDate: candidate.screeningFetchedAt,
+        screeningDate: candidate.screeningDate,
     });
 
     const enrichedCandidate = {

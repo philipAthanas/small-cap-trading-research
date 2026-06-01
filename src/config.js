@@ -17,6 +17,11 @@ export const config = {
     range: "2y",
     interval: "1d",
 
+    research: {
+        screeningDate: "2026-05-28",
+        researchPeriod: "2026_Q2",
+    },
+
     earnings: {
         from: CURRENT_YEAR_START,
         to: CURRENT_YEAR_END,

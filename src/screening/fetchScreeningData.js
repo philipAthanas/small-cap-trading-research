@@ -12,7 +12,6 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { config } from "../config.js";
 import { createScreeningId } from "./utils/screeningUtils.js";
-import { fetchEarnings } from "../trades/fetchEarnings.js";
 
 const SCREENING_TICKERS = config.earnings.symbols;
 
@@ -71,13 +70,16 @@ function buildScreeningCsv(rows) {
         "screeningId",
         "ticker",
         "company",
+        "screeningDate",
+        "researchPeriod",
         "earningsDate",
         "marketCap",
         "price",
         "averageVolume",
         "revenueGrowthYoY",
         "avgDailyDollarVolume",
-        "dataSource",
+        "screeningDataSource",
+        "earningsDateSource",
         "fetchedAt",
     ];
 
@@ -98,7 +100,7 @@ function buildScreeningCsv(rows) {
  * Keine Screening-Entscheidungen wie priceFloorPass, liquidityPass,
  * universePass, filterReason oder coverageQualityFlag.
  */
-async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
+async function fetchScreeningRawFields(ticker, fetchedAt) {
     const profileUrl = buildUrl("/stable/profile", { symbol: ticker });
     const growthUrl = buildUrl("/stable/income-statement-growth", {
         symbol: ticker,
@@ -127,16 +129,19 @@ async function fetchScreeningRawFields(ticker, fetchedAt, earningsDate) {
             : null;
 
     return {
-        screeningId: createScreeningId(ticker, earningsDate, fetchedAt),
+        screeningId: createScreeningId(ticker, null, fetchedAt),
         ticker,
         company: profile?.companyName ?? null,
-        earningsDate,
+        screeningDate: config.research.screeningDate,
+        researchPeriod: config.research.researchPeriod,
+        earningsDate: null,
         marketCap,
         price,
         averageVolume,
         revenueGrowthYoY,
         avgDailyDollarVolume,
-        dataSource: "FMP",
+        screeningDataSource: "FMP",
+        earningsDateSource: null,
         fetchedAt,
     };
 }
@@ -146,47 +151,37 @@ async function fetchAllScreeningRawFields() {
 
     const fetchedAt = new Date().toISOString();
 
-    const earningsRows = await fetchEarnings({
-        from: config.earnings.from,
-        to: config.earnings.to,
-        symbols: SCREENING_TICKERS,
-    });
-
-    const earningsByTicker = new Map(
-        earningsRows.map((row) => [
-            String(row.symbol || "").toUpperCase(),
-            row.date ?? null,
-        ]),
-    );
-
     for (const ticker of SCREENING_TICKERS) {
         try {
             console.log(`Lade Screening-Rohdaten für ${ticker} ...`);
 
             const normalizedTicker = String(ticker).toUpperCase();
-            const earningsDate = earningsByTicker.get(normalizedTicker) ?? null;
 
             const row = await fetchScreeningRawFields(
                 normalizedTicker,
                 fetchedAt,
-                earningsDate,
             );
 
             results.push(row);
         } catch (error) {
+            const errorMessage =
+                error instanceof Error ? error.message : String(error);
             results.push({
                 screeningId: createScreeningId(ticker, null, fetchedAt),
                 ticker,
                 company: null,
+                screeningDate: config.research.screeningDate,
+                researchPeriod: config.research.researchPeriod,
                 earningsDate: null,
                 marketCap: null,
                 price: null,
                 averageVolume: null,
                 revenueGrowthYoY: null,
                 avgDailyDollarVolume: null,
-                dataSource: "FMP",
+                screeningDataSource: "FMP",
+                earningsDateSource: null,
                 fetchedAt,
-                error: error.message,
+                error: errorMessage,
             });
         }
     }

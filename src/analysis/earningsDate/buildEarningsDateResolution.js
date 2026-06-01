@@ -69,6 +69,7 @@ async function resolveFromExistingInput(row, resolvedAt) {
             company: row.company ?? null,
 
             screeningDate: row.screeningDate ?? null,
+            researchPeriod: row.researchPeriod ?? null,
 
             inputEarningsDate: row.earningsDate ?? null,
             resolvedEarningsDate: row.earningsDate,
@@ -86,7 +87,33 @@ async function resolveFromExistingInput(row, resolvedAt) {
         };
     }
 
-    const referenceDate = row.screeningDate ?? "2026-05-01";
+    const referenceDate = row.screeningDate;
+
+    if (!referenceDate) {
+        return {
+            screeningId: row.screeningId ?? null,
+            analysisId: row.analysisId ?? null,
+            ticker: row.ticker ?? null,
+            company: row.company ?? null,
+
+            screeningDate: null,
+            researchPeriod: row.researchPeriod ?? null,
+
+            inputEarningsDate: null,
+            resolvedEarningsDate: null,
+            earningsTime: "UNKNOWN",
+
+            earningsDateStatus: "MISSING",
+            earningsDateSource: null,
+            earningsDateConfidence: "LOW",
+
+            providerAgreement: false,
+            cacheHit: false,
+            resolvedAt,
+
+            notes: "Missing screeningDate; earnings date resolution skipped.",
+        };
+    }
 
     const providerResult = await resolveEarningsDate({
         ticker: row.ticker,
@@ -102,6 +129,7 @@ async function resolveFromExistingInput(row, resolvedAt) {
         company: row.company ?? null,
 
         screeningDate: row.screeningDate ?? null,
+        researchPeriod: row.researchPeriod ?? null,
 
         inputEarningsDate: null,
         resolvedEarningsDate: providerResult.resolvedEarningsDate,
@@ -112,7 +140,7 @@ async function resolveFromExistingInput(row, resolvedAt) {
         earningsDateConfidence: providerResult.earningsDateConfidence,
 
         providerAgreement: providerResult.providerAgreement,
-        cacheHit: false,
+        cacheHit: providerResult.cacheHit ?? false,
         resolvedAt,
 
         notes: providerResult.error

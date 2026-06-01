@@ -1,8 +1,11 @@
 import dotenv from "dotenv";
+import fs from "fs";
+import path from "path";
 
 dotenv.config();
 
 const EARNINGS_API_BASE_URL = "https://api.earningsapi.com/v1";
+const CACHE_PATH = path.resolve("data/cache/earnings_dates_cache.json");
 
 function requireApiKey(provider) {
     if (provider === "EARNINGS_API") {
@@ -16,6 +19,38 @@ function requireApiKey(provider) {
     }
 
     throw new Error(`Unsupported earnings date provider: ${provider}`);
+}
+
+function readEarningsDateCache() {
+    if (!fs.existsSync(CACHE_PATH)) {
+        return {};
+    }
+
+    const raw = fs.readFileSync(CACHE_PATH, "utf-8");
+
+    if (!raw.trim()) {
+        return {};
+    }
+
+    return JSON.parse(raw);
+}
+
+function writeEarningsDateCache(cache) {
+    const cacheDir = path.dirname(CACHE_PATH);
+
+    if (!fs.existsSync(cacheDir)) {
+        fs.mkdirSync(cacheDir, { recursive: true });
+    }
+
+    fs.writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 2), "utf-8");
+}
+
+function buildCacheKey({ provider, ticker, referenceDate }) {
+    const normalizedProvider = provider ?? "UNKNOWN_PROVIDER";
+    const normalizedTicker = ticker?.toUpperCase() ?? "UNKNOWN_TICKER";
+    const normalizedReferenceDate = referenceDate ?? "NO_REFERENCE_DATE";
+
+    return `${normalizedProvider}:${normalizedTicker}:${normalizedReferenceDate}`;
 }
 
 function normalizeEarningsTime(value) {
@@ -171,6 +206,21 @@ export async function resolveEarningsDate({
         };
     }
 
+    const cacheKey = buildCacheKey({
+        provider,
+        ticker,
+        referenceDate,
+    });
+
+    const cache = readEarningsDateCache();
+
+    if (cache[cacheKey]) {
+        return {
+            ...cache[cacheKey],
+            cacheHit: true,
+        };
+    }
+
     if (provider === "EARNINGS_API") {
         const result = await fetchFromEarningsApi({
             ticker,
@@ -178,7 +228,7 @@ export async function resolveEarningsDate({
         });
 
         if (!result.success) {
-            return {
+            const resolvedResult = {
                 ticker,
                 company,
                 resolvedEarningsDate: null,
@@ -189,10 +239,16 @@ export async function resolveEarningsDate({
                 providerAgreement: false,
                 rawProviderResponse: result.rawResponse,
                 error: result.error,
+                cacheHit: false,
             };
+
+            cache[cacheKey] = resolvedResult;
+            writeEarningsDateCache(cache);
+
+            return resolvedResult;
         }
 
-        return {
+        const resolvedResult = {
             ticker,
             company,
             resolvedEarningsDate: result.earningsDate,
@@ -203,7 +259,13 @@ export async function resolveEarningsDate({
             providerAgreement: false,
             rawProviderResponse: result.rawResponse,
             error: null,
+            cacheHit: false,
         };
+
+        cache[cacheKey] = resolvedResult;
+        writeEarningsDateCache(cache);
+
+        return resolvedResult;
     }
 
     throw new Error(`Unsupported earnings date provider: ${provider}`);

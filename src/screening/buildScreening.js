@@ -75,7 +75,8 @@ function calculateCoverageQualityFlag(row) {
         row.screeningId,
         row.ticker,
         row.company,
-        row.earningsDate,
+        row.screeningDate,
+        row.researchPeriod,
         row.marketCap,
         row.price,
         row.avgDailyDollarVolume,
@@ -137,7 +138,9 @@ function buildScreeningRow(row) {
         screeningId: row.screeningId,
         ticker: row.ticker,
         company: row.company,
-        earningsDate: row.earningsDate,
+        screeningDate: row.screeningDate ?? null,
+        researchPeriod: row.researchPeriod ?? null,
+        earningsDate: row.earningsDate ?? null,
         marketCap: row.marketCap,
         price: row.price,
         averageVolume: row.averageVolume,
@@ -151,7 +154,8 @@ function buildScreeningRow(row) {
         filterReason: calculateFilterReason({ marketCapPass }),
         coverageQualityFlag,
 
-        dataSource: row.dataSource,
+        screeningDataSource: row.screeningDataSource ?? null,
+        earningsDateSource: row.earningsDateSource ?? null,
         fetchedAt: row.fetchedAt,
     };
 
