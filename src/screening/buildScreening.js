@@ -138,6 +138,8 @@ function buildScreeningRow(row) {
         screeningId: row.screeningId,
         ticker: row.ticker,
         company: row.company,
+        sector: row.sector ?? null,
+        industry: row.industry ?? null,
         screeningDate: row.screeningDate ?? null,
         researchPeriod: row.researchPeriod ?? null,
         earningsDate: row.earningsDate ?? null,
