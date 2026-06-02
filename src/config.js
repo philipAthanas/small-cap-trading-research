@@ -16,7 +16,7 @@ export const config = {
         outputPath: "output/universe_candidates.json",
 
         // Erst klein testen, nicht sofort massiv skalieren.
-        limit: 100,
+        limit: 200,
 
         // Technische Vorauswahl über FMP.
         country: "US",

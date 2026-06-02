@@ -161,6 +161,14 @@ function mapUniverseRow(row) {
     };
 }
 
+function isAllowedExchange(row) {
+    const exchange = String(row.exchange ?? "").toUpperCase();
+
+    const allowedExchanges = ["NASDAQ", "NYSE", "AMEX"];
+
+    return allowedExchanges.includes(exchange);
+}
+
 /**
  * Harte fachliche Mindestprüfung.
  *
@@ -172,6 +180,7 @@ function mapUniverseRow(row) {
 function applyLocalUniverseFilters(row) {
     const sectorExcluded = isExcludedSector(row);
     const minimumPrice = config.screening.minimumPrice;
+    const exchangeAllowed = isAllowedExchange(row);
     const minimumMarketCap = config.screening.minimumMarketCap;
     const maximumMarketCap = config.screening.maximumMarketCap;
     const minimumAvgDailyDollarVolume =
@@ -186,7 +195,7 @@ function applyLocalUniverseFilters(row) {
               row.marketCap <= maximumMarketCap
             : false;
 
-    const liquidityPass =
+    const liquidityPreCheck =
         typeof row.avgDailyDollarVolume === "number"
             ? row.avgDailyDollarVolume >= minimumAvgDailyDollarVolume
             : null;
@@ -197,9 +206,9 @@ function applyLocalUniverseFilters(row) {
         row.ticker !== null &&
         pricePass === true &&
         marketCapPass === true &&
-        liquidityPass !== false &&
         securityTypeExcluded === false &&
-        sectorExcluded === false;
+        sectorExcluded === false &&
+        exchangeAllowed === true;
 
     const filterReasons = [];
 
@@ -219,11 +228,11 @@ function applyLocalUniverseFilters(row) {
         filterReasons.push("MARKET_CAP_OUT_OF_RANGE");
     }
 
-    if (liquidityPass === false) {
-        filterReasons.push("LIQUIDITY_BELOW_MINIMUM");
+    if (liquidityPreCheck === false) {
+        filterReasons.push("LIQUIDITY_BELOW_MINIMUM_IN_SCREENER");
     }
 
-    if (liquidityPass === null) {
+    if (liquidityPreCheck === null) {
         filterReasons.push("LIQUIDITY_NOT_AVAILABLE_IN_SCREENER");
     }
 
@@ -231,13 +240,18 @@ function applyLocalUniverseFilters(row) {
         filterReasons.push("EXCLUDED_SECTOR");
     }
 
+    if (!exchangeAllowed) {
+        filterReasons.push("EXCLUDED_EXCHANGE");
+    }
+
     return {
         ...row,
         universePricePass: pricePass,
         universeMarketCapPass: marketCapPass,
-        universeLiquidityPass: liquidityPass,
+        universeLiquidityPreCheck: liquidityPreCheck,
         universeSecurityTypeExcluded: securityTypeExcluded,
         universeCandidatePass: universePass,
+        universeExchangeAllowed: exchangeAllowed,
         universeFilterReason:
             filterReasons.length > 0 ? filterReasons.join(";") : null,
     };
