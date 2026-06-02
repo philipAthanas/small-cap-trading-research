@@ -91,49 +91,6 @@ function getAverageVolume(row) {
     );
 }
 
-function isExcludedSecurityType(row) {
-    const text = [
-        row.ticker,
-        row.company,
-        row.sector,
-        row.industry,
-        row.exchange,
-    ]
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
-
-    const excludedTerms = [
-        "etf",
-        "fund",
-        "trust",
-        "reit",
-        "income",
-        "treasury",
-        "bond",
-        "municipal",
-        "index",
-        "spdr",
-        "ishares",
-        "invesco",
-        "vanguard",
-        "proshares",
-        "microsectors",
-        "bondbloxx",
-        "nuveen",
-        "leveraged",
-        "inverse",
-        "etn",
-        "portfolio",
-        "institutional class",
-        "government",
-        "fixed income",
-        "retirement",
-    ];
-
-    return excludedTerms.some((term) => text.includes(term));
-}
-
 function isExcludedSector(row) {
     const sector = String(row.sector ?? "").toLowerCase();
     return sector === "financial services";
@@ -206,6 +163,54 @@ function applyLocalUniverseFilters(row) {
             : null;
 
     const securityTypeExcluded = isExcludedSecurityType(row);
+
+    function isExcludedSecurityType(row) {
+        const text = [
+            row.ticker,
+            row.symbol,
+            row.company,
+            row.companyName,
+            row.name,
+            row.sector,
+            row.industry,
+            row.exchange,
+            row.exchangeShortName,
+            row.exchangeName,
+        ]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase();
+
+        const excludedTerms = [
+            "etf",
+            "fund",
+            "trust",
+            "reit",
+            "income",
+            "treasury",
+            "bond",
+            "municipal",
+            "index",
+            "spdr",
+            "ishares",
+            "invesco",
+            "vanguard",
+            "proshares",
+            "microsectors",
+            "bondbloxx",
+            "nuveen",
+            "leveraged",
+            "inverse",
+            "etn",
+            "portfolio",
+            "institutional class",
+            "government",
+            "fixed income",
+            "retirement",
+        ];
+
+        return excludedTerms.some((term) => text.includes(term));
+    }
 
     const universePass =
         row.ticker !== null &&

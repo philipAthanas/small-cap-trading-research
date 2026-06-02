@@ -14596,5 +14596,1809 @@
     ],
     "error": null,
     "cacheHit": false
+  },
+  "EARNINGS_API:PGNY:2026-03-31": {
+    "ticker": "PGNY",
+    "company": "Progyny, Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.24,
+        "eps": 0.29,
+        "revenue": 328504000,
+        "revenueEstimate": 326464600
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.13,
+        "eps": 0.14,
+        "revenue": 318403000,
+        "revenueEstimate": 307424400
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.13,
+        "eps": 0.15,
+        "revenue": 313346000,
+        "revenueEstimate": 314259750
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.17,
+        "eps": 0.19,
+        "revenue": 332874000,
+        "revenueEstimate": 299226990
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.18,
+        "eps": 0.17,
+        "revenue": 324038000,
+        "revenueEstimate": 307820620
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.11,
+        "eps": 0.08,
+        "revenue": 298431000,
+        "revenueEstimate": 277311130
+      },
+      {
+        "date": "2024-11-12",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.12,
+        "eps": 0.11,
+        "revenue": 286625000,
+        "revenueEstimate": 277114830
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.16,
+        "eps": 0.17,
+        "revenue": 304087000,
+        "revenueEstimate": 305420000
+      },
+      {
+        "date": "2024-05-09",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.14,
+        "eps": 0.17,
+        "revenue": 278078000,
+        "revenueEstimate": 289460000
+      },
+      {
+        "date": "2024-02-27",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": 0.13,
+        "revenue": 269940000,
+        "revenueEstimate": 274120000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.11,
+        "eps": 0.16,
+        "revenue": 280891000,
+        "revenueEstimate": 273660000
+      },
+      {
+        "date": "2023-08-03",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.1,
+        "eps": 0.15,
+        "revenue": 279373000,
+        "revenueEstimate": 261910000
+      },
+      {
+        "date": "2023-05-08",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.08,
+        "eps": 0.18,
+        "revenue": 258394000,
+        "revenueEstimate": 245690000
+      },
+      {
+        "date": "2023-02-27",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.03,
+        "revenue": 214321000,
+        "revenueEstimate": 211779226
+      },
+      {
+        "date": "2022-11-03",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.05,
+        "eps": 0.13,
+        "revenue": 205371000,
+        "revenueEstimate": 194537943
+      },
+      {
+        "date": "2022-08-04",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.09,
+        "revenue": 195004000,
+        "revenueEstimate": 190514630
+      },
+      {
+        "date": "2022-05-05",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.05,
+        "revenue": 172217000,
+        "revenueEstimate": 167175707
+      },
+      {
+        "date": "2022-02-28",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.04,
+        "eps": 0.15,
+        "revenue": 127553000,
+        "revenueEstimate": 134627770
+      },
+      {
+        "date": "2021-11-04",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.07,
+        "eps": 0.17,
+        "revenue": 122284000,
+        "revenueEstimate": 128960000
+      },
+      {
+        "date": "2021-08-05",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.09,
+        "eps": 0.19,
+        "revenue": 128651000,
+        "revenueEstimate": 119404208
+      },
+      {
+        "date": "2021-05-06",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.08,
+        "eps": 0.15,
+        "revenue": 122133000,
+        "revenueEstimate": 121270000
+      },
+      {
+        "date": "2021-02-24",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.06,
+        "eps": 0.07,
+        "revenue": 100301000,
+        "revenueEstimate": 97730000
+      },
+      {
+        "date": "2020-11-05",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.05,
+        "eps": 0.05,
+        "revenue": 98928000,
+        "revenueEstimate": 98928000
+      },
+      {
+        "date": "2020-08-05",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.03,
+        "eps": -0.02,
+        "revenue": 64605000,
+        "revenueEstimate": 96907500
+      },
+      {
+        "date": "2020-05-12",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": 0.04,
+        "revenue": 81024000,
+        "revenueEstimate": 40512000
+      },
+      {
+        "date": "2020-03-05",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.01,
+        "revenue": 65122000,
+        "revenueEstimate": 130244000
+      },
+      {
+        "date": "2019-12-04",
+        "symbol": "PGNY",
+        "name": "Progyny, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.03,
+        "revenue": 61196000,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:CLOV:2026-03-31": {
+    "ticker": "CLOV",
+    "company": "Clover Health Investments, Corp.",
+    "resolvedEarningsDate": "2026-05-06",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-06",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": 0.03,
+        "eps": 0.05,
+        "revenue": 749189000,
+        "revenueEstimate": 714893900
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.1,
+        "revenue": 487707000,
+        "revenueEstimate": 467055900
+      },
+      {
+        "date": "2025-11-04",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.03,
+        "eps": -0.05,
+        "revenue": 496650000,
+        "revenueEstimate": 467055910
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": -0.02,
+        "revenue": 477620000,
+        "revenueEstimate": 468296420
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": 0,
+        "revenue": 462331000,
+        "revenueEstimate": 466933040
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-pre-market",
+        "epsEstimate": -0.07,
+        "eps": -0.04,
+        "revenue": 336963000,
+        "revenueEstimate": 347412970
+      },
+      {
+        "date": "2024-11-06",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.03,
+        "eps": -0.02,
+        "revenue": 330986000,
+        "revenueEstimate": 348023260
+      },
+      {
+        "date": "2024-08-05",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": 0.01,
+        "revenue": 356260000,
+        "revenueEstimate": 338760000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.05,
+        "revenue": 346922000,
+        "revenueEstimate": 321230000
+      },
+      {
+        "date": "2024-03-12",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.18,
+        "eps": -0.12,
+        "revenue": 510251000,
+        "revenueEstimate": 480250000
+      },
+      {
+        "date": "2023-11-06",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.1,
+        "eps": -0.09,
+        "revenue": 306028000,
+        "revenueEstimate": 478750000
+      },
+      {
+        "date": "2023-08-08",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.06,
+        "revenue": 320138000,
+        "revenueEstimate": 490820000
+      },
+      {
+        "date": "2023-05-09",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.19,
+        "eps": -0.15,
+        "revenue": 321992000,
+        "revenueEstimate": 498740000
+      },
+      {
+        "date": "2023-02-28",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-pre-market",
+        "epsEstimate": -0.34,
+        "eps": -0.23,
+        "revenue": 898791000,
+        "revenueEstimate": 785475398
+      },
+      {
+        "date": "2022-11-07",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.31,
+        "eps": -0.16,
+        "revenue": 856817000,
+        "revenueEstimate": 799470039
+      },
+      {
+        "date": "2022-08-08",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.22,
+        "revenue": 846700000,
+        "revenueEstimate": 814608713
+      },
+      {
+        "date": "2022-05-09",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.24,
+        "eps": -0.19,
+        "revenue": 874379000,
+        "revenueEstimate": 787426654
+      },
+      {
+        "date": "2022-02-28",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.26,
+        "eps": -0.44,
+        "revenue": 432036000,
+        "revenueEstimate": 408130860
+      },
+      {
+        "date": "2021-11-09",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.31,
+        "eps": -0.08,
+        "revenue": 427163000,
+        "revenueEstimate": 417800000
+      },
+      {
+        "date": "2021-08-11",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-after-hours",
+        "epsEstimate": -0.17,
+        "eps": -0.45,
+        "revenue": 412472000,
+        "revenueEstimate": 412472000
+      },
+      {
+        "date": "2021-05-17",
+        "symbol": "CLOV",
+        "name": "Clover Health Investments, Corp. ",
+        "time": "time-pre-market",
+        "epsEstimate": -0.12,
+        "eps": -0.13,
+        "revenue": 200325000,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:SPB:2026-03-31": {
+    "ticker": "SPB",
+    "company": "Spectrum Brands Holdings, Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.04,
+        "eps": 1.25,
+        "revenue": 708900000,
+        "revenueEstimate": 676454100
+      },
+      {
+        "date": "2026-02-05",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.77,
+        "eps": 1.4,
+        "revenue": 677000000,
+        "revenueEstimate": 668137900
+      },
+      {
+        "date": "2025-11-13",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.77,
+        "eps": 2.61,
+        "revenue": 733500000,
+        "revenueEstimate": 673902100
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.25,
+        "eps": 1.24,
+        "revenue": 699600000,
+        "revenueEstimate": 741315000
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.35,
+        "eps": 0.68,
+        "revenue": 675700000,
+        "revenueEstimate": 801681770
+      },
+      {
+        "date": "2025-02-06",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.91,
+        "eps": 1.02,
+        "revenue": 700200000,
+        "revenueEstimate": 726634860
+      },
+      {
+        "date": "2024-11-15",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.13,
+        "eps": 0.97,
+        "revenue": 773700000,
+        "revenueEstimate": 747802250
+      },
+      {
+        "date": "2024-08-08",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.35,
+        "eps": 1.1,
+        "revenue": 779400000,
+        "revenueEstimate": 746050000
+      },
+      {
+        "date": "2024-05-09",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.49,
+        "eps": 1.62,
+        "revenue": 718500000,
+        "revenueEstimate": 707520000
+      },
+      {
+        "date": "2024-02-08",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 0.78,
+        "revenue": 692200000,
+        "revenueEstimate": 673860000
+      },
+      {
+        "date": "2023-11-17",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.14,
+        "eps": 1.36,
+        "revenue": 740700000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-08-11",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": 0.57,
+        "eps": 0.75,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-12",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": -0.23,
+        "eps": -0.14,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-10",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": -0.14,
+        "eps": -0.32,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-11-18",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.04,
+        "eps": 0.48,
+        "revenue": 749500000,
+        "revenueEstimate": 787727948
+      },
+      {
+        "date": "2022-08-12",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": 1.5,
+        "eps": 0.54,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-06",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": 0.4,
+        "eps": 0.41,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-02-04",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": 0.05,
+        "eps": -0.06,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-12",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.53,
+        "eps": 0.38,
+        "revenue": 757800000,
+        "revenueEstimate": 741360000
+      },
+      {
+        "date": "2021-08-06",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": 1.59,
+        "eps": 1.57,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-07",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": 0.96,
+        "eps": 1.76,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-02-05",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": null,
+        "epsEstimate": 0.81,
+        "eps": 2.13,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-13",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.19,
+        "eps": 1.72,
+        "revenue": 1170600000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-07-31",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.96,
+        "eps": 1.36,
+        "revenue": 984300000,
+        "revenueEstimate": 673087500
+      },
+      {
+        "date": "2020-04-30",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.91,
+        "revenue": 937800000,
+        "revenueEstimate": 870395625
+      },
+      {
+        "date": "2020-01-30",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.35,
+        "eps": 0.2,
+        "revenue": 871500000,
+        "revenueEstimate": 1437975000
+      },
+      {
+        "date": "2019-11-13",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.09,
+        "eps": 1.13,
+        "revenue": 992900000,
+        "revenueEstimate": 975326548
+      },
+      {
+        "date": "2019-08-07",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.22,
+        "eps": 1.35,
+        "revenue": 1022200000,
+        "revenueEstimate": 938909629
+      },
+      {
+        "date": "2019-05-08",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.26,
+        "revenue": 906700000,
+        "revenueEstimate": 1255430769
+      },
+      {
+        "date": "2019-02-07",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.4,
+        "eps": -0.2,
+        "revenue": 880300000,
+        "revenueEstimate": 1676761904
+      },
+      {
+        "date": "2018-11-19",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.13,
+        "eps": 0.79,
+        "revenue": 787800000,
+        "revenueEstimate": 1332091139
+      },
+      {
+        "date": "2018-07-26",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.57,
+        "eps": 1.76,
+        "revenue": 945500000,
+        "revenueEstimate": 906573863
+      },
+      {
+        "date": "2018-04-26",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.05,
+        "eps": 0.56,
+        "revenue": 766100000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-02-08",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.38,
+        "revenue": 646500000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-11-16",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.46,
+        "eps": 1.35,
+        "revenue": 1321800000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-07-27",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.92,
+        "eps": 1.71,
+        "revenue": 1304000000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-05-02",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.26,
+        "eps": 1.19,
+        "revenue": 757400000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-01-26",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.16,
+        "eps": 1.21,
+        "revenue": 602300000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-11-17",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.29,
+        "eps": 1.31,
+        "revenue": 1308600000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-07-28",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.69,
+        "eps": 1.73,
+        "revenue": 1362800000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-04-28",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.91,
+        "eps": 1.16,
+        "revenue": 1194600000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-02-02",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.06,
+        "eps": 1.01,
+        "revenue": 1209400000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-11-19",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.16,
+        "eps": 1.13,
+        "revenue": 1243600000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-08-05",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.4,
+        "eps": 1.42,
+        "revenue": 1227200000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-04-29",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.78,
+        "eps": 0.69,
+        "revenue": 1143800000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-02-04",
+        "symbol": "SPB",
+        "name": "Spectrum Brands Holdings, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.05,
+        "eps": 1.07,
+        "revenue": 1141800000,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:PAYO:2026-03-31": {
+    "ticker": "PAYO",
+    "company": "Payoneer Global Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-05",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.06,
+        "revenue": 261595000,
+        "revenueEstimate": 255123700
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.06,
+        "eps": 0.05,
+        "revenue": 274693000,
+        "revenueEstimate": 282371300
+      },
+      {
+        "date": "2025-11-05",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.06,
+        "eps": 0.06,
+        "revenue": 270850000,
+        "revenueEstimate": 282792020
+      },
+      {
+        "date": "2025-08-06",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.06,
+        "eps": 0.05,
+        "revenue": 260614000,
+        "revenueEstimate": 257529080
+      },
+      {
+        "date": "2025-05-07",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.07,
+        "eps": 0.05,
+        "revenue": 246617000,
+        "revenueEstimate": 253163410
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.07,
+        "eps": 0.05,
+        "revenue": 261739000,
+        "revenueEstimate": 243265200
+      },
+      {
+        "date": "2024-11-05",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.11,
+        "revenue": 248274000,
+        "revenueEstimate": 244603880
+      },
+      {
+        "date": "2024-08-07",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.06,
+        "eps": 0.09,
+        "revenue": 239520000,
+        "revenueEstimate": 223080000
+      },
+      {
+        "date": "2024-05-08",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.05,
+        "eps": 0.08,
+        "revenue": 228183000,
+        "revenueEstimate": 211580000
+      },
+      {
+        "date": "2024-02-28",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.05,
+        "eps": 0.05,
+        "revenue": 224320000,
+        "revenueEstimate": 221420000
+      },
+      {
+        "date": "2023-11-08",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.05,
+        "revenue": 208035000,
+        "revenueEstimate": 220520000
+      },
+      {
+        "date": "2023-08-08",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.03,
+        "eps": 0.12,
+        "revenue": 206734000,
+        "revenueEstimate": 197237000
+      },
+      {
+        "date": "2023-05-09",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.03,
+        "eps": 0.02,
+        "revenue": 192014000,
+        "revenueEstimate": 184860450
+      },
+      {
+        "date": "2023-02-28",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.04,
+        "revenue": 183558000,
+        "revenueEstimate": 170888106
+      },
+      {
+        "date": "2022-11-09",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": -0.05,
+        "revenue": 158917000,
+        "revenueEstimate": 149006000
+      },
+      {
+        "date": "2022-08-11",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.06,
+        "eps": -0.02,
+        "revenue": 148190000,
+        "revenueEstimate": 131477332
+      },
+      {
+        "date": "2022-05-12",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.03,
+        "revenue": 136958000,
+        "revenueEstimate": 122103571
+      },
+      {
+        "date": "2022-03-03",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.02,
+        "eps": -0.09,
+        "revenue": 139219000,
+        "revenueEstimate": 125766143
+      },
+      {
+        "date": "2021-11-10",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": -0.03,
+        "revenue": 122651000,
+        "revenueEstimate": 153313750
+      },
+      {
+        "date": "2021-08-11",
+        "symbol": "PAYO",
+        "name": "Payoneer Global Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.03,
+        "eps": -0.77,
+        "revenue": 110927000,
+        "revenueEstimate": 110927000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:CBZ:2026-03-31": {
+    "ticker": "CBZ",
+    "company": "CBIZ, Inc.",
+    "resolvedEarningsDate": "2026-04-29",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 2.28,
+        "eps": 2.5,
+        "revenue": 848579000,
+        "revenueEstimate": 853459800
+      },
+      {
+        "date": "2026-02-25",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.66,
+        "eps": -0.7,
+        "revenue": 542663000,
+        "revenueEstimate": 578033300
+      },
+      {
+        "date": "2025-10-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.94,
+        "eps": 1.01,
+        "revenue": 693818000,
+        "revenueEstimate": 578019410
+      },
+      {
+        "date": "2025-07-30",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.84,
+        "eps": 0.95,
+        "revenue": 683496000,
+        "revenueEstimate": 726851000
+      },
+      {
+        "date": "2025-04-24",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 2.13,
+        "eps": 2.29,
+        "revenue": 838014000,
+        "revenueEstimate": 707425000
+      },
+      {
+        "date": "2025-02-26",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.23,
+        "eps": -0.2,
+        "revenue": 460279000,
+        "revenueEstimate": 511245000
+      },
+      {
+        "date": "2024-10-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.75,
+        "eps": 0.84,
+        "revenue": 438884000,
+        "revenueEstimate": 353000000
+      },
+      {
+        "date": "2024-07-31",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.64,
+        "eps": 0.5,
+        "revenue": 420012000,
+        "revenueEstimate": 430380000
+      },
+      {
+        "date": "2024-04-25",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.57,
+        "eps": 1.54,
+        "revenue": 494297000,
+        "revenueEstimate": 490880000
+      },
+      {
+        "date": "2024-02-15",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.27,
+        "eps": -0.26,
+        "revenue": 327547000,
+        "revenueEstimate": 309020000
+      },
+      {
+        "date": "2023-10-26",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.58,
+        "eps": 0.66,
+        "revenue": 410539000,
+        "revenueEstimate": 395530000
+      },
+      {
+        "date": "2023-07-27",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.68,
+        "eps": 0.55,
+        "revenue": 398502000,
+        "revenueEstimate": 392360000
+      },
+      {
+        "date": "2023-04-27",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.29,
+        "eps": 1.46,
+        "revenue": 454606000,
+        "revenueEstimate": 432660000
+      },
+      {
+        "date": "2023-02-16",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.21,
+        "eps": -0.21,
+        "revenue": 295043000,
+        "revenueEstimate": 281558333
+      },
+      {
+        "date": "2022-10-27",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.46,
+        "eps": 0.51,
+        "revenue": 363262000,
+        "revenueEstimate": 330564000
+      },
+      {
+        "date": "2022-07-28",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.52,
+        "eps": 0.63,
+        "revenue": 361952000,
+        "revenueEstimate": 329263333
+      },
+      {
+        "date": "2022-04-28",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.03,
+        "eps": 1.18,
+        "revenue": 391722000,
+        "revenueEstimate": 367461667
+      },
+      {
+        "date": "2022-02-17",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.1,
+        "eps": -0.19,
+        "revenue": 242828000,
+        "revenueEstimate": 232755333
+      },
+      {
+        "date": "2021-10-28",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.29,
+        "eps": 0.41,
+        "revenue": 282719000,
+        "revenueEstimate": 258400000
+      },
+      {
+        "date": "2021-07-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.5,
+        "revenue": 278648000,
+        "revenueEstimate": 257430000
+      },
+      {
+        "date": "2021-04-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.73,
+        "eps": 0.92,
+        "revenue": 300730000,
+        "revenueEstimate": 284410000
+      },
+      {
+        "date": "2021-02-18",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.04,
+        "eps": 0,
+        "revenue": 211110000,
+        "revenueEstimate": 368990724
+      },
+      {
+        "date": "2020-10-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 0.36,
+        "revenue": 238389000,
+        "revenueEstimate": 198657500
+      },
+      {
+        "date": "2020-07-30",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.24,
+        "eps": 0.39,
+        "revenue": 236943000,
+        "revenueEstimate": 145811076
+      },
+      {
+        "date": "2020-05-06",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.73,
+        "eps": 0.66,
+        "revenue": 277455000,
+        "revenueEstimate": 298474318
+      },
+      {
+        "date": "2020-02-20",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.06,
+        "eps": -0.02,
+        "revenue": 203138000,
+        "revenueEstimate": 609413999
+      },
+      {
+        "date": "2019-10-30",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.25,
+        "eps": 0.32,
+        "revenue": 239790000,
+        "revenueEstimate": 187335937
+      },
+      {
+        "date": "2019-07-31",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.3,
+        "revenue": 235498000,
+        "revenueEstimate": 211948200
+      },
+      {
+        "date": "2019-04-25",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.68,
+        "eps": 0.67,
+        "revenue": 269998000,
+        "revenueEstimate": 282087462
+      },
+      {
+        "date": "2019-02-13",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.04,
+        "eps": -0.02,
+        "revenue": 199023000,
+        "revenueEstimate": 298534500
+      },
+      {
+        "date": "2018-10-31",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.22,
+        "eps": 0.24,
+        "revenue": 224249000,
+        "revenueEstimate": 205561583
+      },
+      {
+        "date": "2018-08-02",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.24,
+        "eps": 0.23,
+        "revenue": 232641000,
+        "revenueEstimate": 222486956
+      },
+      {
+        "date": "2018-04-26",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.57,
+        "eps": 0.64,
+        "revenue": 266090000,
+        "revenueEstimate": 241153124
+      },
+      {
+        "date": "2018-02-15",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.01,
+        "eps": 0.04,
+        "revenue": 195142000,
+        "revenueEstimate": 48775000
+      },
+      {
+        "date": "2017-11-02",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.23,
+        "eps": 0.18,
+        "revenue": 207723000,
+        "revenueEstimate": 253855555
+      },
+      {
+        "date": "2017-08-03",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.17,
+        "eps": 0.2,
+        "revenue": 211016000,
+        "revenueEstimate": 189899999
+      },
+      {
+        "date": "2017-04-27",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.43,
+        "eps": 0.45,
+        "revenue": 241459000,
+        "revenueEstimate": 230766666
+      },
+      {
+        "date": "2017-02-16",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.04,
+        "eps": -0.01,
+        "revenue": 178785000,
+        "revenueEstimate": 715200000
+      },
+      {
+        "date": "2016-11-01",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.2,
+        "eps": 0.2,
+        "revenue": 199794000,
+        "revenueEstimate": 199800000
+      },
+      {
+        "date": "2016-08-02",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.17,
+        "eps": 0.16,
+        "revenue": 197015000,
+        "revenueEstimate": 209312500
+      },
+      {
+        "date": "2016-04-27",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.42,
+        "eps": 0.49,
+        "revenue": 224238000,
+        "revenueEstimate": 224200000
+      },
+      {
+        "date": "2016-02-18",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.05,
+        "eps": 0.09,
+        "revenue": 164412000,
+        "revenueEstimate": 328800000
+      },
+      {
+        "date": "2015-10-28",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.24,
+        "revenue": 187102000,
+        "revenueEstimate": 166311111
+      },
+      {
+        "date": "2015-07-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.21,
+        "revenue": 185042000,
+        "revenueEstimate": 199230769
+      },
+      {
+        "date": "2015-04-29",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.39,
+        "eps": 0.46,
+        "revenue": 213866000,
+        "revenueEstimate": 219528947
+      },
+      {
+        "date": "2015-02-09",
+        "symbol": "CBZ",
+        "name": "CBIZ, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.06,
+        "eps": 0.08,
+        "revenue": 157022000,
+        "revenueEstimate": 314000000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:TIC:2026-03-31": {
+    "ticker": "TIC",
+    "company": "TIC Solutions, Inc.",
+    "resolvedEarningsDate": "2026-05-06",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-13",
+        "symbol": "TIC",
+        "name": "TIC Solutions, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-06",
+        "symbol": "TIC",
+        "name": "TIC Solutions, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0,
+        "eps": -0.13,
+        "revenue": 488029000,
+        "revenueEstimate": 474929300
+      },
+      {
+        "date": "2026-03-12",
+        "symbol": "TIC",
+        "name": "TIC Solutions, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.12,
+        "eps": -0.17,
+        "revenue": 508268000,
+        "revenueEstimate": 522103100
+      },
+      {
+        "date": "2025-11-12",
+        "symbol": "TIC",
+        "name": "TIC Solutions, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.09013,
+        "eps": -0.08,
+        "revenue": 473888000,
+        "revenueEstimate": 521595130
+      },
+      {
+        "date": "2025-08-14",
+        "symbol": "TIC",
+        "name": "TIC Solutions, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.1055,
+        "eps": 0,
+        "revenue": 313925000,
+        "revenueEstimate": 484989160
+      },
+      {
+        "date": "2025-05-15",
+        "symbol": "TIC",
+        "name": "TIC Solutions, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.01,
+        "eps": -0.21,
+        "revenue": 234215000,
+        "revenueEstimate": 308403690
+      },
+      {
+        "date": "2025-03-27",
+        "symbol": "TIC",
+        "name": "TIC Solutions, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.187,
+        "eps": -0.13,
+        "revenue": null,
+        "revenueEstimate": 308403690
+      }
+    ],
+    "error": null,
+    "cacheHit": false
   }
 }
