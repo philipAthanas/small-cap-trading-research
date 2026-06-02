@@ -13,8 +13,6 @@ import path from "node:path";
 import { config } from "../config.js";
 import { createScreeningId } from "./utils/screeningUtils.js";
 
-const SCREENING_TICKERS = config.universe.symbols;
-
 const FMP_API_KEY = process.env.FMP_API_KEY;
 
 if (!FMP_API_KEY) {
@@ -45,6 +43,23 @@ async function fetchJson(url) {
     }
 
     return response.json();
+}
+
+async function loadUniverseTickers() {
+    const universePath = path.resolve(config.universe.outputPath);
+    const raw = await fs.readFile(universePath, "utf-8");
+    const parsed = JSON.parse(raw);
+
+    if (!Array.isArray(parsed.data)) {
+        throw new Error("Universe file must contain a data array.");
+    }
+
+    const tickers = parsed.data
+        .map((row) => row.ticker)
+        .filter(Boolean)
+        .map((ticker) => String(ticker).trim().toUpperCase());
+
+    return [...new Set(tickers)];
 }
 
 function escapeCsvValue(value) {
@@ -136,7 +151,7 @@ async function fetchScreeningRawFields(ticker, fetchedAt) {
         company: profile?.companyName ?? null,
         sector: profile?.sector ?? null,
         industry: profile?.industry ?? null,
-        screeningDate: config.research.screeningDate,
+        screeningDate: config.research.periodEnd,
         researchPeriod: config.research.researchPeriod,
         earningsDate: null,
         marketCap,
@@ -152,10 +167,11 @@ async function fetchScreeningRawFields(ticker, fetchedAt) {
 
 async function fetchAllScreeningRawFields() {
     const results = [];
+    const screeningTickers = await loadUniverseTickers();
 
     const fetchedAt = new Date().toISOString();
 
-    for (const ticker of SCREENING_TICKERS) {
+    for (const ticker of screeningTickers) {
         try {
             console.log(`Lade Screening-Rohdaten für ${ticker} ...`);
 
@@ -214,7 +230,7 @@ async function main() {
                 createdAt: new Date().toISOString(),
                 source: "fetchScreeningData.js",
                 rowCount: data.length,
-                tickers: SCREENING_TICKERS,
+                tickers: data.map((row) => row.ticker),
             },
             data,
         };

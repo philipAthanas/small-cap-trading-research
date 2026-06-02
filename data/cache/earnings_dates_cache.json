@@ -1111,5 +1111,5385 @@
     ],
     "error": null,
     "cacheHit": false
+  },
+  "EARNINGS_API:TRVI:2026-03-31": {
+    "ticker": "TRVI",
+    "company": "Trevi Therapeutics, Inc.",
+    "resolvedEarningsDate": "2026-05-05",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-03-17",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.1,
+        "eps": -0.06,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-11-13",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.1,
+        "eps": -0.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.1,
+        "eps": -0.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-03-18",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.12,
+        "eps": -0.11,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-11-06",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.12,
+        "eps": -0.13,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-08-08",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.12,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.11,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-03-20",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.1,
+        "eps": -0.08,
+        "revenue": 176000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-11-09",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-08-10",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.07,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-11",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.06,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-03-16",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.06,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-11-10",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.15,
+        "eps": -0.12,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-11",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.21,
+        "eps": -0.14,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-12",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.31,
+        "eps": -0.24,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-03-17",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.34,
+        "eps": -0.28,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-10",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.33,
+        "eps": -0.34,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-12",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.46,
+        "eps": -0.49,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-13",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.49,
+        "eps": -0.43,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-03-25",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.45,
+        "eps": -0.52,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-12",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.59,
+        "eps": -0.41,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-13",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.52,
+        "eps": -0.41,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-05-07",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.44,
+        "eps": -0.48,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-03-16",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.52,
+        "eps": -0.19,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-14",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.48,
+        "eps": -0.41,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-08-12",
+        "symbol": "TRVI",
+        "name": "Trevi Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.41,
+        "eps": -0.63,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:OMCL:2026-03-31": {
+    "ticker": "OMCL",
+    "company": "Omnicell, Inc.",
+    "resolvedEarningsDate": "2026-04-28",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-30",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-28",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.13,
+        "eps": 0.36,
+        "revenue": 309880000,
+        "revenueEstimate": 304016500
+      },
+      {
+        "date": "2026-02-05",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.16,
+        "revenue": 313984000,
+        "revenueEstimate": 313353700
+      },
+      {
+        "date": "2025-10-30",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.32,
+        "revenue": 310631000,
+        "revenueEstimate": 313393190
+      },
+      {
+        "date": "2025-07-31",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.11,
+        "eps": 0.24,
+        "revenue": 290562000,
+        "revenueEstimate": 292110020
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.02,
+        "eps": 0.08,
+        "revenue": 269668000,
+        "revenueEstimate": 278127140
+      },
+      {
+        "date": "2025-02-06",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.35,
+        "eps": 0.45,
+        "revenue": 306879000,
+        "revenueEstimate": 297880000
+      },
+      {
+        "date": "2024-10-30",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.19,
+        "eps": 0.36,
+        "revenue": 282420000,
+        "revenueEstimate": 297880000
+      },
+      {
+        "date": "2024-08-01",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.07,
+        "eps": 0.32,
+        "revenue": 276788000,
+        "revenueEstimate": 255200000
+      },
+      {
+        "date": "2024-05-02",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.31,
+        "eps": -0.14,
+        "revenue": 246151000,
+        "revenueEstimate": 236750000
+      },
+      {
+        "date": "2024-02-08",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.1,
+        "eps": 0.12,
+        "revenue": 258846999,
+        "revenueEstimate": 255560000
+      },
+      {
+        "date": "2023-11-02",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.19,
+        "eps": 0.36,
+        "revenue": 298663000,
+        "revenueEstimate": 295470000
+      },
+      {
+        "date": "2023-08-01",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": 0.29,
+        "revenue": 298973000,
+        "revenueEstimate": 284570000
+      },
+      {
+        "date": "2023-05-02",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.22,
+        "eps": 0.12,
+        "revenue": 290629000,
+        "revenueEstimate": 277670000
+      },
+      {
+        "date": "2023-02-28",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.18,
+        "eps": 0.02,
+        "revenue": 297674000,
+        "revenueEstimate": 287157058
+      },
+      {
+        "date": "2022-11-02",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.66,
+        "eps": 0.7,
+        "revenue": 348059000,
+        "revenueEstimate": 363227829
+      },
+      {
+        "date": "2022-08-04",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.58,
+        "eps": 0.5,
+        "revenue": 331386000,
+        "revenueEstimate": 339450143
+      },
+      {
+        "date": "2022-04-28",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.4,
+        "eps": 0.53,
+        "revenue": 318828000,
+        "revenueEstimate": 314358571
+      },
+      {
+        "date": "2022-02-14",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.7,
+        "eps": 0.65,
+        "revenue": 311034000,
+        "revenueEstimate": 311083101
+      },
+      {
+        "date": "2021-11-02",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.63,
+        "eps": 0.79,
+        "revenue": 296402000,
+        "revenueEstimate": 284420000
+      },
+      {
+        "date": "2021-07-29",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.55,
+        "eps": 0.71,
+        "revenue": 272739000,
+        "revenueEstimate": 272739000
+      },
+      {
+        "date": "2021-04-29",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.49,
+        "eps": 0.62,
+        "revenue": 251843000,
+        "revenueEstimate": 186974348
+      },
+      {
+        "date": "2021-02-01",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.66,
+        "eps": 0.71,
+        "revenue": 249202000,
+        "revenueEstimate": 214936725
+      },
+      {
+        "date": "2020-10-27",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.31,
+        "eps": 0.4,
+        "revenue": 213699000,
+        "revenueEstimate": 375954133
+      },
+      {
+        "date": "2020-07-28",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.29,
+        "eps": 0.16,
+        "revenue": 199621000,
+        "revenueEstimate": 124088729
+      },
+      {
+        "date": "2020-05-07",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.36,
+        "eps": 0.44,
+        "revenue": 229686000,
+        "revenueEstimate": 184444818
+      },
+      {
+        "date": "2020-02-06",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.6,
+        "eps": 0.61,
+        "revenue": 248292000,
+        "revenueEstimate": 251516571
+      },
+      {
+        "date": "2019-10-24",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.53,
+        "eps": 0.6,
+        "revenue": 228805000,
+        "revenueEstimate": 201709671
+      },
+      {
+        "date": "2019-07-25",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.47,
+        "eps": 0.51,
+        "revenue": 217413000,
+        "revenueEstimate": 204433119
+      },
+      {
+        "date": "2019-04-25",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.23,
+        "eps": 0.43,
+        "revenue": 202517000,
+        "revenueEstimate": 136117983
+      },
+      {
+        "date": "2019-02-07",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.54,
+        "eps": 0.55,
+        "revenue": 211750000,
+        "revenueEstimate": 202675000
+      },
+      {
+        "date": "2018-10-25",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.4,
+        "eps": 0.49,
+        "revenue": 204267000,
+        "revenueEstimate": 181600000
+      },
+      {
+        "date": "2018-07-26",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.25,
+        "eps": 0.3,
+        "revenue": 188673000,
+        "revenueEstimate": 159984782
+      },
+      {
+        "date": "2018-04-26",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": 0.07,
+        "revenue": 182619000,
+        "revenueEstimate": 157413793
+      },
+      {
+        "date": "2018-02-01",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.23,
+        "eps": 0.28,
+        "revenue": 197944000,
+        "revenueEstimate": 189125925
+      },
+      {
+        "date": "2017-10-26",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.2,
+        "eps": 0.16,
+        "revenue": 186782000,
+        "revenueEstimate": 186700000
+      },
+      {
+        "date": "2017-07-27",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.02,
+        "revenue": 180885000,
+        "revenueEstimate": 134290322
+      },
+      {
+        "date": "2017-05-04",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.3,
+        "eps": -0.29,
+        "revenue": 150554000,
+        "revenueEstimate": 49533333
+      },
+      {
+        "date": "2017-02-15",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.07,
+        "eps": 0,
+        "revenue": 171974000,
+        "revenueEstimate": 194251351
+      },
+      {
+        "date": "2016-10-27",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.3,
+        "revenue": 176737000,
+        "revenueEstimate": 181117499
+      },
+      {
+        "date": "2016-07-28",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.21,
+        "eps": 0.29,
+        "revenue": 172907000,
+        "revenueEstimate": 145600000
+      },
+      {
+        "date": "2016-04-28",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.16,
+        "eps": 0.3,
+        "revenue": 171004000,
+        "revenueEstimate": 127028571
+      },
+      {
+        "date": "2016-02-04",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.33,
+        "revenue": 130316000,
+        "revenueEstimate": 127042500
+      },
+      {
+        "date": "2015-10-29",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.27,
+        "eps": 0.25,
+        "revenue": 125234000,
+        "revenueEstimate": 125200000
+      },
+      {
+        "date": "2015-07-30",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.21,
+        "eps": 0.18,
+        "revenue": 112788000,
+        "revenueEstimate": 128914285
+      },
+      {
+        "date": "2015-04-30",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.14,
+        "eps": 0.19,
+        "revenue": 116221000,
+        "revenueEstimate": 92158620
+      },
+      {
+        "date": "2015-02-03",
+        "symbol": "OMCL",
+        "name": "Omnicell, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.24,
+        "eps": 0.31,
+        "revenue": 121541000,
+        "revenueEstimate": 102807692
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:FIGS:2026-03-31": {
+    "ticker": "FIGS",
+    "company": "FIGS, Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": 0.03,
+        "revenue": 159902000,
+        "revenueEstimate": 153145000
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.1,
+        "revenue": 201896000,
+        "revenueEstimate": 165317800
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.05,
+        "revenue": 151661000,
+        "revenueEstimate": 165077180
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.04,
+        "revenue": 152640000,
+        "revenueEstimate": 143800000
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": 0,
+        "revenue": 124901000,
+        "revenueEstimate": 119400880
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": 0.01,
+        "revenue": 151832000,
+        "revenueEstimate": 119400880
+      },
+      {
+        "date": "2024-11-07",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.02,
+        "eps": -0.01,
+        "revenue": 140209000,
+        "revenueEstimate": 139526700
+      },
+      {
+        "date": "2024-08-08",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0,
+        "eps": 0.01,
+        "revenue": 144225000,
+        "revenueEstimate": 143140000
+      },
+      {
+        "date": "2024-05-09",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": 0.01,
+        "revenue": 119293000,
+        "revenueEstimate": 142260000
+      },
+      {
+        "date": "2024-02-28",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.05,
+        "revenue": 144918000,
+        "revenueEstimate": 117540000
+      },
+      {
+        "date": "2023-11-02",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.03,
+        "revenue": 142364000,
+        "revenueEstimate": 149150000
+      },
+      {
+        "date": "2023-08-03",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0,
+        "eps": 0.02,
+        "revenue": 138132000,
+        "revenueEstimate": 131510000
+      },
+      {
+        "date": "2023-05-04",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": 0.01,
+        "revenue": 120232000,
+        "revenueEstimate": 133240000
+      },
+      {
+        "date": "2023-02-28",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": 0.05,
+        "revenue": 144898000,
+        "revenueEstimate": 112610000
+      },
+      {
+        "date": "2022-11-10",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.02,
+        "revenue": 128589000,
+        "revenueEstimate": 124350422
+      },
+      {
+        "date": "2022-08-04",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.02,
+        "eps": 0.03,
+        "revenue": 122247000,
+        "revenueEstimate": 117960125
+      },
+      {
+        "date": "2022-05-12",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.06,
+        "eps": 0.05,
+        "revenue": 110100000,
+        "revenueEstimate": 117330930
+      },
+      {
+        "date": "2022-03-08",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": 0.09,
+        "revenue": 128699000,
+        "revenueEstimate": 126848252
+      },
+      {
+        "date": "2021-11-10",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.03,
+        "eps": 0.03,
+        "revenue": 102696000,
+        "revenueEstimate": 102696000
+      },
+      {
+        "date": "2021-08-12",
+        "symbol": "FIGS",
+        "name": "FIGS, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.21,
+        "eps": -0.26,
+        "revenue": 101117000,
+        "revenueEstimate": 101117000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:AVEX:2026-03-31": {
+    "ticker": "AVEX",
+    "company": "Aevex Corp.",
+    "resolvedEarningsDate": "2026-05-20",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-19",
+        "symbol": "AVEX",
+        "name": "AEVEX Corp.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-20",
+        "symbol": "AVEX",
+        "name": "AEVEX Corp.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.16,
+        "eps": 0.25,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:OCUL:2026-03-31": {
+    "ticker": "OCUL",
+    "company": "Ocular Therapeutix, Inc.",
+    "resolvedEarningsDate": "2026-05-05",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.32,
+        "eps": -0.41,
+        "revenue": 10785000,
+        "revenueEstimate": 12722180
+      },
+      {
+        "date": "2026-02-05",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.33,
+        "eps": -0.29,
+        "revenue": 13250000,
+        "revenueEstimate": 16128470
+      },
+      {
+        "date": "2025-11-04",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.39,
+        "eps": -0.37,
+        "revenue": 14544000,
+        "revenueEstimate": 16142430
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.35,
+        "eps": -0.39,
+        "revenue": 13459000,
+        "revenueEstimate": 14566650
+      },
+      {
+        "date": "2025-05-05",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.29,
+        "eps": -0.37,
+        "revenue": 10634000,
+        "revenueEstimate": 13096500
+      },
+      {
+        "date": "2025-03-03",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.24,
+        "eps": -0.29,
+        "revenue": 17082000,
+        "revenueEstimate": 17111770
+      },
+      {
+        "date": "2024-11-14",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.23,
+        "eps": -0.26,
+        "revenue": 15425000,
+        "revenueEstimate": 16890420
+      },
+      {
+        "date": "2024-08-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.22,
+        "eps": -0.24,
+        "revenue": 16440999,
+        "revenueEstimate": 15820000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.18,
+        "eps": -0.24,
+        "revenue": 14715000,
+        "revenueEstimate": 15410000
+      },
+      {
+        "date": "2024-03-11",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.28,
+        "eps": -0.28,
+        "revenue": 14802000,
+        "revenueEstimate": 15710000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.27,
+        "eps": -0.51,
+        "revenue": 14950000,
+        "revenueEstimate": 15870000
+      },
+      {
+        "date": "2023-08-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.29,
+        "eps": -0.27,
+        "revenue": 15186000,
+        "revenueEstimate": 14650000
+      },
+      {
+        "date": "2023-05-08",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.27,
+        "eps": -0.31,
+        "revenue": 13374000,
+        "revenueEstimate": 14100000
+      },
+      {
+        "date": "2023-03-06",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.25,
+        "eps": -0.24,
+        "revenue": 14076000,
+        "revenueEstimate": 13533333
+      },
+      {
+        "date": "2022-11-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.3,
+        "revenue": 11965000,
+        "revenueEstimate": 14270667
+      },
+      {
+        "date": "2022-08-08",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.28,
+        "revenue": 12266000,
+        "revenueEstimate": 14247400
+      },
+      {
+        "date": "2022-05-09",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.25,
+        "eps": -0.22,
+        "revenue": 13187000,
+        "revenueEstimate": 13957000
+      },
+      {
+        "date": "2022-02-28",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.23,
+        "revenue": 12308000,
+        "revenueEstimate": 13940000
+      },
+      {
+        "date": "2021-11-08",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.26,
+        "eps": -0.23,
+        "revenue": 12153000,
+        "revenueEstimate": 13880000
+      },
+      {
+        "date": "2021-08-09",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.2,
+        "eps": -0.25,
+        "revenue": 11718000,
+        "revenueEstimate": 11718000
+      },
+      {
+        "date": "2021-05-05",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.2,
+        "eps": -0.24,
+        "revenue": 7342000,
+        "revenueEstimate": 9760000
+      },
+      {
+        "date": "2021-03-11",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.18,
+        "eps": -0.23,
+        "revenue": 7349000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-05",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.17,
+        "revenue": 5876000,
+        "revenueEstimate": 1940571.43
+      },
+      {
+        "date": "2020-08-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.32,
+        "eps": -0.34,
+        "revenue": 1569000,
+        "revenueEstimate": 1268323.31
+      },
+      {
+        "date": "2020-05-08",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.41,
+        "revenue": 2609000,
+        "revenueEstimate": 2354463.41
+      },
+      {
+        "date": "2020-03-12",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.42,
+        "eps": -0.47,
+        "revenue": 2256000,
+        "revenueEstimate": 1915471.7
+      },
+      {
+        "date": "2019-11-12",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.46,
+        "eps": -0.45,
+        "revenue": 829000,
+        "revenueEstimate": 974075
+      },
+      {
+        "date": "2019-08-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.42,
+        "eps": -0.57,
+        "revenue": 650000,
+        "revenueEstimate": 547368.42
+      },
+      {
+        "date": "2019-05-10",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.42,
+        "eps": -0.45,
+        "revenue": 492000,
+        "revenueEstimate": 504000
+      },
+      {
+        "date": "2019-03-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.37,
+        "eps": -0.42,
+        "revenue": 504000,
+        "revenueEstimate": 456000
+      },
+      {
+        "date": "2018-11-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.36,
+        "eps": -0.38,
+        "revenue": 498000,
+        "revenueEstimate": 498000
+      },
+      {
+        "date": "2018-08-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.37,
+        "eps": -0.37,
+        "revenue": 648000,
+        "revenueEstimate": 648000
+      },
+      {
+        "date": "2018-05-08",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.39,
+        "eps": -0.4,
+        "revenue": 340000,
+        "revenueEstimate": 323000
+      },
+      {
+        "date": "2018-03-08",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.58,
+        "eps": -0.44,
+        "revenue": 487000,
+        "revenueEstimate": 575545.45
+      },
+      {
+        "date": "2017-11-07",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.54,
+        "eps": -0.54,
+        "revenue": 523000,
+        "revenueEstimate": 513314.81
+      },
+      {
+        "date": "2017-08-08",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.59,
+        "eps": -0.64,
+        "revenue": 438000,
+        "revenueEstimate": 383250
+      },
+      {
+        "date": "2017-05-05",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.48,
+        "eps": -0.58,
+        "revenue": 475000,
+        "revenueEstimate": 393103.45
+      },
+      {
+        "date": "2017-03-10",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.47,
+        "eps": -0.52,
+        "revenue": 511000,
+        "revenueEstimate": 442211.54
+      },
+      {
+        "date": "2016-11-09",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.51,
+        "eps": -0.39,
+        "revenue": 477000,
+        "revenueEstimate": 611538.46
+      },
+      {
+        "date": "2016-08-09",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.49,
+        "eps": -0.46,
+        "revenue": 441000,
+        "revenueEstimate": 469760.87
+      },
+      {
+        "date": "2016-05-10",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.45,
+        "eps": -0.44,
+        "revenue": 458000,
+        "revenueEstimate": 447590.91
+      },
+      {
+        "date": "2016-03-10",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.46,
+        "eps": -0.43,
+        "revenue": 436000,
+        "revenueEstimate": 476558.14
+      },
+      {
+        "date": "2015-11-10",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.33,
+        "eps": -0.47,
+        "revenue": 429000,
+        "revenueEstimate": 346851.06
+      },
+      {
+        "date": "2015-08-10",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.33,
+        "eps": -0.45,
+        "revenue": 459000,
+        "revenueEstimate": 336600
+      },
+      {
+        "date": "2015-05-15",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.39,
+        "eps": -0.35,
+        "revenue": 426000,
+        "revenueEstimate": 474685.71
+      },
+      {
+        "date": "2015-03-10",
+        "symbol": "OCUL",
+        "name": "Ocular Therapeutix, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.37,
+        "revenue": 505000,
+        "revenueEstimate": 518648.65
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:KOD:2026-03-31": {
+    "ticker": "KOD",
+    "company": "Kodiak Sciences Inc.",
+    "resolvedEarningsDate": "2026-03-31",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-12",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-13",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": null,
+        "epsEstimate": -0.93,
+        "eps": -0.94,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-03-31",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-after-hours",
+        "epsEstimate": -1.02,
+        "eps": -1.04,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-11-13",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.07,
+        "eps": -1.16,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-08-13",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.01,
+        "eps": -1.03,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-05-14",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.89,
+        "eps": -1.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-03-27",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.9,
+        "eps": -0.84,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-11-14",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.9,
+        "eps": -0.84,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-08-14",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.87,
+        "eps": -0.86,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-05-15",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.09,
+        "eps": -0.82,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-03-28",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-after-hours",
+        "epsEstimate": -0.86,
+        "eps": -1.13,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-11-14",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.41,
+        "eps": -0.95,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-08-14",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.23,
+        "eps": -1.53,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-15",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.28,
+        "eps": -1.35,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-03-28",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.58,
+        "eps": -1.35,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-11-09",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.82,
+        "eps": -1.47,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-09",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.77,
+        "eps": -1.74,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-10",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.39,
+        "eps": -1.83,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-03-01",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.29,
+        "eps": -1.79,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-09",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.16,
+        "eps": -1.3,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-09",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -1.04,
+        "eps": -1.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-10",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.94,
+        "eps": -0.98,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-03-01",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.87,
+        "eps": -0.97,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-09",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.67,
+        "eps": -0.8,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-10",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.61,
+        "eps": -0.58,
+        "revenue": null,
+        "revenueEstimate": 119482.76
+      },
+      {
+        "date": "2020-05-11",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.53,
+        "eps": -0.54,
+        "revenue": null,
+        "revenueEstimate": 408037.04
+      },
+      {
+        "date": "2020-03-16",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.35,
+        "eps": -0.4,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-12",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-after-hours",
+        "epsEstimate": -0.33,
+        "eps": -0.33,
+        "revenue": null,
+        "revenueEstimate": 7000
+      },
+      {
+        "date": "2019-08-14",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.35,
+        "eps": -0.31,
+        "revenue": null,
+        "revenueEstimate": 5612.9
+      },
+      {
+        "date": "2019-05-15",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.21,
+        "revenue": null,
+        "revenueEstimate": 10571.43
+      },
+      {
+        "date": "2019-03-28",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.31,
+        "eps": -0.25,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-11-16",
+        "symbol": "KOD",
+        "name": "Kodiak Sciences Inc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.25,
+        "eps": -1.33,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:PRKS:2026-03-31": {
+    "ticker": "PRKS",
+    "company": "United Parks & Resorts Inc.",
+    "resolvedEarningsDate": "2026-05-11",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-11",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.36,
+        "eps": -0.69,
+        "revenue": 278294000,
+        "revenueEstimate": 279920000
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.46,
+        "eps": 0.28,
+        "revenue": 373547000,
+        "revenueEstimate": 375510100
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 2.24,
+        "eps": 1.61,
+        "revenue": 511851000,
+        "revenueEstimate": 375864960
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.76,
+        "eps": 1.45,
+        "revenue": 490212000,
+        "revenueEstimate": 548475170
+      },
+      {
+        "date": "2025-05-12",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.23,
+        "eps": -0.29,
+        "revenue": 286949000,
+        "revenueEstimate": 502528160
+      },
+      {
+        "date": "2025-02-26",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.62,
+        "eps": 0.53,
+        "revenue": 384384000,
+        "revenueEstimate": 380044900
+      },
+      {
+        "date": "2024-11-07",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 2.2,
+        "eps": 2.08,
+        "revenue": 545901000,
+        "revenueEstimate": 378338460
+      },
+      {
+        "date": "2024-08-07",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.54,
+        "eps": 1.5,
+        "revenue": 497593000,
+        "revenueEstimate": 503860000
+      },
+      {
+        "date": "2024-05-08",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.29,
+        "eps": -0.17,
+        "revenue": 297423000,
+        "revenueEstimate": 286870000
+      },
+      {
+        "date": "2024-02-28",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.78,
+        "eps": 0.62,
+        "revenue": 388965000,
+        "revenueEstimate": 396420000
+      },
+      {
+        "date": "2023-11-08",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.92,
+        "eps": 1.92,
+        "revenue": 548247000,
+        "revenueEstimate": 546885046
+      },
+      {
+        "date": "2023-08-08",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.78,
+        "eps": 1.35,
+        "revenue": 496029000,
+        "revenueEstimate": 511517750
+      },
+      {
+        "date": "2023-05-09",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.19,
+        "eps": -0.26,
+        "revenue": 293346000,
+        "revenueEstimate": 281348924
+      },
+      {
+        "date": "2023-02-28",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.68,
+        "eps": 0.76,
+        "revenue": 390520000,
+        "revenueEstimate": 388078584
+      },
+      {
+        "date": "2022-11-09",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 2.19,
+        "eps": 1.99,
+        "revenue": 565207000,
+        "revenueEstimate": 573690917
+      },
+      {
+        "date": "2022-08-04",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.59,
+        "eps": 1.62,
+        "revenue": 504817000,
+        "revenueEstimate": 504321188
+      },
+      {
+        "date": "2022-05-05",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.15,
+        "eps": -0.12,
+        "revenue": 270693000,
+        "revenueEstimate": 263195238
+      },
+      {
+        "date": "2022-02-24",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.92,
+        "revenue": 370820000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-09",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.71,
+        "eps": 1.86,
+        "revenue": 521206000,
+        "revenueEstimate": 344149075
+      },
+      {
+        "date": "2021-08-05",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.37,
+        "eps": 1.59,
+        "revenue": 439784000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-06",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.83,
+        "eps": -0.57,
+        "revenue": 171920000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-02-25",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.66,
+        "eps": -0.58,
+        "revenue": 154075000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-05",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.92,
+        "eps": -0.96,
+        "revenue": 106117000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-10",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -1.08,
+        "eps": -1.68,
+        "revenue": 18026000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-05-08",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.98,
+        "eps": -0.72,
+        "revenue": 153561000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-02-26",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.1,
+        "revenue": 298011000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-07",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.39,
+        "eps": 1.25,
+        "revenue": 473666000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-08-06",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.52,
+        "eps": 0.64,
+        "revenue": 405992000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-05-07",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.62,
+        "eps": -0.44,
+        "revenue": 220575000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-02-28",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.13,
+        "eps": -0.02,
+        "revenue": 280028000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-11-05",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.11,
+        "eps": 1.13,
+        "revenue": 483175000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-08-06",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.34,
+        "revenue": 391921000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-05-08",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.76,
+        "eps": -0.53,
+        "revenue": 217166000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-02-27",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.18,
+        "eps": -0.24,
+        "revenue": 265505000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-11-07",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.78,
+        "eps": 0.64,
+        "revenue": 437712000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-08-08",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 1.09,
+        "revenue": 373750000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-05-09",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.53,
+        "eps": -0.66,
+        "revenue": 186357000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-02-28",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.13,
+        "eps": -0.14,
+        "revenue": 267596999,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-11-08",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.06,
+        "eps": 0.77,
+        "revenue": 485318000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-08-04",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.23,
+        "eps": 0.21,
+        "revenue": 371136000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-05-05",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.6,
+        "eps": -0.56,
+        "revenue": 220241000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-02-25",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.1,
+        "eps": -0.11,
+        "revenue": 267857000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-11-05",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.17,
+        "eps": 1.14,
+        "revenue": 496939000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-08-06",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.4,
+        "eps": 0.22,
+        "revenue": 391616000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-05-07",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.58,
+        "eps": -0.51,
+        "revenue": 214592000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-02-26",
+        "symbol": "PRKS",
+        "name": "United Parks & Resorts Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.14,
+        "eps": -0.21,
+        "revenue": 264536999,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:NEOG:2026-03-31": {
+    "ticker": "NEOG",
+    "company": "Neogen Corporation",
+    "resolvedEarningsDate": "2026-04-09",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-09",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.08,
+        "revenue": 211200000,
+        "revenueEstimate": 204492000
+      },
+      {
+        "date": "2026-01-08",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.05,
+        "eps": 0.1,
+        "revenue": 224691000,
+        "revenueEstimate": 207706900
+      },
+      {
+        "date": "2025-10-09",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.03,
+        "eps": 0.02,
+        "revenue": 209189000,
+        "revenueEstimate": 203087400
+      },
+      {
+        "date": "2025-07-29",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.07,
+        "eps": 0.03,
+        "revenue": 225459000,
+        "revenueEstimate": 202666670
+      },
+      {
+        "date": "2025-04-09",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.12,
+        "eps": 0.08,
+        "revenue": 220980000,
+        "revenueEstimate": 222533330
+      },
+      {
+        "date": "2025-01-10",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.11,
+        "eps": 0.11,
+        "revenue": 231258000,
+        "revenueEstimate": 228066670
+      },
+      {
+        "date": "2024-10-10",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.1,
+        "eps": 0.07,
+        "revenue": 216964000,
+        "revenueEstimate": 215049333
+      },
+      {
+        "date": "2024-07-30",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.12,
+        "eps": 0.1,
+        "revenue": 236794000,
+        "revenueEstimate": 225833333
+      },
+      {
+        "date": "2024-04-09",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.14,
+        "eps": 0.12,
+        "revenue": 228812000,
+        "revenueEstimate": 235750000
+      },
+      {
+        "date": "2024-01-09",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.11,
+        "revenue": 229629000,
+        "revenueEstimate": 232870000
+      },
+      {
+        "date": "2023-10-10",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.14,
+        "eps": 0.11,
+        "revenue": 228987000,
+        "revenueEstimate": 231100000
+      },
+      {
+        "date": "2023-07-27",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.1,
+        "eps": 0.14,
+        "revenue": 241810000,
+        "revenueEstimate": 227650000
+      },
+      {
+        "date": "2023-03-30",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.12,
+        "revenue": 218255000,
+        "revenueEstimate": 218860000
+      },
+      {
+        "date": "2023-01-05",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.08,
+        "eps": 0.15,
+        "revenue": 230033000,
+        "revenueEstimate": 228300000
+      },
+      {
+        "date": "2022-09-27",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.15,
+        "revenue": 132349000,
+        "revenueEstimate": 135750000
+      },
+      {
+        "date": "2022-07-26",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.18,
+        "revenue": 140093000,
+        "revenueEstimate": 138367500
+      },
+      {
+        "date": "2022-03-24",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.13,
+        "revenue": 128244000,
+        "revenueEstimate": 130000000
+      },
+      {
+        "date": "2021-12-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.17,
+        "eps": 0.17,
+        "revenue": 130517000,
+        "revenueEstimate": 129990000
+      },
+      {
+        "date": "2021-09-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.16,
+        "revenue": 128305000,
+        "revenueEstimate": 119751333
+      },
+      {
+        "date": "2021-07-20",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.15,
+        "revenue": 127425000,
+        "revenueEstimate": 121200000
+      },
+      {
+        "date": "2021-03-23",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.25,
+        "revenue": 116709000,
+        "revenueEstimate": 106750000
+      },
+      {
+        "date": "2020-12-22",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.32,
+        "eps": 0.3,
+        "revenue": 115000000,
+        "revenueEstimate": 122187500
+      },
+      {
+        "date": "2020-09-22",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.3,
+        "revenue": 109325000,
+        "revenueEstimate": 102036666
+      },
+      {
+        "date": "2020-07-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.31,
+        "revenue": 109074000,
+        "revenueEstimate": 105555483
+      },
+      {
+        "date": "2020-03-24",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.23,
+        "revenue": 99869000,
+        "revenueEstimate": 117237521
+      },
+      {
+        "date": "2019-12-23",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.32,
+        "eps": 0.31,
+        "revenue": 107803000,
+        "revenueEstimate": 111280516
+      },
+      {
+        "date": "2019-09-24",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.29,
+        "eps": 0.28,
+        "revenue": 101424000,
+        "revenueEstimate": 108668571
+      },
+      {
+        "date": "2019-07-23",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.3,
+        "revenue": 109762000,
+        "revenueEstimate": 109762000
+      },
+      {
+        "date": "2019-03-26",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.25,
+        "revenue": 97700000,
+        "revenueEstimate": 105516000
+      },
+      {
+        "date": "2018-12-20",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.31,
+        "revenue": 107098000,
+        "revenueEstimate": 103643225
+      },
+      {
+        "date": "2018-09-25",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.29,
+        "revenue": 99626000,
+        "revenueEstimate": 96190620
+      },
+      {
+        "date": "2018-07-17",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.33,
+        "revenue": 109287000,
+        "revenueEstimate": 99351818
+      },
+      {
+        "date": "2018-03-22",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.24,
+        "eps": 0.32,
+        "revenue": 95892000,
+        "revenueEstimate": 68922375
+      },
+      {
+        "date": "2018-01-03",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.33,
+        "revenue": 101817000,
+        "revenueEstimate": 80219454
+      },
+      {
+        "date": "2017-09-19",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.31,
+        "revenue": 95256000,
+        "revenueEstimate": 95256000
+      },
+      {
+        "date": "2017-07-18",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.32,
+        "eps": 0.32,
+        "revenue": 98847000,
+        "revenueEstimate": 98847000
+      },
+      {
+        "date": "2017-03-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.27,
+        "revenue": 88385000,
+        "revenueEstimate": 88385000
+      },
+      {
+        "date": "2016-12-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.29,
+        "revenue": 90717000,
+        "revenueEstimate": 82470000
+      },
+      {
+        "date": "2016-09-27",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.25,
+        "eps": 0.26,
+        "revenue": 83645000,
+        "revenueEstimate": 83645000
+      },
+      {
+        "date": "2016-07-19",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.26,
+        "revenue": 90079000,
+        "revenueEstimate": 85575050
+      },
+      {
+        "date": "2016-03-23",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.25,
+        "eps": 0.22,
+        "revenue": 76725000,
+        "revenueEstimate": 81238235
+      },
+      {
+        "date": "2015-12-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.24,
+        "revenue": 79610000,
+        "revenueEstimate": 85733846
+      },
+      {
+        "date": "2015-09-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.25,
+        "revenue": 74860000,
+        "revenueEstimate": 80848800
+      },
+      {
+        "date": "2015-07-21",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.24,
+        "eps": 0.25,
+        "revenue": 78611000,
+        "revenueEstimate": 75466560
+      },
+      {
+        "date": "2015-03-26",
+        "symbol": "NEOG",
+        "name": "Neogen Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.23,
+        "eps": 0.2,
+        "revenue": 68409000,
+        "revenueEstimate": 78670350
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:SONO:2026-03-31": {
+    "ticker": "SONO",
+    "company": "Sonos, Inc.",
+    "resolvedEarningsDate": "2026-05-04",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-05",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-04",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.18,
+        "eps": -0.14,
+        "revenue": 281526000,
+        "revenueEstimate": 267716000
+      },
+      {
+        "date": "2026-02-03",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.67,
+        "eps": 0.81,
+        "revenue": 545662000,
+        "revenueEstimate": 536925000
+      },
+      {
+        "date": "2025-11-05",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.14,
+        "eps": -0.2,
+        "revenue": 287900000,
+        "revenueEstimate": 535433000
+      },
+      {
+        "date": "2025-08-06",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.03,
+        "revenue": 344764000,
+        "revenueEstimate": 275829000
+      },
+      {
+        "date": "2025-05-07",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.49,
+        "eps": -0.58,
+        "revenue": 259756000,
+        "revenueEstimate": 254102000
+      },
+      {
+        "date": "2025-02-06",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.15,
+        "eps": 0.4,
+        "revenue": 550857000,
+        "revenueEstimate": 519474750
+      },
+      {
+        "date": "2024-11-13",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.43,
+        "eps": -0.44,
+        "revenue": 255380000,
+        "revenueEstimate": 249500000
+      },
+      {
+        "date": "2024-08-07",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.03,
+        "eps": 0.06,
+        "revenue": 397146000,
+        "revenueEstimate": 291070000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.45,
+        "eps": -0.53,
+        "revenue": 252662000,
+        "revenueEstimate": 247410000
+      },
+      {
+        "date": "2024-02-06",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.47,
+        "eps": 0.69,
+        "revenue": 612869000,
+        "revenueEstimate": 247200000
+      },
+      {
+        "date": "2023-11-15",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.17,
+        "eps": -0.21,
+        "revenue": 305147000,
+        "revenueEstimate": 302300000
+      },
+      {
+        "date": "2023-08-09",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": -0.15,
+        "eps": 0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-10",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": -0.14,
+        "eps": -0.24,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-08",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.33,
+        "eps": 0.57,
+        "revenue": 672579000,
+        "revenueEstimate": 594331300
+      },
+      {
+        "date": "2022-11-16",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": -0.43,
+        "eps": -0.5,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-10",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": 0.06,
+        "eps": 0,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-11",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": 0.04,
+        "eps": 0.06,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-02-09",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": 0.88,
+        "eps": 1.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-17",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": -0.11,
+        "eps": 0.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-11",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": -0.17,
+        "eps": 0.27,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-12",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": -0.22,
+        "eps": 0.31,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-02-10",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": 0.75,
+        "eps": 1.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-18",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": null,
+        "epsEstimate": 0.02,
+        "eps": 0.15,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-05",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.29,
+        "eps": -0.24,
+        "revenue": 249310000,
+        "revenueEstimate": 231390842
+      },
+      {
+        "date": "2020-05-06",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.27,
+        "eps": -0.48,
+        "revenue": 175098000,
+        "revenueEstimate": 149437084
+      },
+      {
+        "date": "2020-02-05",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.47,
+        "eps": 0.6,
+        "revenue": 562083000,
+        "revenueEstimate": 449666400
+      },
+      {
+        "date": "2019-11-20",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.21,
+        "eps": -0.28,
+        "revenue": 294160000,
+        "revenueEstimate": 231125714
+      },
+      {
+        "date": "2019-08-07",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.13,
+        "revenue": 260119000,
+        "revenueEstimate": 460210538
+      },
+      {
+        "date": "2019-05-09",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.35,
+        "eps": -0.22,
+        "revenue": 210173000,
+        "revenueEstimate": 334366136
+      },
+      {
+        "date": "2019-02-06",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.41,
+        "eps": 0.55,
+        "revenue": 496371000,
+        "revenueEstimate": 370022018
+      },
+      {
+        "date": "2018-11-15",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.02,
+        "revenue": 272939000,
+        "revenueEstimate": 1364500000
+      },
+      {
+        "date": "2018-09-10",
+        "symbol": "SONO",
+        "name": "Sonos, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.22,
+        "eps": -0.39,
+        "revenue": 208398000,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:GLOB:2026-03-31": {
+    "ticker": "GLOB",
+    "company": "Globant S.A.",
+    "resolvedEarningsDate": "2026-05-14",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-13",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.19,
+        "eps": 1.18,
+        "revenue": 607085000,
+        "revenueEstimate": 601655300
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.18,
+        "eps": 1.24,
+        "revenue": 612469000,
+        "revenueEstimate": 605461500
+      },
+      {
+        "date": "2025-11-13",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.18,
+        "eps": 1.22,
+        "revenue": 617143000,
+        "revenueEstimate": 615273331
+      },
+      {
+        "date": "2025-08-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.16,
+        "eps": 1.21,
+        "revenue": 614180000,
+        "revenueEstimate": 615317470
+      },
+      {
+        "date": "2025-05-15",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.22,
+        "eps": 1.15,
+        "revenue": 611085000,
+        "revenueEstimate": 621207933
+      },
+      {
+        "date": "2025-02-20",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.37,
+        "eps": 1.36,
+        "revenue": 642483000,
+        "revenueEstimate": 644420390
+      },
+      {
+        "date": "2024-11-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.3,
+        "eps": 1.25,
+        "revenue": 614667000,
+        "revenueEstimate": 614596997
+      },
+      {
+        "date": "2024-08-15",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.18,
+        "eps": 1.16,
+        "revenue": 587461000,
+        "revenueEstimate": 586815271
+      },
+      {
+        "date": "2024-05-16",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.18,
+        "eps": 1.19,
+        "revenue": 571078000,
+        "revenueEstimate": 570731280
+      },
+      {
+        "date": "2024-02-15",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.34,
+        "eps": 1.26,
+        "revenue": 580705000,
+        "revenueEstimate": 579420000
+      },
+      {
+        "date": "2023-11-16",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.2,
+        "eps": 1.14,
+        "revenue": 545282000,
+        "revenueEstimate": 545230000
+      },
+      {
+        "date": "2023-08-17",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.1,
+        "eps": 1.04,
+        "revenue": 497531000,
+        "revenueEstimate": 496590000
+      },
+      {
+        "date": "2023-05-18",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.02,
+        "eps": 1,
+        "revenue": 472421000,
+        "revenueEstimate": 471730000
+      },
+      {
+        "date": "2023-02-16",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.14,
+        "eps": 1.12,
+        "revenue": 490724000,
+        "revenueEstimate": 489915500
+      },
+      {
+        "date": "2022-11-17",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 1.05,
+        "eps": 0.98,
+        "revenue": 458884000,
+        "revenueEstimate": 457062333
+      },
+      {
+        "date": "2022-08-18",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.95,
+        "eps": 0.95,
+        "revenue": 429257000,
+        "revenueEstimate": 426222500
+      },
+      {
+        "date": "2022-05-19",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.93,
+        "eps": 0.98,
+        "revenue": 401378000,
+        "revenueEstimate": 397405125
+      },
+      {
+        "date": "2022-02-17",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.79,
+        "eps": 0.85,
+        "revenue": 379817000,
+        "revenueEstimate": 359442429
+      },
+      {
+        "date": "2021-11-18",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.71,
+        "eps": 0.81,
+        "revenue": 341834000,
+        "revenueEstimate": 327440000
+      },
+      {
+        "date": "2021-08-12",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.63,
+        "eps": 0.71,
+        "revenue": 305257000,
+        "revenueEstimate": 305257000
+      },
+      {
+        "date": "2021-05-13",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.63,
+        "eps": 0.66,
+        "revenue": 270170000,
+        "revenueEstimate": 260038625
+      },
+      {
+        "date": "2021-02-18",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.5,
+        "eps": 0.57,
+        "revenue": 232636000,
+        "revenueEstimate": 225793764
+      },
+      {
+        "date": "2020-11-12",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.43,
+        "eps": 0.43,
+        "revenue": 207223000,
+        "revenueEstimate": 200077379
+      },
+      {
+        "date": "2020-08-13",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.34,
+        "eps": 0.34,
+        "revenue": 182708000,
+        "revenueEstimate": 171960470
+      },
+      {
+        "date": "2020-05-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.48,
+        "eps": 0.48,
+        "revenue": 191572000,
+        "revenueEstimate": 188578687
+      },
+      {
+        "date": "2020-02-20",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.49,
+        "eps": 0.49,
+        "revenue": 184306000,
+        "revenueEstimate": 175666656
+      },
+      {
+        "date": "2019-11-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.49,
+        "eps": 0.5,
+        "revenue": 171334000,
+        "revenueEstimate": 165807096
+      },
+      {
+        "date": "2019-08-15",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.41,
+        "eps": 0.4,
+        "revenue": 157534000,
+        "revenueEstimate": 154561660
+      },
+      {
+        "date": "2019-05-09",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.36,
+        "eps": 0.38,
+        "revenue": 146151000,
+        "revenueEstimate": 137381940
+      },
+      {
+        "date": "2019-02-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.39,
+        "eps": 0.41,
+        "revenue": 140138000,
+        "revenueEstimate": 134532480
+      },
+      {
+        "date": "2018-11-15",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.38,
+        "eps": 0.37,
+        "revenue": 134568000,
+        "revenueEstimate": 128717217
+      },
+      {
+        "date": "2018-08-23",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.28,
+        "eps": 0.31,
+        "revenue": 127892000,
+        "revenueEstimate": 124612717
+      },
+      {
+        "date": "2018-05-10",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.27,
+        "eps": 0.3,
+        "revenue": 119712000,
+        "revenueEstimate": 105628235
+      },
+      {
+        "date": "2018-02-15",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.3,
+        "revenue": 115433000,
+        "revenueEstimate": 112395289
+      },
+      {
+        "date": "2017-11-16",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.31,
+        "eps": 0.22,
+        "revenue": 109675000,
+        "revenueEstimate": 109675000
+      },
+      {
+        "date": "2017-08-17",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.1,
+        "revenue": 99589000,
+        "revenueEstimate": 103145750
+      },
+      {
+        "date": "2017-05-18",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.25,
+        "eps": 0.25,
+        "revenue": 88742000,
+        "revenueEstimate": 88742000
+      },
+      {
+        "date": "2017-02-16",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.29,
+        "eps": 0.29,
+        "revenue": 87254000,
+        "revenueEstimate": 89980687
+      },
+      {
+        "date": "2016-11-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.29,
+        "eps": 0.27,
+        "revenue": 82350000,
+        "revenueEstimate": 85006451
+      },
+      {
+        "date": "2016-08-10",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.25,
+        "revenue": 79926000,
+        "revenueEstimate": 77071500
+      },
+      {
+        "date": "2016-05-09",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.21,
+        "eps": 0.23,
+        "revenue": 73326000,
+        "revenueEstimate": 70137913
+      },
+      {
+        "date": "2016-02-17",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.24,
+        "eps": 0.24,
+        "revenue": 71563000,
+        "revenueEstimate": 65599416
+      },
+      {
+        "date": "2015-11-05",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.23,
+        "eps": 0.23,
+        "revenue": 67117000,
+        "revenueEstimate": 58362608
+      },
+      {
+        "date": "2015-08-13",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.22,
+        "eps": 0.23,
+        "revenue": 60604000,
+        "revenueEstimate": 52339818
+      },
+      {
+        "date": "2015-05-14",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.16,
+        "eps": 0.22,
+        "revenue": 54512000,
+        "revenueEstimate": 51105000
+      },
+      {
+        "date": "2015-02-11",
+        "symbol": "GLOB",
+        "name": "Globant S.A.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.2,
+        "eps": 0.24,
+        "revenue": 55117000,
+        "revenueEstimate": 40612526
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:JBLU:2026-03-31": {
+    "ticker": "JBLU",
+    "company": "JetBlue Airways Corporation",
+    "resolvedEarningsDate": "2026-04-28",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.72,
+        "eps": -0.87,
+        "revenue": 2240000000,
+        "revenueEstimate": 2239454000
+      },
+      {
+        "date": "2026-01-27",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.45,
+        "eps": -0.49,
+        "revenue": 2244000000,
+        "revenueEstimate": 2219148000
+      },
+      {
+        "date": "2025-10-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.43,
+        "eps": -0.4,
+        "revenue": 2322000000,
+        "revenueEstimate": 2319062441
+      },
+      {
+        "date": "2025-07-29",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.31,
+        "eps": -0.16,
+        "revenue": 2356000000,
+        "revenueEstimate": 2324994030
+      },
+      {
+        "date": "2025-04-29",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.61,
+        "eps": -0.59,
+        "revenue": 2140000000,
+        "revenueEstimate": 2414651840
+      },
+      {
+        "date": "2025-01-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.3,
+        "eps": -0.21,
+        "revenue": 2277000000,
+        "revenueEstimate": 2237570000
+      },
+      {
+        "date": "2024-10-29",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.26,
+        "eps": -0.16,
+        "revenue": 2365000000,
+        "revenueEstimate": 2355559093
+      },
+      {
+        "date": "2024-07-30",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.13,
+        "eps": 0.08,
+        "revenue": 2428000000,
+        "revenueEstimate": 2397940000
+      },
+      {
+        "date": "2024-04-23",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.53,
+        "eps": -0.43,
+        "revenue": 2209000000,
+        "revenueEstimate": 2406820000
+      },
+      {
+        "date": "2024-01-30",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.29,
+        "eps": -0.19,
+        "revenue": 2325000000,
+        "revenueEstimate": 2284400000
+      },
+      {
+        "date": "2023-10-31",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.27,
+        "eps": -0.39,
+        "revenue": 2353000000,
+        "revenueEstimate": 2381120000
+      },
+      {
+        "date": "2023-08-01",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.4,
+        "eps": 0.45,
+        "revenue": 2610000000,
+        "revenueEstimate": 2607850000
+      },
+      {
+        "date": "2023-04-25",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.38,
+        "eps": -0.34,
+        "revenue": 2328000000,
+        "revenueEstimate": 2613380000
+      },
+      {
+        "date": "2023-01-26",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.19,
+        "eps": 0.22,
+        "revenue": 2415000000,
+        "revenueEstimate": 2405636436
+      },
+      {
+        "date": "2022-10-25",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.24,
+        "eps": 0.21,
+        "revenue": 2562000000,
+        "revenueEstimate": 2556679896
+      },
+      {
+        "date": "2022-08-02",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.11,
+        "eps": -0.47,
+        "revenue": 2445000000,
+        "revenueEstimate": 2450357716
+      },
+      {
+        "date": "2022-04-26",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.85,
+        "eps": -0.8,
+        "revenue": 1736000000,
+        "revenueEstimate": 1742091196
+      },
+      {
+        "date": "2022-01-27",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.36,
+        "revenue": 1834000000,
+        "revenueEstimate": 1824200810
+      },
+      {
+        "date": "2021-10-26",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.19,
+        "eps": -0.12,
+        "revenue": 1972000000,
+        "revenueEstimate": 1953890000
+      },
+      {
+        "date": "2021-07-27",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.73,
+        "eps": -0.64,
+        "revenue": 1499000000,
+        "revenueEstimate": 1957490000
+      },
+      {
+        "date": "2021-04-27",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -1.68,
+        "eps": -1.48,
+        "revenue": 733000000,
+        "revenueEstimate": 630290000
+      },
+      {
+        "date": "2021-01-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -1.72,
+        "eps": -1.53,
+        "revenue": 661000000,
+        "revenueEstimate": 639860000
+      },
+      {
+        "date": "2020-10-27",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -1.91,
+        "eps": -1.75,
+        "revenue": 492000000,
+        "revenueEstimate": 551040000
+      },
+      {
+        "date": "2020-07-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -1.86,
+        "eps": -2.02,
+        "revenue": 215000000,
+        "revenueEstimate": 204356435
+      },
+      {
+        "date": "2020-05-07",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": -0.41,
+        "eps": -0.42,
+        "revenue": 1588000000,
+        "revenueEstimate": 1361142857
+      },
+      {
+        "date": "2020-01-23",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.55,
+        "eps": 0.56,
+        "revenue": 2031000000,
+        "revenueEstimate": 1994732142
+      },
+      {
+        "date": "2019-10-22",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.53,
+        "eps": 0.59,
+        "revenue": 2086000000,
+        "revenueEstimate": 1803152542
+      },
+      {
+        "date": "2019-07-23",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.57,
+        "eps": 0.6,
+        "revenue": 2105000000,
+        "revenueEstimate": 1999750000
+      },
+      {
+        "date": "2019-04-23",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.12,
+        "eps": 0.16,
+        "revenue": 1871000000,
+        "revenueEstimate": 1403250000
+      },
+      {
+        "date": "2019-01-24",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.42,
+        "eps": 0.5,
+        "revenue": 1968000000,
+        "revenueEstimate": 1692480000
+      },
+      {
+        "date": "2018-10-23",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.42,
+        "eps": 0.43,
+        "revenue": 2008000000,
+        "revenueEstimate": 1961302325
+      },
+      {
+        "date": "2018-07-24",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.36,
+        "eps": 0.38,
+        "revenue": 1928000000,
+        "revenueEstimate": 1826526315
+      },
+      {
+        "date": "2018-04-24",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.22,
+        "eps": 0.27,
+        "revenue": 1754000000,
+        "revenueEstimate": 1429185185
+      },
+      {
+        "date": "2018-01-25",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.32,
+        "revenue": 1758000000,
+        "revenueEstimate": 287365384
+      },
+      {
+        "date": "2017-10-24",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.52,
+        "eps": 0.55,
+        "revenue": 1813000000,
+        "revenueEstimate": 1751890909
+      },
+      {
+        "date": "2017-07-25",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.56,
+        "eps": 0.64,
+        "revenue": 1842000000,
+        "revenueEstimate": 1635187499
+      },
+      {
+        "date": "2017-04-25",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.24,
+        "eps": 0.25,
+        "revenue": 1604000000,
+        "revenueEstimate": 1472000000
+      },
+      {
+        "date": "2017-01-26",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.49,
+        "eps": 0.5,
+        "revenue": 1641000000,
+        "revenueEstimate": 1561140000
+      },
+      {
+        "date": "2016-10-25",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.6,
+        "eps": 0.58,
+        "revenue": 1732000000,
+        "revenueEstimate": 1790689655
+      },
+      {
+        "date": "2016-07-26",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.49,
+        "eps": 0.53,
+        "revenue": 1643000000,
+        "revenueEstimate": 1519924528
+      },
+      {
+        "date": "2016-04-26",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.53,
+        "eps": 0.59,
+        "revenue": 1616000000,
+        "revenueEstimate": 1451661016
+      },
+      {
+        "date": "2016-01-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.51,
+        "eps": 0.56,
+        "revenue": 1594000000,
+        "revenueEstimate": 1451678571
+      },
+      {
+        "date": "2015-10-27",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.57,
+        "eps": 0.58,
+        "revenue": 1687000000,
+        "revenueEstimate": 1657913793
+      },
+      {
+        "date": "2015-07-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.44,
+        "eps": 0.44,
+        "revenue": 1612000000,
+        "revenueEstimate": 1612000000
+      },
+      {
+        "date": "2015-04-28",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.39,
+        "eps": 0.4,
+        "revenue": 1523000000,
+        "revenueEstimate": 1484925000
+      },
+      {
+        "date": "2015-01-29",
+        "symbol": "JBLU",
+        "name": "JetBlue Airways Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.23,
+        "eps": 0.26,
+        "revenue": 1446000000,
+        "revenueEstimate": 1334769230
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:BBAI:2026-03-31": {
+    "ticker": "BBAI",
+    "company": "BigBear.ai Holdings, Inc.",
+    "resolvedEarningsDate": "2026-05-05",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-10",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.08,
+        "revenue": 34435000,
+        "revenueEstimate": 33598330
+      },
+      {
+        "date": "2026-03-02",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.04,
+        "revenue": 27300000,
+        "revenueEstimate": 33315670
+      },
+      {
+        "date": "2025-11-10",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.06,
+        "eps": -0.07,
+        "revenue": 33143000,
+        "revenueEstimate": 33308670
+      },
+      {
+        "date": "2025-08-11",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.06,
+        "revenue": 32472000,
+        "revenueEstimate": 40412000
+      },
+      {
+        "date": "2025-05-01",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.06,
+        "eps": -0.1,
+        "revenue": 34757000,
+        "revenueEstimate": 36262000
+      },
+      {
+        "date": "2025-03-06",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.04,
+        "revenue": 43827000,
+        "revenueEstimate": 54618000
+      },
+      {
+        "date": "2024-11-05",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.05,
+        "revenue": 41505000,
+        "revenueEstimate": 53549000
+      },
+      {
+        "date": "2024-08-01",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.04,
+        "revenue": 39783000,
+        "revenueEstimate": 46030000
+      },
+      {
+        "date": "2024-05-02",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.22,
+        "revenue": 33121000,
+        "revenueEstimate": 47240000
+      },
+      {
+        "date": "2024-03-07",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.14,
+        "revenue": 40563000,
+        "revenueEstimate": 42750000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": 0.03,
+        "revenue": 33988000,
+        "revenueEstimate": 42630000
+      },
+      {
+        "date": "2023-08-08",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.08,
+        "eps": -0.12,
+        "revenue": 38459000,
+        "revenueEstimate": 39310000
+      },
+      {
+        "date": "2023-05-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.19,
+        "revenue": 42154000,
+        "revenueEstimate": 39310000
+      },
+      {
+        "date": "2023-03-13",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.1,
+        "eps": -0.23,
+        "revenue": 40357000,
+        "revenueEstimate": 37370000
+      },
+      {
+        "date": "2022-11-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.13,
+        "revenue": 40651000,
+        "revenueEstimate": 39912000
+      },
+      {
+        "date": "2022-08-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.45,
+        "revenue": 37613000,
+        "revenueEstimate": 40870000
+      },
+      {
+        "date": "2022-05-09",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.09,
+        "revenue": 36390000,
+        "revenueEstimate": 35522667
+      },
+      {
+        "date": "2022-03-17",
+        "symbol": "BBAI",
+        "name": "BigBear.ai, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.02,
+        "eps": -0.7,
+        "revenue": 33478000,
+        "revenueEstimate": 42229000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:STOK:2026-03-31": {
+    "ticker": "STOK",
+    "company": "Stoke Therapeutics, Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-11",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.8,
+        "eps": -0.79,
+        "revenue": 6229000,
+        "revenueEstimate": 6483333
+      },
+      {
+        "date": "2026-03-16",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.75,
+        "eps": -0.97,
+        "revenue": 1400000,
+        "revenueEstimate": 5825000
+      },
+      {
+        "date": "2025-11-04",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.54,
+        "eps": -0.65,
+        "revenue": 10632000,
+        "revenueEstimate": 4555560
+      },
+      {
+        "date": "2025-08-12",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.57,
+        "eps": -0.4,
+        "revenue": 13817000,
+        "revenueEstimate": 5355560
+      },
+      {
+        "date": "2025-05-13",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.37,
+        "eps": 1.9,
+        "revenue": 158569000,
+        "revenueEstimate": 31512500
+      },
+      {
+        "date": "2025-03-18",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.51,
+        "eps": -0.18,
+        "revenue": 22614000,
+        "revenueEstimate": 3860000
+      },
+      {
+        "date": "2024-11-05",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.52,
+        "eps": -0.47,
+        "revenue": 4894000,
+        "revenueEstimate": 4200000
+      },
+      {
+        "date": "2024-08-07",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.57,
+        "eps": -0.46,
+        "revenue": 4831000,
+        "revenueEstimate": 3260000
+      },
+      {
+        "date": "2024-05-06",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.6,
+        "eps": -0.57,
+        "revenue": 4216000,
+        "revenueEstimate": 3210000
+      },
+      {
+        "date": "2024-03-25",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.62,
+        "eps": -0.6,
+        "revenue": 2802000,
+        "revenueEstimate": 3250000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.65,
+        "eps": -0.55,
+        "revenue": 3308000,
+        "revenueEstimate": 3250000
+      },
+      {
+        "date": "2023-08-07",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.65,
+        "eps": -0.69,
+        "revenue": 2481000,
+        "revenueEstimate": 3170000
+      },
+      {
+        "date": "2023-05-04",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.7,
+        "eps": -0.53,
+        "revenue": 5152000,
+        "revenueEstimate": 3000000
+      },
+      {
+        "date": "2023-03-06",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.72,
+        "eps": -0.65,
+        "revenue": 3269000,
+        "revenueEstimate": 2862667
+      },
+      {
+        "date": "2022-11-14",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.69,
+        "eps": -0.66,
+        "revenue": 2905000,
+        "revenueEstimate": 2722222
+      },
+      {
+        "date": "2022-08-08",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.7,
+        "eps": -0.63,
+        "revenue": 3231000,
+        "revenueEstimate": 2640625
+      },
+      {
+        "date": "2022-05-10",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.61,
+        "eps": -0.66,
+        "revenue": 3000000,
+        "revenueEstimate": 50000000
+      },
+      {
+        "date": "2022-03-10",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.62,
+        "eps": -0.66,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-08",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.58,
+        "eps": -0.61,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-10",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.49,
+        "eps": -0.6,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-10",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.44,
+        "eps": -0.46,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-03-09",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.43,
+        "eps": -0.42,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-12",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.42,
+        "eps": -0.41,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-10",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.36,
+        "eps": -0.39,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-05-15",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.37,
+        "eps": -0.34,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-12",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.29,
+        "eps": -0.26,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-08-14",
+        "symbol": "STOK",
+        "name": "Stoke Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -1.02,
+        "eps": -1.54,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:CMRE:2026-03-31": {
+    "ticker": "CMRE",
+    "company": "Costamare Inc.",
+    "resolvedEarningsDate": "2026-04-29",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-30",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-29",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.575,
+        "eps": 0.63,
+        "revenue": 193099000,
+        "revenueEstimate": 191500000
+      },
+      {
+        "date": "2026-02-18",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.74,
+        "eps": 0.6,
+        "revenue": 212000000,
+        "revenueEstimate": 204000000
+      },
+      {
+        "date": "2025-11-04",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.705,
+        "eps": 0.81,
+        "revenue": 225168000,
+        "revenueEstimate": 197921500
+      },
+      {
+        "date": "2025-07-31",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.48,
+        "eps": 0.77,
+        "revenue": 210898000,
+        "revenueEstimate": 209724242
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.52,
+        "eps": 0.61,
+        "revenue": 446226000,
+        "revenueEstimate": 341476000
+      },
+      {
+        "date": "2025-02-05",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.66,
+        "eps": 0.69,
+        "revenue": 548403000,
+        "revenueEstimate": 330138000
+      },
+      {
+        "date": "2024-11-01",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.64,
+        "eps": 0.68,
+        "revenue": 538392000,
+        "revenueEstimate": 404267000
+      },
+      {
+        "date": "2024-07-31",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.72,
+        "eps": 0.77,
+        "revenue": 509259000,
+        "revenueEstimate": 344870000
+      },
+      {
+        "date": "2024-05-10",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.6,
+        "eps": 0.63,
+        "revenue": 475430000,
+        "revenueEstimate": 383320000
+      },
+      {
+        "date": "2024-02-07",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.62,
+        "eps": 0.68,
+        "revenue": 494847000,
+        "revenueEstimate": 367640000
+      },
+      {
+        "date": "2023-11-01",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.61,
+        "eps": 0.46,
+        "revenue": 400370000,
+        "revenueEstimate": 310530000
+      },
+      {
+        "date": "2023-07-28",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.5,
+        "eps": 0.56,
+        "revenue": 367420000,
+        "revenueEstimate": 256520000
+      },
+      {
+        "date": "2023-05-15",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.38,
+        "revenue": 248769000,
+        "revenueEstimate": 229120000
+      },
+      {
+        "date": "2023-02-08",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.7,
+        "eps": 0.61,
+        "revenue": 265431000,
+        "revenueEstimate": 259121500
+      },
+      {
+        "date": "2022-11-02",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.87,
+        "eps": 0.88,
+        "revenue": 289491000,
+        "revenueEstimate": 274897500
+      },
+      {
+        "date": "2022-07-28",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.87,
+        "eps": 0.95,
+        "revenue": 290927000,
+        "revenueEstimate": 285413500
+      },
+      {
+        "date": "2022-05-05",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.82,
+        "eps": 0.84,
+        "revenue": 268010000,
+        "revenueEstimate": 268852000
+      },
+      {
+        "date": "2022-03-09",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.86,
+        "eps": 0.91,
+        "revenue": 283918000,
+        "revenueEstimate": 267402000
+      },
+      {
+        "date": "2021-10-27",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.66,
+        "eps": 0.66,
+        "revenue": 216226000,
+        "revenueEstimate": 216940000
+      },
+      {
+        "date": "2021-07-28",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.47,
+        "eps": 0.47,
+        "revenue": 166770000,
+        "revenueEstimate": 216940000
+      },
+      {
+        "date": "2021-06-01",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.31,
+        "revenue": 126725000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-02-01",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.27,
+        "eps": 0.27,
+        "revenue": 119143000,
+        "revenueEstimate": 121650000
+      },
+      {
+        "date": "2020-10-27",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.23,
+        "eps": 0.22,
+        "revenue": 107903000,
+        "revenueEstimate": 107903000
+      },
+      {
+        "date": "2020-07-27",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.24,
+        "eps": 0.26,
+        "revenue": 111869000,
+        "revenueEstimate": 90355730
+      },
+      {
+        "date": "2020-04-29",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.27,
+        "revenue": 121404000,
+        "revenueEstimate": 121404000
+      },
+      {
+        "date": "2020-01-28",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.28,
+        "eps": 0.32,
+        "revenue": 124468000,
+        "revenueEstimate": 108909500
+      },
+      {
+        "date": "2019-10-23",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.19,
+        "eps": 0.26,
+        "revenue": 123631000,
+        "revenueEstimate": 85590692
+      },
+      {
+        "date": "2019-07-24",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.13,
+        "eps": 0.23,
+        "revenue": 117036000,
+        "revenueEstimate": 89127414
+      },
+      {
+        "date": "2019-04-22",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.09,
+        "eps": 0.12,
+        "revenue": 112974000,
+        "revenueEstimate": 84730500
+      },
+      {
+        "date": "2019-01-23",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.11,
+        "eps": 0.12,
+        "revenue": 106153000,
+        "revenueEstimate": 88460833
+      },
+      {
+        "date": "2018-10-24",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.11,
+        "eps": 0.09,
+        "revenue": 90913000,
+        "revenueEstimate": 90900000
+      },
+      {
+        "date": "2018-07-24",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.09,
+        "eps": 0.1,
+        "revenue": 90577000,
+        "revenueEstimate": 63419999
+      },
+      {
+        "date": "2018-05-01",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.12,
+        "eps": 0.12,
+        "revenue": 92754000,
+        "revenueEstimate": 92800000
+      },
+      {
+        "date": "2018-01-23",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.15,
+        "eps": 0.17,
+        "revenue": 100618000,
+        "revenueEstimate": 88764705
+      },
+      {
+        "date": "2017-10-24",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.15,
+        "eps": 0.16,
+        "revenue": 101274000,
+        "revenueEstimate": 101300000
+      },
+      {
+        "date": "2017-07-25",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.2,
+        "eps": 0.21,
+        "revenue": 105017000,
+        "revenueEstimate": 95000000
+      },
+      {
+        "date": "2017-04-27",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.21,
+        "eps": 0.23,
+        "revenue": 105524000,
+        "revenueEstimate": 96326086
+      },
+      {
+        "date": "2017-01-26",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.24,
+        "eps": 0.28,
+        "revenue": 110134000,
+        "revenueEstimate": 98303571
+      },
+      {
+        "date": "2016-10-24",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.35,
+        "eps": 0.37,
+        "revenue": 118256000,
+        "revenueEstimate": 111905405
+      },
+      {
+        "date": "2016-07-27",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.41,
+        "eps": 0.42,
+        "revenue": 119525000,
+        "revenueEstimate": 113809523
+      },
+      {
+        "date": "2016-04-20",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.42,
+        "eps": 0.45,
+        "revenue": 120274000,
+        "revenueEstimate": 104260000
+      },
+      {
+        "date": "2016-01-27",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.39,
+        "eps": 0.44,
+        "revenue": 122276000,
+        "revenueEstimate": 105622727
+      },
+      {
+        "date": "2015-10-21",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.39,
+        "eps": 0.46,
+        "revenue": 124033000,
+        "revenueEstimate": 105130434
+      },
+      {
+        "date": "2015-07-21",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.39,
+        "eps": 0.46,
+        "revenue": 123219000,
+        "revenueEstimate": 104452173
+      },
+      {
+        "date": "2015-04-28",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.31,
+        "eps": 0.38,
+        "revenue": 120850000,
+        "revenueEstimate": 104992105
+      },
+      {
+        "date": "2015-02-04",
+        "symbol": "CMRE",
+        "name": "Costamare Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.37,
+        "eps": 0.41,
+        "revenue": 120866000,
+        "revenueEstimate": 107829729
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:NCNO:2026-03-31": {
+    "ticker": "NCNO",
+    "company": "nCino, Inc.",
+    "resolvedEarningsDate": "2026-03-31",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-25",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-27",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.12,
+        "eps": 0.21,
+        "revenue": 159414000,
+        "revenueEstimate": 155766200
+      },
+      {
+        "date": "2026-03-31",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.06,
+        "eps": 0.19,
+        "revenue": 149666000,
+        "revenueEstimate": 147872100
+      },
+      {
+        "date": "2025-12-03",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.05,
+        "eps": 0.17,
+        "revenue": 152163000,
+        "revenueEstimate": 147354248
+      },
+      {
+        "date": "2025-08-26",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": 0.07,
+        "revenue": 148815000,
+        "revenueEstimate": 147311690
+      },
+      {
+        "date": "2025-05-28",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0,
+        "eps": 0.02,
+        "revenue": 144137000,
+        "revenueEstimate": 143178360
+      },
+      {
+        "date": "2025-04-01",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.03,
+        "eps": -0.04,
+        "revenue": 141370000,
+        "revenueEstimate": 139769260
+      },
+      {
+        "date": "2024-12-04",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": 0.05,
+        "revenue": 138797000,
+        "revenueEstimate": 137353919
+      },
+      {
+        "date": "2024-08-27",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.02,
+        "eps": -0.03,
+        "revenue": 132403000,
+        "revenueEstimate": 137430000
+      },
+      {
+        "date": "2024-05-29",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0,
+        "eps": 0.05,
+        "revenue": 128086999,
+        "revenueEstimate": 126647532
+      },
+      {
+        "date": "2024-03-26",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": 0.07,
+        "revenue": 123693000,
+        "revenueEstimate": 124620000
+      },
+      {
+        "date": "2023-11-29",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.02,
+        "eps": 0,
+        "revenue": 121942000,
+        "revenueEstimate": 124620000
+      },
+      {
+        "date": "2023-08-29",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.03,
+        "eps": -0.02,
+        "revenue": 99627000,
+        "revenueEstimate": 114995555
+      },
+      {
+        "date": "2023-05-31",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.02,
+        "revenue": 113672000,
+        "revenueEstimate": 112581449
+      },
+      {
+        "date": "2023-03-28",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.16,
+        "eps": -0.07,
+        "revenue": 109181000,
+        "revenueEstimate": 104522009
+      },
+      {
+        "date": "2022-11-30",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.12,
+        "revenue": 105296000,
+        "revenueEstimate": 103430483
+      },
+      {
+        "date": "2022-09-01",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.18,
+        "eps": -0.15,
+        "revenue": 99627000,
+        "revenueEstimate": 120630000
+      },
+      {
+        "date": "2022-06-01",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.15,
+        "eps": -0.18,
+        "revenue": 94211000,
+        "revenueEstimate": 91370644
+      },
+      {
+        "date": "2022-03-31",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.16,
+        "eps": -0.17,
+        "revenue": 74955000,
+        "revenueEstimate": 69307357
+      },
+      {
+        "date": "2021-12-01",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.14,
+        "eps": -0.1,
+        "revenue": 70036000,
+        "revenueEstimate": 69160000
+      },
+      {
+        "date": "2021-09-01",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.14,
+        "eps": -0.1,
+        "revenue": 66519000,
+        "revenueEstimate": 85524428
+      },
+      {
+        "date": "2021-06-02",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.11,
+        "revenue": 62355000,
+        "revenueEstimate": 74826000
+      },
+      {
+        "date": "2021-03-31",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.15,
+        "eps": -0.11,
+        "revenue": 56587000,
+        "revenueEstimate": 169760999
+      },
+      {
+        "date": "2020-12-09",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.16,
+        "eps": -0.09,
+        "revenue": 54229000,
+        "revenueEstimate": 70158768
+      },
+      {
+        "date": "2020-09-09",
+        "symbol": "NCNO",
+        "name": "nCino, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.16,
+        "revenue": 48765000,
+        "revenueEstimate": 78999300
+      }
+    ],
+    "error": null,
+    "cacheHit": false
   }
 }

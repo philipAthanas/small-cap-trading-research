@@ -18,6 +18,11 @@ import { spawn } from "node:child_process";
 
 const pipelineSteps = [
     {
+        name: "Build Universe",
+        command: "node",
+        args: ["src/universe/buildUniverse.js"],
+    },
+    {
         name: "Fetch Screening Raw Data",
         command: "node",
         args: ["src/screening/fetchScreeningData.js"],
