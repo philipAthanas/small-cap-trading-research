@@ -124,6 +124,11 @@ function isExcludedSecurityType(row) {
         "leveraged",
         "inverse",
         "etn",
+        "portfolio",
+        "institutional class",
+        "government",
+        "fixed income",
+        "retirement",
     ];
 
     return excludedTerms.some((term) => text.includes(term));
