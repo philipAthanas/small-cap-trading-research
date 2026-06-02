@@ -15,7 +15,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import process from "node:process";
 import "dotenv/config";
-import { config } from "../config.js";
+import { config } from "../../config.js";
 
 function buildEarningsUrl({ from, to }) {
     const apiKey = process.env.FMP_API_KEY;

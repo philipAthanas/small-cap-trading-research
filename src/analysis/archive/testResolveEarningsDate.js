@@ -1,4 +1,4 @@
-import { resolveEarningsDate } from "./resolveEarningsDate.js";
+import { resolveEarningsDate } from "../earningsDate/resolveEarningsDate.js";
 
 async function main() {
     const result = await resolveEarningsDate({

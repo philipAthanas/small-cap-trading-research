@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-06-01T20:29:48.243Z",
+    "createdAt": "2026-06-02T09:26:45.762Z",
     "source": "buildCandidateScore.js",
     "inputPath": "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\output\\screening.json",
     "totalInputRows": 25,
@@ -14,8 +14,8 @@
   },
   "data": [
     {
-      "analysisId": "AN_TALK_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "TALK_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_TALK_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "TALK_PENDING_2026-06-02T09-26-35Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
       "sector": "Healthcare",
@@ -36,7 +36,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 31411000,
       "totalDebt": 0,
       "netCash": 31411000,
@@ -84,7 +84,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:47.030Z",
+      "financialFetchedAt": "2026-06-02T09:26:44.038Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -107,8 +107,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_EVGO_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "EVGO_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_EVGO_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "EVGO_PENDING_2026-06-02T09-26-35Z",
       "ticker": "EVGO",
       "company": "EVgo, Inc.",
       "sector": "Consumer Cyclical",
@@ -129,7 +129,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 122435000,
       "totalDebt": 113795000,
       "netCash": 8640000,
@@ -177,7 +177,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:47.174Z",
+      "financialFetchedAt": "2026-06-02T09:26:44.445Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -200,8 +200,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_BKSY_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "BKSY_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_BKSY_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "BKSY_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BKSY",
       "company": "BlackSky Technology Inc.",
       "sector": "Technology",
@@ -222,7 +222,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 39382000,
       "totalDebt": 16759000,
       "netCash": 22623000,
@@ -270,7 +270,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:47.545Z",
+      "financialFetchedAt": "2026-06-02T09:26:44.999Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -293,8 +293,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_BLDE_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "BLDE_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_BLDE_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "BLDE_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BLDE",
       "company": "Blade Air Mobility, Inc.",
       "sector": "Industrials",
@@ -315,7 +315,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 58723000,
       "totalDebt": 4468000,
       "netCash": 54255000,
@@ -363,7 +363,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:47.691Z",
+      "financialFetchedAt": "2026-06-02T09:26:45.150Z",
       "hasFullTtmData": true,
       "growthSignal": 1,
       "netCashSignal": 1,
@@ -386,8 +386,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_DNA_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "DNA_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_DNA_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "DNA_PENDING_2026-06-02T09-26-35Z",
       "ticker": "DNA",
       "company": "Ginkgo Bioworks Holdings, Inc.",
       "sector": "Healthcare",
@@ -408,7 +408,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 143864000,
       "totalDebt": 410700000,
       "netCash": -266836000,
@@ -456,7 +456,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:47.826Z",
+      "financialFetchedAt": "2026-06-02T09:26:45.333Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -479,8 +479,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_RXRX_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "RXRX_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_RXRX_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "RXRX_PENDING_2026-06-02T09-26-35Z",
       "ticker": "RXRX",
       "company": "Recursion Pharmaceuticals, Inc.",
       "sector": "Healthcare",
@@ -501,7 +501,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 654473000,
       "totalDebt": 72375000,
       "netCash": 582098000,
@@ -549,7 +549,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:47.967Z",
+      "financialFetchedAt": "2026-06-02T09:26:45.479Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -572,8 +572,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_BBAI_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "BBAI_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_BBAI_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "BBAI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "sector": "Technology",
@@ -594,7 +594,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 100704000,
       "totalDebt": 24109000,
       "netCash": 76595000,
@@ -642,7 +642,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:48.111Z",
+      "financialFetchedAt": "2026-06-02T09:26:45.620Z",
       "hasFullTtmData": true,
       "growthSignal": 1,
       "netCashSignal": 1,
@@ -665,8 +665,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_AI_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "AI_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_AI_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "AI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "AI",
       "company": "C3.ai, Inc.",
       "sector": "Technology",
@@ -687,7 +687,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-01T20:29:37.828Z",
+      "screeningFetchedAt": "2026-06-02T09:26:35.019Z",
       "cashAndEquivalents": 88847000,
       "totalDebt": 0,
       "netCash": 88847000,
@@ -735,7 +735,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-01T20:29:48.243Z",
+      "financialFetchedAt": "2026-06-02T09:26:45.762Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,

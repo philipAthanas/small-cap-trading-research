@@ -13,7 +13,7 @@ import path from "node:path";
 import { config } from "../config.js";
 import { createScreeningId } from "./utils/screeningUtils.js";
 
-const SCREENING_TICKERS = config.earnings.symbols;
+const SCREENING_TICKERS = config.universe.symbols;
 
 const FMP_API_KEY = process.env.FMP_API_KEY;
 

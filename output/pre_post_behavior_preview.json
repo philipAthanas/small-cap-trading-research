@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-06-01T20:29:52.405Z",
+    "createdAt": "2026-06-02T09:26:48.806Z",
     "source": "buildBehaviorPreview.js",
     "analysisLayer": "Pre_Post_Earnings_Behavior_Analysis_Preview",
     "purpose": "Join normalizedScore, Sector/Industry and raw Pre/Post Earnings return curves for hypothesis preview. No trading signals, no trend classification, no factor-level explanation.",
@@ -15,8 +15,8 @@
   },
   "data": [
     {
-      "analysisId": "AN_TALK_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "TALK_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_TALK_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "TALK_PENDING_2026-06-02T09-26-35Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
       "sector": "Healthcare",
@@ -60,8 +60,8 @@
       "postPriceDataQualityFlag": "FUTURE_EVENT_PRICE_DATA_NOT_AVAILABLE"
     },
     {
-      "analysisId": "AN_BLDE_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "BLDE_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_BLDE_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "BLDE_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BLDE",
       "company": "Blade Air Mobility, Inc.",
       "sector": "Industrials",
@@ -105,8 +105,8 @@
       "postPriceDataQualityFlag": "MISSING_POST_BEHAVIOR_ROW"
     },
     {
-      "analysisId": "AN_DNA_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "DNA_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_DNA_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "DNA_PENDING_2026-06-02T09-26-35Z",
       "ticker": "DNA",
       "company": "Ginkgo Bioworks Holdings, Inc.",
       "sector": "Healthcare",
@@ -150,8 +150,8 @@
       "postPriceDataQualityFlag": "FUTURE_EVENT_PRICE_DATA_NOT_AVAILABLE"
     },
     {
-      "analysisId": "AN_BBAI_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "BBAI_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_BBAI_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "BBAI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "sector": "Technology",
@@ -195,8 +195,8 @@
       "postPriceDataQualityFlag": "FUTURE_EVENT_PRICE_DATA_NOT_AVAILABLE"
     },
     {
-      "analysisId": "AN_AI_PENDING_2026-06-01T20-29-37Z",
-      "screeningId": "AI_PENDING_2026-06-01T20-29-37Z",
+      "analysisId": "AN_AI_PENDING_2026-06-02T09-26-35Z",
+      "screeningId": "AI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "AI",
       "company": "C3.ai, Inc.",
       "sector": "Technology",

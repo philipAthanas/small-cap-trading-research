@@ -1,11 +1,17 @@
 /**
  * runPipeline.js
  *
- * Führt die aktuelle Node-only Pipeline vollständig aus:
- * 1. fetchScreeningData.js
- * 2. buildScreening.js
- * 3. buildCandidateScore.js
- * 4. writeWorkbook.js
+ * Führt die aktuelle Node-only Research-Pipeline vollständig aus.
+ *
+ * Aktiver Ablauf:
+ * 1. Screening-Rohdaten laden
+ * 2. Screening-Status berechnen
+ * 3. Pre_Event_Candidate_Score berechnen
+ * 4. Earnings Dates für relevante Kandidaten auflösen
+ * 5. Pre-Earnings-Kursverhalten messen
+ * 6. Post-Earnings-Kursverhalten messen
+ * 7. Score/Behavior-Preview erzeugen
+ * 8. Excel-Kontrolloberfläche schreiben
  */
 
 import { spawn } from "node:child_process";
@@ -25,6 +31,26 @@ const pipelineSteps = [
         name: "Build Candidate Score",
         command: "node",
         args: ["src/analysis/preEventCandidateScore/buildCandidateScore.js"],
+    },
+    {
+        name: "Resolve Earnings Dates",
+        command: "node",
+        args: ["src/analysis/earningsDate/buildEarningsDateResolution.js"],
+    },
+    {
+        name: "Build Pre-Earnings Behavior",
+        command: "node",
+        args: ["src/analysis/preEarnings/buildPreEarningsBehavior.js"],
+    },
+    {
+        name: "Build Post-Earnings Behavior",
+        command: "node",
+        args: ["src/analysis/postEarnings/buildPostEarningsBehavior.js"],
+    },
+    {
+        name: "Build Pre/Post Behavior Preview",
+        command: "node",
+        args: ["src/analysis/prePostAnalysis/buildBehaviorPreview.js"],
     },
     {
         name: "Write Excel Workbook",

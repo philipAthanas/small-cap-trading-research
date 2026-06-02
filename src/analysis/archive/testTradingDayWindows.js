@@ -7,7 +7,7 @@
  * - noch keine Returns
  */
 
-import { getTradingDayWindow } from "./calendar/usMarketCalendar.js";
+import { getTradingDayWindow } from "../calendar/usMarketCalendar.js";
 
 const testEvents = [
     {

@@ -1,13 +1,13 @@
 {
   "meta": {
-    "createdAt": "2026-06-01T20:29:45.954Z",
+    "createdAt": "2026-06-02T09:26:43.095Z",
     "source": "buildScreening.js",
     "input": "output/import_raw_screening.json",
     "rowCount": 25
   },
   "data": [
     {
-      "screeningId": "TALK_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "TALK_PENDING_2026-06-02T09-26-35Z",
       "ticker": "TALK",
       "company": "Talkspace, Inc.",
       "sector": "Healthcare",
@@ -28,11 +28,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "EVGO_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "EVGO_PENDING_2026-06-02T09-26-35Z",
       "ticker": "EVGO",
       "company": "EVgo, Inc.",
       "sector": "Consumer Cyclical",
@@ -53,11 +53,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "ONDS_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "ONDS_PENDING_2026-06-02T09-26-35Z",
       "ticker": "ONDS",
       "company": "Ondas Holdings Inc.",
       "sector": "Technology",
@@ -78,11 +78,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "BKSY_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "BKSY_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BKSY",
       "company": "BlackSky Technology Inc.",
       "sector": "Technology",
@@ -103,11 +103,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "SOUN_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "SOUN_PENDING_2026-06-02T09-26-35Z",
       "ticker": "SOUN",
       "company": "SoundHound AI, Inc.",
       "sector": "Technology",
@@ -128,11 +128,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "LUNR_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "LUNR_PENDING_2026-06-02T09-26-35Z",
       "ticker": "LUNR",
       "company": "Intuitive Machines, Inc.",
       "sector": "Industrials",
@@ -153,11 +153,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "RKLB_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "RKLB_PENDING_2026-06-02T09-26-35Z",
       "ticker": "RKLB",
       "company": "Rocket Lab USA, Inc.",
       "sector": "Industrials",
@@ -178,11 +178,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "ACHR_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "ACHR_PENDING_2026-06-02T09-26-35Z",
       "ticker": "ACHR",
       "company": "Archer Aviation Inc.",
       "sector": "Industrials",
@@ -203,11 +203,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "JOBY_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "JOBY_PENDING_2026-06-02T09-26-35Z",
       "ticker": "JOBY",
       "company": "Joby Aviation, Inc.",
       "sector": "Industrials",
@@ -228,11 +228,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "BLDE_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "BLDE_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BLDE",
       "company": "Blade Air Mobility, Inc.",
       "sector": "Industrials",
@@ -253,11 +253,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "ASTS_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "ASTS_PENDING_2026-06-02T09-26-35Z",
       "ticker": "ASTS",
       "company": "AST SpaceMobile, Inc.",
       "sector": "Technology",
@@ -278,11 +278,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "KULR_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "KULR_PENDING_2026-06-02T09-26-35Z",
       "ticker": "KULR",
       "company": "KULR Technology Group, Inc.",
       "sector": "Technology",
@@ -303,11 +303,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "IONQ_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "IONQ_PENDING_2026-06-02T09-26-35Z",
       "ticker": "IONQ",
       "company": "IonQ, Inc.",
       "sector": "Technology",
@@ -328,11 +328,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "RGTI_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "RGTI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "RGTI",
       "company": "Rigetti Computing, Inc.",
       "sector": "Technology",
@@ -353,11 +353,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "QBTS_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "QBTS_PENDING_2026-06-02T09-26-35Z",
       "ticker": "QBTS",
       "company": "D-Wave Quantum Inc.",
       "sector": "Technology",
@@ -378,11 +378,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "DNA_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "DNA_PENDING_2026-06-02T09-26-35Z",
       "ticker": "DNA",
       "company": "Ginkgo Bioworks Holdings, Inc.",
       "sector": "Healthcare",
@@ -403,11 +403,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "RXRX_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "RXRX_PENDING_2026-06-02T09-26-35Z",
       "ticker": "RXRX",
       "company": "Recursion Pharmaceuticals, Inc.",
       "sector": "Healthcare",
@@ -428,11 +428,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "BBAI_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "BBAI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "sector": "Technology",
@@ -453,11 +453,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "AI_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "AI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "AI",
       "company": "C3.ai, Inc.",
       "sector": "Technology",
@@ -478,11 +478,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "READY"
     },
     {
-      "screeningId": "HIMS_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "HIMS_PENDING_2026-06-02T09-26-35Z",
       "ticker": "HIMS",
       "company": "Hims & Hers Health, Inc.",
       "sector": "Healthcare",
@@ -503,11 +503,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "SOFI_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "SOFI_PENDING_2026-06-02T09-26-35Z",
       "ticker": "SOFI",
       "company": "SoFi Technologies, Inc.",
       "sector": "Financial Services",
@@ -517,8 +517,8 @@
       "earningsDate": null,
       "marketCap": 23833309200,
       "price": 18.58,
-      "averageVolume": 66504998,
-      "avgDailyDollarVolume": 1235662862.84,
+      "averageVolume": 66858638,
+      "avgDailyDollarVolume": 1242233494.04,
       "revenueGrowthYoY": 0.05481080263302759,
       "priceFloorPass": true,
       "liquidityPass": true,
@@ -528,11 +528,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "OPEN_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "OPEN_PENDING_2026-06-02T09-26-35Z",
       "ticker": "OPEN",
       "company": "Opendoor Technologies Inc.",
       "sector": "Real Estate",
@@ -553,11 +553,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "WOLF_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "WOLF_PENDING_2026-06-02T09-26-35Z",
       "ticker": "WOLF",
       "company": "Wolfspeed, Inc.",
       "sector": "Technology",
@@ -578,11 +578,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "PLUG_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "PLUG_PENDING_2026-06-02T09-26-35Z",
       "ticker": "PLUG",
       "company": "Plug Power Inc.",
       "sector": "Industrials",
@@ -603,11 +603,11 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     },
     {
-      "screeningId": "CHPT_PENDING_2026-06-01T20-29-37Z",
+      "screeningId": "CHPT_PENDING_2026-06-02T09-26-35Z",
       "ticker": "CHPT",
       "company": "ChargePoint Holdings, Inc.",
       "sector": "Consumer Cyclical",
@@ -628,7 +628,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-01T20:29:37.828Z",
+      "fetchedAt": "2026-06-02T09:26:35.019Z",
       "analysisReadiness": "NOT_IN_UNIVERSE"
     }
   ]
