@@ -86,18 +86,39 @@ function buildFmpUrl(endpoint, params = {}) {
     return url.toString();
 }
 
-async function fetchJson(url) {
-    const response = await fetch(url);
+function sleep(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
-    if (!response.ok) {
+async function fetchJson(url, options = {}) {
+    const { maxRetries = 3, retryDelayMs = 60_000 } = options;
+
+    for (let attempt = 1; attempt <= maxRetries; attempt += 1) {
+        const response = await fetch(url);
+
+        if (response.ok) {
+            return response.json();
+        }
+
         const body = await response.text();
+
+        if (response.status === 429 && attempt < maxRetries) {
+            console.warn(
+                `FMP 429 Rate Limit. Warte ${
+                    retryDelayMs / 1000
+                }s und versuche erneut (${attempt}/${maxRetries})...`,
+            );
+
+            await sleep(retryDelayMs);
+            continue;
+        }
 
         throw new Error(
             `FMP request failed: ${response.status} ${response.statusText} - ${body}`,
         );
     }
 
-    return response.json();
+    throw new Error("FMP request failed after retry loop.");
 }
 
 function normalizeFmpRows(rows) {
@@ -129,7 +150,10 @@ async function fetchFmpPriceRows(ticker, earningsDate) {
         to,
     });
 
-    const rows = await fetchJson(url);
+    const rows = await fetchJson(url, {
+        maxRetries: 3,
+        retryDelayMs: 60_000,
+    });
 
     return normalizeFmpRows(Array.isArray(rows) ? rows : []);
 }
@@ -261,7 +285,7 @@ function buildShortlistRows(candidateRows, earningsResolutionRows) {
     const resolutionByAnalysisId = buildResolutionMap(earningsResolutionRows);
 
     return candidateRows
-        .filter((candidate) => candidate.nextStageEligible === "YES")
+        .filter((candidate) => candidate.analysisReadiness === "READY")
         .map((candidate) => {
             const resolution = resolutionByAnalysisId.get(candidate.analysisId);
 

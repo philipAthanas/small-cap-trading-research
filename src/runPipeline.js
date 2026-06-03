@@ -15,6 +15,7 @@
  */
 
 import { spawn } from "node:child_process";
+import { archiveResearchRun } from "./archive/archiveResearchRun.js";
 
 const pipelineSteps = [
     {
@@ -98,6 +99,15 @@ async function main() {
     for (const step of pipelineSteps) {
         await runStep(step);
     }
+
+    console.log("");
+    console.log("========================================");
+    console.log("Starte Schritt: Archive Research Run");
+    console.log("========================================");
+
+    await archiveResearchRun();
+
+    console.log("Schritt erfolgreich: Archive Research Run");
 
     console.log("");
     console.log("========================================");

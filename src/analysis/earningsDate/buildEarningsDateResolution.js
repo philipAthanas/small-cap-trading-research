@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { resolveEarningsDate } from "./resolveEarningsDate.js";
+import { config } from "../../config.js";
 
 const INPUT_PATH = path.resolve("output/pre_event_candidate_score.json");
 const OUTPUT_PATH = path.resolve("output/earnings_date_resolution.json");
@@ -38,30 +39,58 @@ function getRows(json) {
     );
 }
 
-function isShortlistCandidate(row) {
-    const value = row.nextStageEligible;
+// function isShortlistCandidate(row) {
+//     const value = row.nextStageEligible;
 
-    if (value === true) {
-        return true;
-    }
+//     if (value === true) {
+//         return true;
+//     }
+
+//     if (typeof value === "string") {
+//         const normalizedValue = value.trim().toUpperCase();
+
+//         return ["YES", "TRUE", "Y", "1"].includes(normalizedValue);
+//     }
+
+//     if (typeof value === "number") {
+//         return value === 1;
+//     }
+
+//     return false;
+// }
+
+function isResearchCandidate(row) {
+    const value = row.analysisReadiness;
 
     if (typeof value === "string") {
-        const normalizedValue = value.trim().toUpperCase();
-
-        return ["YES", "TRUE", "Y", "1"].includes(normalizedValue);
-    }
-
-    if (typeof value === "number") {
-        return value === 1;
+        return value.trim().toUpperCase() === "READY";
     }
 
     return false;
+}
+
+function isDateWithinEarningsWindow(dateString) {
+    if (!dateString) {
+        return false;
+    }
+
+    const { earningsWindowStart, earningsWindowEnd } = config.research;
+
+    if (!earningsWindowStart || !earningsWindowEnd) {
+        return true;
+    }
+
+    return dateString >= earningsWindowStart && dateString <= earningsWindowEnd;
 }
 
 async function resolveFromExistingInput(row, resolvedAt) {
     const hasEarningsDate = Boolean(row.earningsDate);
 
     if (hasEarningsDate) {
+        const isWithinEarningsWindow = isDateWithinEarningsWindow(
+            row.earningsDate,
+        );
+
         return {
             screeningId: row.screeningId ?? null,
             analysisId: row.analysisId ?? null,
@@ -72,18 +101,30 @@ async function resolveFromExistingInput(row, resolvedAt) {
             researchPeriod: row.researchPeriod ?? null,
 
             inputEarningsDate: row.earningsDate ?? null,
-            resolvedEarningsDate: row.earningsDate,
-            earningsTime: row.earningsTime ?? "UNKNOWN",
+            resolvedEarningsDate: isWithinEarningsWindow
+                ? row.earningsDate
+                : null,
+            earningsTime: isWithinEarningsWindow
+                ? row.earningsTime ?? "UNKNOWN"
+                : "UNKNOWN",
 
-            earningsDateStatus: "FOUND",
+            earningsDateStatus: isWithinEarningsWindow
+                ? "FOUND"
+                : "OUT_OF_EARNINGS_WINDOW",
             earningsDateSource: "INPUT",
-            earningsDateConfidence: row.earningsTime ? "HIGH" : "MEDIUM",
+            earningsDateConfidence: isWithinEarningsWindow
+                ? row.earningsTime
+                    ? "HIGH"
+                    : "MEDIUM"
+                : "LOW",
 
             providerAgreement: false,
             cacheHit: false,
             resolvedAt,
 
-            notes: "Earnings date already existed in input data.",
+            notes: isWithinEarningsWindow
+                ? "Earnings date already existed in input data."
+                : `Input earnings date ${row.earningsDate} is outside earnings window ${config.research.earningsWindowStart} to ${config.research.earningsWindowEnd}.`,
         };
     }
 
@@ -122,6 +163,10 @@ async function resolveFromExistingInput(row, resolvedAt) {
         provider: "EARNINGS_API",
     });
 
+    const isWithinEarningsWindow = isDateWithinEarningsWindow(
+        providerResult.resolvedEarningsDate,
+    );
+
     return {
         screeningId: row.screeningId ?? null,
         analysisId: row.analysisId ?? null,
@@ -132,20 +177,30 @@ async function resolveFromExistingInput(row, resolvedAt) {
         researchPeriod: row.researchPeriod ?? null,
 
         inputEarningsDate: null,
-        resolvedEarningsDate: providerResult.resolvedEarningsDate,
-        earningsTime: providerResult.earningsTime,
+        resolvedEarningsDate: isWithinEarningsWindow
+            ? providerResult.resolvedEarningsDate
+            : null,
+        earningsTime: isWithinEarningsWindow
+            ? providerResult.earningsTime
+            : "UNKNOWN",
 
-        earningsDateStatus: providerResult.earningsDateStatus,
+        earningsDateStatus: isWithinEarningsWindow
+            ? providerResult.earningsDateStatus
+            : "OUT_OF_EARNINGS_WINDOW",
         earningsDateSource: providerResult.earningsDateSource,
-        earningsDateConfidence: providerResult.earningsDateConfidence,
+        earningsDateConfidence: isWithinEarningsWindow
+            ? providerResult.earningsDateConfidence
+            : "LOW",
 
         providerAgreement: providerResult.providerAgreement,
         cacheHit: providerResult.cacheHit ?? false,
         resolvedAt,
 
-        notes: providerResult.error
+        notes: isWithinEarningsWindow
             ? providerResult.error
-            : "Earnings date resolved by external provider.",
+                ? providerResult.error
+                : "Earnings date resolved by external provider."
+            : `Resolved earnings date ${providerResult.resolvedEarningsDate} is outside earnings window ${config.research.earningsWindowStart} to ${config.research.earningsWindowEnd}.`,
     };
 }
 
@@ -170,11 +225,14 @@ async function buildEarningsDateResolution() {
 
     const resolvedAt = new Date().toISOString();
 
-    const shortlistRows = rows.filter(isShortlistCandidate);
+    // Für nextStageEligible mit aktivem Scoring Wert
+    // const shortlistRows = rows.filter(isShortlistCandidate);
+    const researchRows = rows.filter(isResearchCandidate);
 
     const resultRows = [];
 
-    for (const row of shortlistRows) {
+    // for (const row of shortlistRows) {
+    for (const row of researchRows) {
         console.log(`Resolving earnings date for ${row.ticker}...`);
 
         const resultRow = await resolveFromExistingInput(row, resolvedAt);
@@ -188,9 +246,11 @@ async function buildEarningsDateResolution() {
             source: "EARNINGS_DATE_RESOLUTION",
             inputFile: INPUT_PATH,
             rowCountInput: rows.length,
-            rowCountShortlist: shortlistRows.length,
+            rowCountResearchCandidates: researchRows.length,
             rowCountOutput: resultRows.length,
-            note: "Earnings-date resolution for shortlist candidates using external provider when input earnings date is missing.",
+            earningsWindowStart: config.research.earningsWindowStart ?? null,
+            earningsWindowEnd: config.research.earningsWindowEnd ?? null,
+            note: "Earnings-date resolution for all READY research candidates. Resolved dates outside the configured earnings window are marked OUT_OF_EARNINGS_WINDOW and excluded from price-window processing.",
         },
         data: resultRows,
     };
@@ -199,7 +259,8 @@ async function buildEarningsDateResolution() {
 
     console.log("Earnings Date Resolution created:");
     console.log(`Input rows: ${rows.length}`);
-    console.log(`Shortlist rows: ${shortlistRows.length}`);
+    // console.log(`Shortlist rows: ${shortlistRows.length}`);
+    console.log(`Research candidate rows: ${researchRows.length}`);
     console.log(`Output rows: ${resultRows.length}`);
     console.log(`Saved to: ${OUTPUT_PATH}`);
 }

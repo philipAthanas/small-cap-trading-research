@@ -126,7 +126,7 @@ function buildBehaviorPreview() {
     const postBehaviorByAnalysisId = buildMapByAnalysisId(postBehaviorRows);
 
     const previewRows = candidateRows
-        .filter((candidate) => candidate.nextStageEligible === "YES")
+        .filter((candidate) => candidate.analysisReadiness === "READY")
         .map((candidate) => {
             const preBehavior = preBehaviorByAnalysisId.get(
                 candidate.analysisId,
@@ -136,6 +136,16 @@ function buildBehaviorPreview() {
                 candidate.analysisId,
             );
 
+            return {
+                candidate,
+                preBehavior,
+                postBehavior,
+            };
+        })
+        .filter(({ preBehavior, postBehavior }) => {
+            return preBehavior && postBehavior;
+        })
+        .map(({ candidate, preBehavior, postBehavior }) => {
             return buildBehaviorPreviewRow(
                 candidate,
                 preBehavior,

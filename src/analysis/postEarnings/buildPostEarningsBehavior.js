@@ -248,7 +248,7 @@ function buildShortlistRows(candidateRows, earningsResolutionRows) {
     const resolutionByAnalysisId = buildResolutionMap(earningsResolutionRows);
 
     return candidateRows
-        .filter((candidate) => candidate.nextStageEligible === "YES")
+        .filter((candidate) => candidate.analysisReadiness === "READY")
         .map((candidate) => {
             const resolution = resolutionByAnalysisId.get(candidate.analysisId);
 

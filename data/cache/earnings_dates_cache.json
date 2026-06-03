@@ -16400,5 +16400,5147 @@
     ],
     "error": null,
     "cacheHit": false
+  },
+  "EARNINGS_API:LCID:2026-03-31": {
+    "ticker": "LCID",
+    "company": "Lucid Group, Inc.",
+    "resolvedEarningsDate": "2026-05-05",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -2.72,
+        "eps": -3.46,
+        "revenue": 282465000,
+        "revenueEstimate": 358455600
+      },
+      {
+        "date": "2026-02-24",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -2.49,
+        "eps": -3.62,
+        "revenue": 522730000,
+        "revenueEstimate": 459530700
+      },
+      {
+        "date": "2025-11-05",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -2.32,
+        "eps": -3.31,
+        "revenue": 336580000,
+        "revenueEstimate": 473078750
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.22,
+        "eps": -0.28,
+        "revenue": 259432000,
+        "revenueEstimate": 259354682
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.24,
+        "revenue": 235048000,
+        "revenueEstimate": 246164380
+      },
+      {
+        "date": "2025-02-25",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.26,
+        "eps": -0.22,
+        "revenue": 234473000,
+        "revenueEstimate": 211766140
+      },
+      {
+        "date": "2024-11-07",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.32,
+        "eps": -0.41,
+        "revenue": 200038000,
+        "revenueEstimate": 197970000
+      },
+      {
+        "date": "2024-08-05",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.27,
+        "eps": -0.29,
+        "revenue": 200581000,
+        "revenueEstimate": 192060000
+      },
+      {
+        "date": "2024-05-06",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.25,
+        "eps": -0.3,
+        "revenue": 172740000,
+        "revenueEstimate": 155990000
+      },
+      {
+        "date": "2024-02-21",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.28,
+        "eps": -0.29,
+        "revenue": 157151000,
+        "revenueEstimate": 179880000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.27,
+        "eps": -0.28,
+        "revenue": 137814000,
+        "revenueEstimate": 192720000
+      },
+      {
+        "date": "2023-08-07",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.35,
+        "eps": -0.4,
+        "revenue": 150874000,
+        "revenueEstimate": 175010000
+      },
+      {
+        "date": "2023-05-08",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.39,
+        "eps": -0.43,
+        "revenue": 149432000,
+        "revenueEstimate": 209880000
+      },
+      {
+        "date": "2023-02-22",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.39,
+        "eps": -0.4,
+        "revenue": 257713000,
+        "revenueEstimate": 302612587
+      },
+      {
+        "date": "2022-11-08",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.33,
+        "eps": -0.4,
+        "revenue": 195457000,
+        "revenueEstimate": 209370000
+      },
+      {
+        "date": "2022-08-03",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.44,
+        "eps": -0.33,
+        "revenue": 97336000,
+        "revenueEstimate": 145488333
+      },
+      {
+        "date": "2022-05-05",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.3,
+        "eps": -0.05,
+        "revenue": 57675000,
+        "revenueEstimate": 55555833
+      },
+      {
+        "date": "2022-02-28",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.26,
+        "eps": -0.37,
+        "revenue": 26392000,
+        "revenueEstimate": 36740000
+      },
+      {
+        "date": "2021-11-15",
+        "symbol": "LCID",
+        "name": "Lucid Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.22,
+        "eps": -0.41,
+        "revenue": 232000,
+        "revenueEstimate": 269120
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:GRC:2026-03-31": {
+    "ticker": "GRC",
+    "company": "The Gorman-Rupp Company",
+    "resolvedEarningsDate": "2026-04-23",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-24",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-23",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.49,
+        "eps": 0.68,
+        "revenue": 176593000,
+        "revenueEstimate": 170613500
+      },
+      {
+        "date": "2026-02-06",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.43,
+        "eps": 0.55,
+        "revenue": 166571000,
+        "revenueEstimate": 167080000
+      },
+      {
+        "date": "2025-10-24",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.55,
+        "eps": 0.52,
+        "revenue": 172825000,
+        "revenueEstimate": 167080000
+      },
+      {
+        "date": "2025-07-25",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.55,
+        "eps": 0.6,
+        "revenue": 179046000,
+        "revenueEstimate": 174068000
+      },
+      {
+        "date": "2025-04-24",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.44,
+        "eps": 0.46,
+        "revenue": 163948000,
+        "revenueEstimate": 164842500
+      },
+      {
+        "date": "2025-02-07",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.45,
+        "eps": 0.42,
+        "revenue": 162704000,
+        "revenueEstimate": 164842500
+      },
+      {
+        "date": "2024-10-25",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.55,
+        "eps": 0.49,
+        "revenue": 168182000,
+        "revenueEstimate": 162840000
+      },
+      {
+        "date": "2024-07-26",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.44,
+        "eps": 0.54,
+        "revenue": 169513000,
+        "revenueEstimate": 176220000
+      },
+      {
+        "date": "2024-04-25",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.35,
+        "eps": 0.3,
+        "revenue": 159268000,
+        "revenueEstimate": 168240000
+      },
+      {
+        "date": "2024-02-02",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.25,
+        "eps": 0.34,
+        "revenue": 160565000,
+        "revenueEstimate": 156780000
+      },
+      {
+        "date": "2023-10-27",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.34,
+        "revenue": 167456000,
+        "revenueEstimate": 163790000
+      },
+      {
+        "date": "2023-07-28",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.41,
+        "revenue": 171024000,
+        "revenueEstimate": 146380000
+      },
+      {
+        "date": "2023-04-27",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.27,
+        "revenue": 160466000,
+        "revenueEstimate": 144360000
+      },
+      {
+        "date": "2023-02-03",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.18,
+        "eps": 0.11,
+        "revenue": 146001000,
+        "revenueEstimate": 145151000
+      },
+      {
+        "date": "2022-10-28",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.36,
+        "eps": 0.25,
+        "revenue": 153792000,
+        "revenueEstimate": 142005000
+      },
+      {
+        "date": "2022-07-29",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.27,
+        "revenue": 119067000,
+        "revenueEstimate": 105026000
+      },
+      {
+        "date": "2022-04-27",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.34,
+        "revenue": 102167000,
+        "revenueEstimate": 97930000
+      },
+      {
+        "date": "2022-02-04",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.26,
+        "revenue": 94164000,
+        "revenueEstimate": 98278000
+      },
+      {
+        "date": "2021-10-29",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.34,
+        "revenue": 102110000,
+        "revenueEstimate": 95210000
+      },
+      {
+        "date": "2021-07-23",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.29,
+        "eps": 0.32,
+        "revenue": 93015000,
+        "revenueEstimate": 95210000
+      },
+      {
+        "date": "2021-04-22",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.28,
+        "revenue": 89027000,
+        "revenueEstimate": 87090000
+      },
+      {
+        "date": "2021-02-05",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.27,
+        "revenue": 82500000,
+        "revenueEstimate": 89270000
+      },
+      {
+        "date": "2020-10-23",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.31,
+        "revenue": 88982000,
+        "revenueEstimate": 80370838
+      },
+      {
+        "date": "2020-07-24",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.19,
+        "eps": 0.28,
+        "revenue": 85814000,
+        "revenueEstimate": 58230928
+      },
+      {
+        "date": "2020-04-23",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.25,
+        "revenue": 91671000,
+        "revenueEstimate": 124672560
+      },
+      {
+        "date": "2020-02-07",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.28,
+        "revenue": 93692000,
+        "revenueEstimate": 99547750
+      },
+      {
+        "date": "2019-10-25",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.35,
+        "eps": 0.33,
+        "revenue": 99298000,
+        "revenueEstimate": 93930540
+      },
+      {
+        "date": "2019-07-26",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.37,
+        "eps": 0.4,
+        "revenue": 108330000,
+        "revenueEstimate": 100205250
+      },
+      {
+        "date": "2019-04-25",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.28,
+        "revenue": 96859000,
+        "revenueEstimate": 131451499
+      },
+      {
+        "date": "2019-02-08",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.39,
+        "eps": 0.43,
+        "revenue": 103010000,
+        "revenueEstimate": 93427674
+      },
+      {
+        "date": "2018-10-26",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.36,
+        "eps": 0.45,
+        "revenue": 102893000,
+        "revenueEstimate": 82320000
+      },
+      {
+        "date": "2018-07-27",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.46,
+        "revenue": 111827000,
+        "revenueEstimate": 92356521
+      },
+      {
+        "date": "2018-04-26",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.38,
+        "revenue": 96604000,
+        "revenueEstimate": 86431578
+      },
+      {
+        "date": "2018-02-09",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 0.31,
+        "revenue": 94938000,
+        "revenueEstimate": 94900000
+      },
+      {
+        "date": "2017-10-27",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.25,
+        "eps": 0.33,
+        "revenue": 93976000,
+        "revenueEstimate": 74060606
+      },
+      {
+        "date": "2017-07-28",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.22,
+        "eps": 0.35,
+        "revenue": 97872000,
+        "revenueEstimate": 64334285
+      },
+      {
+        "date": "2017-04-27",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.23,
+        "revenue": 92603000,
+        "revenueEstimate": 100652173
+      },
+      {
+        "date": "2017-02-03",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.21,
+        "eps": 0.24,
+        "revenue": 94203000,
+        "revenueEstimate": 94200000
+      },
+      {
+        "date": "2016-10-28",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.25,
+        "eps": 0.24,
+        "revenue": 91346000,
+        "revenueEstimate": 84537037
+      },
+      {
+        "date": "2016-07-29",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.22,
+        "eps": 0.25,
+        "revenue": 96265000,
+        "revenueEstimate": 84744000
+      },
+      {
+        "date": "2016-04-28",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.2,
+        "eps": 0.24,
+        "revenue": 100257000,
+        "revenueEstimate": 83583333
+      },
+      {
+        "date": "2016-02-05",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.18,
+        "eps": 0.21,
+        "revenue": 98796000,
+        "revenueEstimate": 80836363
+      },
+      {
+        "date": "2015-10-23",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.27,
+        "revenue": 104229000,
+        "revenueEstimate": 115777777
+      },
+      {
+        "date": "2015-07-24",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.25,
+        "revenue": 103892000,
+        "revenueEstimate": 157928000
+      },
+      {
+        "date": "2015-04-23",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.41,
+        "eps": 0.28,
+        "revenue": 99233000,
+        "revenueEstimate": 141714285
+      },
+      {
+        "date": "2015-02-06",
+        "symbol": "GRC",
+        "name": "Gorman-Rupp Company (The)",
+        "time": "time-pre-market",
+        "epsEstimate": 0.32,
+        "eps": 0.3,
+        "revenue": 104974000,
+        "revenueEstimate": 112000000
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:WTTR:2026-03-31": {
+    "ticker": "WTTR",
+    "company": "Select Water Solutions, Inc.",
+    "resolvedEarningsDate": "2026-05-05",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": 0.08,
+        "revenue": 365958000,
+        "revenueEstimate": 344628500
+      },
+      {
+        "date": "2026-02-17",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.01,
+        "eps": -0.0034,
+        "revenue": 346502000,
+        "revenueEstimate": 321629500
+      },
+      {
+        "date": "2025-11-04",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.03,
+        "eps": 0.03,
+        "revenue": 322243000,
+        "revenueEstimate": 320851810
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.13,
+        "eps": 0.1,
+        "revenue": 364215000,
+        "revenueEstimate": 364855990
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.07,
+        "eps": 0.08,
+        "revenue": 374384000,
+        "revenueEstimate": 360781120
+      },
+      {
+        "date": "2025-02-18",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.08,
+        "eps": -0.01,
+        "revenue": 349047000,
+        "revenueEstimate": 333618590
+      },
+      {
+        "date": "2024-11-05",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.14,
+        "eps": 0.15,
+        "revenue": 371349000,
+        "revenueEstimate": 334678000
+      },
+      {
+        "date": "2024-07-30",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.11,
+        "eps": 0.13,
+        "revenue": 365131000,
+        "revenueEstimate": 371480000
+      },
+      {
+        "date": "2024-04-30",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.09,
+        "eps": 0.04,
+        "revenue": 366548000,
+        "revenueEstimate": 386020000
+      },
+      {
+        "date": "2024-02-20",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.16,
+        "eps": 0.27,
+        "revenue": 374860000,
+        "revenueEstimate": 377650000
+      },
+      {
+        "date": "2023-10-31",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.14,
+        "revenue": 389273000,
+        "revenueEstimate": 402590000
+      },
+      {
+        "date": "2023-08-02",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.22,
+        "eps": 0.2,
+        "revenue": 404628000,
+        "revenueEstimate": 420040000
+      },
+      {
+        "date": "2023-05-02",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.15,
+        "eps": 0.12,
+        "revenue": 416592000,
+        "revenueEstimate": 411180000
+      },
+      {
+        "date": "2023-02-21",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.23,
+        "eps": 0.07,
+        "revenue": 381676000,
+        "revenueEstimate": 387933333
+      },
+      {
+        "date": "2022-11-02",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.16,
+        "eps": 0.22,
+        "revenue": 375072000,
+        "revenueEstimate": 355750000
+      },
+      {
+        "date": "2022-08-02",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.04,
+        "eps": 0.13,
+        "revenue": 335903000,
+        "revenueEstimate": 317427500
+      },
+      {
+        "date": "2022-05-03",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": -0.02,
+        "revenue": 294769000,
+        "revenueEstimate": 272452333
+      },
+      {
+        "date": "2022-02-22",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.05,
+        "eps": -0.07,
+        "revenue": 255128000,
+        "revenueEstimate": 230544000
+      },
+      {
+        "date": "2021-11-02",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": -0.14,
+        "revenue": 204633000,
+        "revenueEstimate": 196310000
+      },
+      {
+        "date": "2021-08-03",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.12,
+        "eps": -0.19,
+        "revenue": 161117000,
+        "revenueEstimate": 165050000
+      },
+      {
+        "date": "2021-05-04",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.16,
+        "eps": -0.24,
+        "revenue": 143742000,
+        "revenueEstimate": 111175452
+      },
+      {
+        "date": "2021-02-23",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.2,
+        "eps": -0.21,
+        "revenue": 133339000,
+        "revenueEstimate": 133339000
+      },
+      {
+        "date": "2020-11-03",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.26,
+        "eps": -0.36,
+        "revenue": 101242000,
+        "revenueEstimate": 88606500
+      },
+      {
+        "date": "2020-08-04",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.31,
+        "eps": -0.31,
+        "revenue": 92239000,
+        "revenueEstimate": 58536288
+      },
+      {
+        "date": "2020-05-05",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.02,
+        "eps": 0.45,
+        "revenue": 278285000,
+        "revenueEstimate": 4865122.38
+      },
+      {
+        "date": "2020-02-24",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0,
+        "eps": -0.12,
+        "revenue": 276088000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-06",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.1,
+        "eps": 0.07,
+        "revenue": 328968000,
+        "revenueEstimate": 516949714
+      },
+      {
+        "date": "2019-08-06",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.17,
+        "eps": 0.08,
+        "revenue": 323887000,
+        "revenueEstimate": 647774000
+      },
+      {
+        "date": "2019-05-07",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.13,
+        "eps": 0.15,
+        "revenue": 362646000,
+        "revenueEstimate": 4714398000
+      },
+      {
+        "date": "2019-02-26",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.19,
+        "eps": 0.2,
+        "revenue": 362318000,
+        "revenueEstimate": 465837428
+      },
+      {
+        "date": "2018-11-06",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.27,
+        "eps": 0.29,
+        "revenue": 396970000,
+        "revenueEstimate": 369592758
+      },
+      {
+        "date": "2018-08-09",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.24,
+        "eps": 0.24,
+        "revenue": 393247000,
+        "revenueEstimate": 393247000
+      },
+      {
+        "date": "2018-05-10",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.06,
+        "eps": 0.15,
+        "revenue": 376395000,
+        "revenueEstimate": 299435661
+      },
+      {
+        "date": "2018-03-07",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.12,
+        "eps": 0.09,
+        "revenue": 304237000,
+        "revenueEstimate": 380296250
+      },
+      {
+        "date": "2017-11-08",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.03,
+        "eps": 0.04,
+        "revenue": 153880000,
+        "revenueEstimate": 230820000
+      },
+      {
+        "date": "2017-08-03",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.01,
+        "eps": 0.05,
+        "revenue": 134449000,
+        "revenueEstimate": 16806125
+      },
+      {
+        "date": "2017-05-17",
+        "symbol": "WTTR",
+        "name": "Select Water Solutions, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.13,
+        "eps": -0.21,
+        "revenue": 99925000,
+        "revenueEstimate": 145275576
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:SKYT:2026-03-31": {
+    "ticker": "SKYT",
+    "company": "SkyWater Technology, Inc.",
+    "resolvedEarningsDate": "2026-05-20",
+    "earningsTime": "UNKNOWN",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "MEDIUM",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-05",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-20",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.12,
+        "eps": -0.11,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-02-25",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": -0.09,
+        "revenue": 171000000,
+        "revenueEstimate": 160055000
+      },
+      {
+        "date": "2025-11-05",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.21,
+        "eps": 0.18,
+        "revenue": 150741000,
+        "revenueEstimate": 135500000
+      },
+      {
+        "date": "2025-08-06",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.22,
+        "eps": -0.16,
+        "revenue": 59063000,
+        "revenueEstimate": 57460000
+      },
+      {
+        "date": "2025-05-07",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.17,
+        "eps": -0.11,
+        "revenue": 61296000,
+        "revenueEstimate": 61040000
+      },
+      {
+        "date": "2025-02-26",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": 0,
+        "revenue": 75487000,
+        "revenueEstimate": 66450000
+      },
+      {
+        "date": "2024-11-07",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.07,
+        "eps": 0.03,
+        "revenue": 93817000,
+        "revenueEstimate": 74250000
+      },
+      {
+        "date": "2024-08-07",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.15,
+        "eps": -0.03,
+        "revenue": 93329000,
+        "revenueEstimate": 82900000
+      },
+      {
+        "date": "2024-05-08",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.12,
+        "revenue": 79636000,
+        "revenueEstimate": 80000000
+      },
+      {
+        "date": "2024-02-26",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.17,
+        "eps": -0.05,
+        "revenue": 79154000,
+        "revenueEstimate": 74840000
+      },
+      {
+        "date": "2023-11-08",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.17,
+        "eps": -0.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-08-07",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.14,
+        "eps": -0.19,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-08",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.18,
+        "eps": -0.1,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-13",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.17,
+        "eps": -0.07,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-11-07",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.32,
+        "eps": -0.17,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-15",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.36,
+        "eps": -0.32,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-03",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.39,
+        "eps": -0.41,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-02-22",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.41,
+        "eps": -0.34,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-02",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.19,
+        "eps": -0.39,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-03",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.19,
+        "eps": -0.34,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-19",
+        "symbol": "SKYT",
+        "name": "SkyWater Technology, Inc.",
+        "time": null,
+        "epsEstimate": -0.16,
+        "eps": -1.04,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:LWLG:2026-03-31": {
+    "ticker": "LWLG",
+    "company": "Lightwave Logic, Inc.",
+    "resolvedEarningsDate": "2026-05-15",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-13",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-15",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": 29000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-03-20",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": 159167,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-11-14",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": 29166,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-08-14",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.05,
+        "revenue": 25605,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-05-13",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": 22917,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-03-18",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.05,
+        "revenue": 22917,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-11-12",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": 22916,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-08-09",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.05,
+        "revenue": 19355,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-05-10",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.05,
+        "revenue": 30417,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-02-29",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": 40502,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-11-09",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": 734945,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-08-09",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.05,
+        "revenue": 643529,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-11",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.05,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-03-02",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-11-10",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-09",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.03,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-10",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.03,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-03-02",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-16",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.04,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-04-01",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-10",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-05-11",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-03-16",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-12",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-08-09",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-05-10",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.03,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-11-14",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-08-14",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-05-15",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": 1038,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-11-14",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.01,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-08-15",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-05-16",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": 144092,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-11-16",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.03,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-08-12",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-05-15",
+        "symbol": "LWLG",
+        "name": "Lightwave Logic, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": -0.02,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:CLDX:2026-03-31": {
+    "ticker": "CLDX",
+    "company": "Celldex Therapeutics, Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -1.1,
+        "eps": -1.18,
+        "revenue": 15000,
+        "revenueEstimate": 795364
+      },
+      {
+        "date": "2026-02-25",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1,
+        "eps": -1.22,
+        "revenue": 100000,
+        "revenueEstimate": 1316083
+      },
+      {
+        "date": "2025-11-10",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.88,
+        "eps": -1.01,
+        "revenue": null,
+        "revenueEstimate": 1532800
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.86,
+        "eps": -0.85,
+        "revenue": 730000,
+        "revenueEstimate": 1183900
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.75,
+        "eps": -0.81,
+        "revenue": 695000,
+        "revenueEstimate": 1120820
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.75,
+        "eps": -0.71,
+        "revenue": 1175000,
+        "revenueEstimate": 1252000
+      },
+      {
+        "date": "2024-11-06",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.69,
+        "eps": -0.64,
+        "revenue": 3191000,
+        "revenueEstimate": 1090000
+      },
+      {
+        "date": "2024-08-08",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.59,
+        "eps": -0.54,
+        "revenue": 2498000,
+        "revenueEstimate": 820000
+      },
+      {
+        "date": "2024-05-06",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.67,
+        "eps": -0.56,
+        "revenue": 156000,
+        "revenueEstimate": 920000
+      },
+      {
+        "date": "2024-02-26",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.76,
+        "eps": -0.57,
+        "revenue": 4131000,
+        "revenueEstimate": 840000
+      },
+      {
+        "date": "2023-11-02",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.67,
+        "eps": -0.81,
+        "revenue": 1517000,
+        "revenueEstimate": 920000
+      },
+      {
+        "date": "2023-08-08",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.65,
+        "eps": -0.65,
+        "revenue": 268000,
+        "revenueEstimate": 530000
+      },
+      {
+        "date": "2023-05-04",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.63,
+        "eps": -0.62,
+        "revenue": 967000,
+        "revenueEstimate": 410000
+      },
+      {
+        "date": "2023-02-28",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.59,
+        "eps": -0.56,
+        "revenue": 1613000,
+        "revenueEstimate": 264000
+      },
+      {
+        "date": "2022-11-09",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.57,
+        "eps": -0.57,
+        "revenue": 407000,
+        "revenueEstimate": 360000
+      },
+      {
+        "date": "2022-08-08",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.43,
+        "eps": -0.58,
+        "revenue": 163000,
+        "revenueEstimate": 400000
+      },
+      {
+        "date": "2022-05-05",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.46,
+        "eps": -0.49,
+        "revenue": 174000,
+        "revenueEstimate": 560000
+      },
+      {
+        "date": "2022-02-28",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.42,
+        "eps": -0.43,
+        "revenue": 333000,
+        "revenueEstimate": 1036000
+      },
+      {
+        "date": "2021-11-09",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.35,
+        "eps": -0.39,
+        "revenue": 153000,
+        "revenueEstimate": 640000
+      },
+      {
+        "date": "2021-08-05",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.34,
+        "revenue": 3480000,
+        "revenueEstimate": 685000
+      },
+      {
+        "date": "2021-05-06",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.32,
+        "eps": -0.42,
+        "revenue": 685000,
+        "revenueEstimate": 600000
+      },
+      {
+        "date": "2021-03-29",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": null,
+        "epsEstimate": -0.37,
+        "eps": -0.26,
+        "revenue": 3786000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-05",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.34,
+        "eps": -0.36,
+        "revenue": 668000,
+        "revenueEstimate": 668000
+      },
+      {
+        "date": "2020-08-06",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.77,
+        "eps": -0.57,
+        "revenue": 236000,
+        "revenueEstimate": 273760
+      },
+      {
+        "date": "2020-05-06",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.7,
+        "eps": -0.73,
+        "revenue": 2728000,
+        "revenueEstimate": 2653260.27
+      },
+      {
+        "date": "2020-03-26",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.9,
+        "eps": -0.64,
+        "revenue": 887000,
+        "revenueEstimate": 1247343.75
+      },
+      {
+        "date": "2019-11-12",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.84,
+        "eps": -0.75,
+        "revenue": 546000,
+        "revenueEstimate": 611520
+      },
+      {
+        "date": "2019-08-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.17,
+        "eps": -0.84,
+        "revenue": 715000,
+        "revenueEstimate": 995892.86
+      },
+      {
+        "date": "2019-05-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -1.14,
+        "eps": -1.13,
+        "revenue": 1425000,
+        "revenueEstimate": 1160357.14
+      },
+      {
+        "date": "2019-03-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -1.2,
+        "eps": -0.95,
+        "revenue": 1764000,
+        "revenueEstimate": 2613333.33
+      },
+      {
+        "date": "2018-11-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.15,
+        "eps": -0.08,
+        "revenue": 941000,
+        "revenueEstimate": 3528750
+      },
+      {
+        "date": "2018-08-08",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.14,
+        "eps": -0.11,
+        "revenue": 2763000,
+        "revenueEstimate": 3512727.27
+      },
+      {
+        "date": "2018-05-10",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.17,
+        "eps": -0.19,
+        "revenue": 4068000,
+        "revenueEstimate": 978738.1
+      },
+      {
+        "date": "2018-03-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.23,
+        "eps": -0.17,
+        "revenue": 3456000,
+        "revenueEstimate": 28525777
+      },
+      {
+        "date": "2017-11-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.24,
+        "eps": -0.14,
+        "revenue": 3924000,
+        "revenueEstimate": 5187466.67
+      },
+      {
+        "date": "2017-08-08",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.25,
+        "eps": -0.23,
+        "revenue": 3829000,
+        "revenueEstimate": 4540492.75
+      },
+      {
+        "date": "2017-05-09",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.28,
+        "eps": -0.28,
+        "revenue": 1534000,
+        "revenueEstimate": 1559142.86
+      },
+      {
+        "date": "2017-03-14",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.34,
+        "eps": -0.3,
+        "revenue": 1874000,
+        "revenueEstimate": 2094400
+      },
+      {
+        "date": "2016-11-07",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.32,
+        "eps": -0.29,
+        "revenue": 2220000,
+        "revenueEstimate": 2526206.9
+      },
+      {
+        "date": "2016-08-08",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.33,
+        "eps": -0.32,
+        "revenue": 1389000,
+        "revenueEstimate": 1476875
+      },
+      {
+        "date": "2016-02-25",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.34,
+        "eps": -0.33,
+        "revenue": 1790000,
+        "revenueEstimate": 1898484.85
+      },
+      {
+        "date": "2015-11-05",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.35,
+        "eps": -0.32,
+        "revenue": 1026000,
+        "revenueEstimate": 1126562.5
+      },
+      {
+        "date": "2015-08-10",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.34,
+        "eps": -0.33,
+        "revenue": 2178000,
+        "revenueEstimate": 2246060.61
+      },
+      {
+        "date": "2015-04-29",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.36,
+        "eps": -0.33,
+        "revenue": 486000,
+        "revenueEstimate": 534545.45
+      },
+      {
+        "date": "2015-02-24",
+        "symbol": "CLDX",
+        "name": "Celldex Therapeutics, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.35,
+        "eps": -0.36,
+        "revenue": 1477000,
+        "revenueEstimate": 1438888.89
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:AMRC:2026-03-31": {
+    "ticker": "AMRC",
+    "company": "Ameresco, Inc.",
+    "resolvedEarningsDate": "2026-05-04",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-03",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-04",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.27,
+        "eps": -0.33,
+        "revenue": 401460000,
+        "revenueEstimate": 362919500
+      },
+      {
+        "date": "2026-03-02",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.32,
+        "eps": 0.39,
+        "revenue": 581026000,
+        "revenueEstimate": 556088600
+      },
+      {
+        "date": "2025-11-03",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.35,
+        "revenue": 525986999,
+        "revenueEstimate": 556498910
+      },
+      {
+        "date": "2025-08-04",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.06,
+        "eps": 0.27,
+        "revenue": 472284000,
+        "revenueEstimate": 517687230
+      },
+      {
+        "date": "2025-05-05",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.26,
+        "eps": -0.11,
+        "revenue": 352829000,
+        "revenueEstimate": 444549450
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.73,
+        "eps": 0.88,
+        "revenue": 532667000,
+        "revenueEstimate": 525088080
+      },
+      {
+        "date": "2024-11-07",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.51,
+        "eps": 0.32,
+        "revenue": 500873000,
+        "revenueEstimate": 526269230
+      },
+      {
+        "date": "2024-08-05",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.25,
+        "eps": 0.1,
+        "revenue": 437982000,
+        "revenueEstimate": 378790000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.1,
+        "revenue": 298406000,
+        "revenueEstimate": 255430000
+      },
+      {
+        "date": "2024-02-28",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.6,
+        "eps": 0.69,
+        "revenue": 441368000,
+        "revenueEstimate": 399970000
+      },
+      {
+        "date": "2023-11-06",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.47,
+        "eps": 0.4,
+        "revenue": 335149000,
+        "revenueEstimate": 402800000
+      },
+      {
+        "date": "2023-07-31",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.18,
+        "eps": 0.15,
+        "revenue": 327074000,
+        "revenueEstimate": 290690000
+      },
+      {
+        "date": "2023-05-01",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.04,
+        "eps": 0.03,
+        "revenue": 271042000,
+        "revenueEstimate": 231970000
+      },
+      {
+        "date": "2023-02-27",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.39,
+        "eps": 0.35,
+        "revenue": 331727000,
+        "revenueEstimate": 368174607
+      },
+      {
+        "date": "2022-11-01",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.47,
+        "eps": 0.54,
+        "revenue": 441296000,
+        "revenueEstimate": 418779815
+      },
+      {
+        "date": "2022-08-01",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.45,
+        "eps": 0.62,
+        "revenue": 577397000,
+        "revenueEstimate": 511455727
+      },
+      {
+        "date": "2022-05-02",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.28,
+        "eps": 0.36,
+        "revenue": 474002000,
+        "revenueEstimate": 411506302
+      },
+      {
+        "date": "2022-02-28",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.44,
+        "eps": 0.5,
+        "revenue": 415893000,
+        "revenueEstimate": 412836925
+      },
+      {
+        "date": "2021-11-01",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.34,
+        "eps": 0.41,
+        "revenue": 273682000,
+        "revenueEstimate": 304620000
+      },
+      {
+        "date": "2021-08-02",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.34,
+        "revenue": 273920000,
+        "revenueEstimate": 273920000
+      },
+      {
+        "date": "2021-05-04",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.1,
+        "eps": 0.25,
+        "revenue": 252202000,
+        "revenueEstimate": 208066648
+      },
+      {
+        "date": "2021-03-01",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.3,
+        "eps": 0.47,
+        "revenue": 314319000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-02",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.25,
+        "eps": 0.38,
+        "revenue": 282507000,
+        "revenueEstimate": 185859868
+      },
+      {
+        "date": "2020-08-03",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.1,
+        "eps": 0.19,
+        "revenue": 223036000,
+        "revenueEstimate": 82171157
+      },
+      {
+        "date": "2020-05-04",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.07,
+        "eps": 0.15,
+        "revenue": 212413000,
+        "revenueEstimate": 168982124
+      },
+      {
+        "date": "2020-03-02",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.39,
+        "eps": 0.46,
+        "revenue": 306612000,
+        "revenueEstimate": 259953652
+      },
+      {
+        "date": "2019-11-05",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.18,
+        "revenue": 212026000,
+        "revenueEstimate": 306259777
+      },
+      {
+        "date": "2019-08-08",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.17,
+        "eps": 0.18,
+        "revenue": 198183000,
+        "revenueEstimate": 165152500
+      },
+      {
+        "date": "2019-04-30",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.02,
+        "revenue": 150112000,
+        "revenueEstimate": 225168000
+      },
+      {
+        "date": "2019-03-06",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.18,
+        "eps": 0.23,
+        "revenue": 217371000,
+        "revenueEstimate": 163028250
+      },
+      {
+        "date": "2018-10-30",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.23,
+        "revenue": 205375000,
+        "revenueEstimate": 142869565
+      },
+      {
+        "date": "2018-08-07",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.11,
+        "eps": 0.18,
+        "revenue": 196982000,
+        "revenueEstimate": 164541526
+      },
+      {
+        "date": "2018-05-01",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.16,
+        "revenue": 167410000,
+        "revenueEstimate": 22319999
+      },
+      {
+        "date": "2018-03-06",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.14,
+        "eps": 0.48,
+        "revenue": 211133000,
+        "revenueEstimate": 124740909
+      },
+      {
+        "date": "2017-10-31",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.18,
+        "revenue": 204744000,
+        "revenueEstimate": 170583333
+      },
+      {
+        "date": "2017-08-09",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.07,
+        "eps": 0.13,
+        "revenue": 166665000,
+        "revenueEstimate": 154685953
+      },
+      {
+        "date": "2017-05-02",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": -0.04,
+        "revenue": 134610000,
+        "revenueEstimate": 134600000
+      },
+      {
+        "date": "2017-03-02",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.08,
+        "revenue": 174225000,
+        "revenueEstimate": 99542857
+      },
+      {
+        "date": "2016-11-01",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.07,
+        "eps": 0.16,
+        "revenue": 180598000,
+        "revenueEstimate": 135450000
+      },
+      {
+        "date": "2016-08-09",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.08,
+        "revenue": 162628000,
+        "revenueEstimate": 162600000
+      },
+      {
+        "date": "2016-05-05",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.12,
+        "eps": 0.03,
+        "revenue": 133776000,
+        "revenueEstimate": 535200000
+      },
+      {
+        "date": "2016-03-03",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.1,
+        "eps": 0.09,
+        "revenue": 173768000,
+        "revenueEstimate": 212422222
+      },
+      {
+        "date": "2015-11-05",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.12,
+        "eps": 0.09,
+        "revenue": 189142000,
+        "revenueEstimate": 231122222
+      },
+      {
+        "date": "2015-07-30",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": 0.04,
+        "revenue": 152489000,
+        "revenueEstimate": 38125000
+      },
+      {
+        "date": "2015-05-07",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.18,
+        "eps": -0.09,
+        "revenue": 115433000,
+        "revenueEstimate": 179511111
+      },
+      {
+        "date": "2015-03-05",
+        "symbol": "AMRC",
+        "name": "Ameresco, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.18,
+        "revenue": 181061000,
+        "revenueEstimate": 140855555
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:IMNM:2026-03-31": {
+    "ticker": "IMNM",
+    "company": "Immunome, Inc.",
+    "resolvedEarningsDate": "2026-05-12",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-05",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-12",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.6,
+        "eps": -0.48,
+        "revenue": null,
+        "revenueEstimate": 222222
+      },
+      {
+        "date": "2026-03-03",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.65,
+        "eps": -0.75,
+        "revenue": null,
+        "revenueEstimate": 876034
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.57,
+        "eps": -0.65,
+        "revenue": null,
+        "revenueEstimate": 850000
+      },
+      {
+        "date": "2025-08-06",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.52,
+        "eps": -0.5,
+        "revenue": 4015000,
+        "revenueEstimate": 833333
+      },
+      {
+        "date": "2025-05-12",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.66,
+        "eps": -0.52,
+        "revenue": 2926000,
+        "revenueEstimate": 457140
+      },
+      {
+        "date": "2025-03-19",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.68,
+        "eps": -0.84,
+        "revenue": 2738000,
+        "revenueEstimate": 3146871
+      },
+      {
+        "date": "2024-11-13",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.6,
+        "eps": -0.78,
+        "revenue": 2910000,
+        "revenueEstimate": 3156000
+      },
+      {
+        "date": "2024-08-12",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.38,
+        "eps": -0.49,
+        "revenue": 2364000,
+        "revenueEstimate": 2550000
+      },
+      {
+        "date": "2024-05-14",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.8,
+        "eps": -0.34,
+        "revenue": 1028999,
+        "revenueEstimate": 2800000
+      },
+      {
+        "date": "2024-03-28",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.28,
+        "eps": -0.54,
+        "revenue": 3826000,
+        "revenueEstimate": 2066667
+      },
+      {
+        "date": "2023-11-09",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.17,
+        "eps": -0.36,
+        "revenue": 3565000,
+        "revenueEstimate": 3565000
+      },
+      {
+        "date": "2023-08-09",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.16,
+        "eps": -0.46,
+        "revenue": 4263000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-05",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.59,
+        "eps": -0.35,
+        "revenue": 2364000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-03-16",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.67,
+        "eps": -0.64,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-11-14",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.76,
+        "eps": -0.75,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-05",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.75,
+        "eps": -0.74,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-12",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.69,
+        "eps": -0.96,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-03-28",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.81,
+        "eps": -0.66,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-15",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.5,
+        "eps": -0.65,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-16",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.39,
+        "eps": -0.46,
+        "revenue": null,
+        "revenueEstimate": 4700000
+      },
+      {
+        "date": "2021-05-12",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.41,
+        "eps": -0.37,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-03-25",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.29,
+        "eps": -0.4,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-17",
+        "symbol": "IMNM",
+        "name": "Immunome, Inc.",
+        "time": null,
+        "epsEstimate": -0.38,
+        "eps": -2.54,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:AIN:2026-03-31": {
+    "ticker": "AIN",
+    "company": "Albany International Corp.",
+    "resolvedEarningsDate": "2026-04-30",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-29",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.55,
+        "eps": 0.6,
+        "revenue": 311333000,
+        "revenueEstimate": 281000000
+      },
+      {
+        "date": "2026-02-24",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.64,
+        "eps": 0.65,
+        "revenue": 321206000,
+        "revenueEstimate": 282955600
+      },
+      {
+        "date": "2025-11-05",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.7,
+        "eps": 0.71,
+        "revenue": 261434000,
+        "revenueEstimate": 292318910
+      },
+      {
+        "date": "2025-07-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.73,
+        "eps": 0.57,
+        "revenue": 311399000,
+        "revenueEstimate": 306064380
+      },
+      {
+        "date": "2025-04-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.58,
+        "eps": 0.73,
+        "revenue": 288774000,
+        "revenueEstimate": 304248330
+      },
+      {
+        "date": "2025-02-26",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.65,
+        "eps": 0.58,
+        "revenue": 286905000,
+        "revenueEstimate": 299518700
+      },
+      {
+        "date": "2024-10-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.45,
+        "eps": 0.8,
+        "revenue": 298386000,
+        "revenueEstimate": 299694960
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.89,
+        "eps": 0.89,
+        "revenue": 331994000,
+        "revenueEstimate": 318140000
+      },
+      {
+        "date": "2024-04-29",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.87,
+        "eps": 0.9,
+        "revenue": 313330000,
+        "revenueEstimate": 313390000
+      },
+      {
+        "date": "2024-02-26",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.84,
+        "eps": 1.22,
+        "revenue": 323584000,
+        "revenueEstimate": 298260000
+      },
+      {
+        "date": "2023-11-06",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.91,
+        "eps": 1.02,
+        "revenue": 281106000,
+        "revenueEstimate": 262880000
+      },
+      {
+        "date": "2023-07-26",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.91,
+        "eps": 0.9,
+        "revenue": 274123000,
+        "revenueEstimate": 274123000
+      },
+      {
+        "date": "2023-04-25",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.85,
+        "eps": 0.91,
+        "revenue": 269096000,
+        "revenueEstimate": 257460000
+      },
+      {
+        "date": "2023-02-13",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.7,
+        "eps": 0.75,
+        "revenue": 268786000,
+        "revenueEstimate": 242417184
+      },
+      {
+        "date": "2022-10-24",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.84,
+        "eps": 1.15,
+        "revenue": 260563000,
+        "revenueEstimate": 245143180
+      },
+      {
+        "date": "2022-07-25",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.79,
+        "eps": 1.06,
+        "revenue": 261369000,
+        "revenueEstimate": 238683211
+      },
+      {
+        "date": "2022-04-25",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.73,
+        "eps": 0.91,
+        "revenue": 244169000,
+        "revenueEstimate": 226392371
+      },
+      {
+        "date": "2022-02-15",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.6,
+        "eps": 0.85,
+        "revenue": 239918000,
+        "revenueEstimate": 227888604
+      },
+      {
+        "date": "2021-10-25",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.67,
+        "eps": 0.83,
+        "revenue": 232442000,
+        "revenueEstimate": 228050000
+      },
+      {
+        "date": "2021-07-26",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.72,
+        "eps": 1.01,
+        "revenue": 234519000,
+        "revenueEstimate": 218280000
+      },
+      {
+        "date": "2021-04-26",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.62,
+        "eps": 0.87,
+        "revenue": 222362000,
+        "revenueEstimate": 214630000
+      },
+      {
+        "date": "2021-02-10",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.63,
+        "eps": 0.89,
+        "revenue": 226857000,
+        "revenueEstimate": 221701158
+      },
+      {
+        "date": "2020-10-28",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.6,
+        "eps": 0.96,
+        "revenue": 211999000,
+        "revenueEstimate": 143540989
+      },
+      {
+        "date": "2020-07-29",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.71,
+        "eps": 1.09,
+        "revenue": 225990000,
+        "revenueEstimate": 138911284
+      },
+      {
+        "date": "2020-04-29",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.61,
+        "eps": 0.78,
+        "revenue": 235764000,
+        "revenueEstimate": 187402153
+      },
+      {
+        "date": "2020-02-10",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.79,
+        "eps": 0.97,
+        "revenue": 257678000,
+        "revenueEstimate": 212517938
+      },
+      {
+        "date": "2019-10-29",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.77,
+        "eps": 1.17,
+        "revenue": 271133000,
+        "revenueEstimate": 183072709
+      },
+      {
+        "date": "2019-07-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.85,
+        "eps": 1.09,
+        "revenue": 273949000,
+        "revenueEstimate": 213629954
+      },
+      {
+        "date": "2019-04-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.73,
+        "eps": 0.87,
+        "revenue": 251373000,
+        "revenueEstimate": 216700862
+      },
+      {
+        "date": "2019-02-11",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.63,
+        "eps": 0.54,
+        "revenue": 251613000,
+        "revenueEstimate": 243020000
+      },
+      {
+        "date": "2018-10-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.65,
+        "eps": 0.85,
+        "revenue": 253253000,
+        "revenueEstimate": 207447058
+      },
+      {
+        "date": "2018-08-06",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.5,
+        "eps": 0.82,
+        "revenue": 256225000,
+        "revenueEstimate": 168190243
+      },
+      {
+        "date": "2018-05-07",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.47,
+        "eps": 0.54,
+        "revenue": 229981000,
+        "revenueEstimate": 211177777
+      },
+      {
+        "date": "2018-02-05",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.4,
+        "eps": 0.43,
+        "revenue": 226728000,
+        "revenueEstimate": 221427906
+      },
+      {
+        "date": "2017-10-30",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.42,
+        "eps": 0.57,
+        "revenue": 222141000,
+        "revenueEstimate": 163652631
+      },
+      {
+        "date": "2017-08-01",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.52,
+        "eps": 0.16,
+        "revenue": 215571000,
+        "revenueEstimate": 233566666
+      },
+      {
+        "date": "2017-05-04",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.53,
+        "eps": 0.46,
+        "revenue": 199277000,
+        "revenueEstimate": 229628260
+      },
+      {
+        "date": "2017-02-08",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.43,
+        "eps": 0.36,
+        "revenue": 213046000,
+        "revenueEstimate": 217953488
+      },
+      {
+        "date": "2016-10-31",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.44,
+        "eps": 0.41,
+        "revenue": 191272000,
+        "revenueEstimate": 205297560
+      },
+      {
+        "date": "2016-08-01",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.48,
+        "eps": 0.48,
+        "revenue": 203190000,
+        "revenueEstimate": 203200000
+      },
+      {
+        "date": "2016-05-02",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.52,
+        "eps": 0.46,
+        "revenue": 172331000,
+        "revenueEstimate": 194773913
+      },
+      {
+        "date": "2016-02-08",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.42,
+        "eps": 0.46,
+        "revenue": 177466000,
+        "revenueEstimate": 131195652
+      },
+      {
+        "date": "2015-10-27",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.37,
+        "eps": 0.47,
+        "revenue": 178789000,
+        "revenueEstimate": 136953191
+      },
+      {
+        "date": "2015-08-04",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-pre-market",
+        "epsEstimate": 0.46,
+        "eps": 0.29,
+        "revenue": 172289000,
+        "revenueEstimate": 279244827
+      },
+      {
+        "date": "2015-05-04",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.43,
+        "eps": 0.45,
+        "revenue": 181324000,
+        "revenueEstimate": 165184444
+      },
+      {
+        "date": "2015-02-09",
+        "symbol": "AIN",
+        "name": "Albany International Corporation",
+        "time": "time-after-hours",
+        "epsEstimate": 0.39,
+        "eps": 0.35,
+        "revenue": 191659000,
+        "revenueEstimate": 182348780
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:WMK:2026-03-31": {
+    "ticker": "WMK",
+    "company": "Weis Markets, Inc.",
+    "resolvedEarningsDate": "2026-05-06",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-05",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-06",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.13,
+        "revenue": 1255912000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-03-12",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": 1.24,
+        "revenue": 1295830000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-11-04",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.74,
+        "revenue": 1242307000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-08-06",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.01,
+        "revenue": 1218796000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-05-07",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.76,
+        "revenue": 1200776000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-02-25",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.29,
+        "revenue": 1245128000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-11-05",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.96,
+        "revenue": 1186232000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.98,
+        "revenue": 1181456000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-05-08",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.86,
+        "revenue": 1178168000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-02-27",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.76,
+        "revenue": 1212975000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-11-06",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.86,
+        "revenue": 1160306000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-08-07",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 1.27,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-08",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.96,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-27",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.07,
+        "revenue": 1306090000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-10-31",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.07,
+        "revenue": 1150551000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-01",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.35,
+        "revenue": 1135234000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-02",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.17,
+        "revenue": 1104069000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-03-07",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.84,
+        "revenue": 1107276000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-11-01",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.06,
+        "revenue": 1063452000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-02",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.24,
+        "revenue": 1047349000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-03",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.9,
+        "revenue": 1006340000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-03-09",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.73,
+        "revenue": 1025691000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-02",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.16,
+        "revenue": 1002387000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-03",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.54,
+        "revenue": 1098704000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-05-04",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.99,
+        "revenue": 985820000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-03-09",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.7,
+        "revenue": 902392000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-04",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.53,
+        "revenue": 876222000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-08-02",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.76,
+        "revenue": 887967000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-05-03",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.53,
+        "revenue": 876718000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-03-11",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.49,
+        "revenue": 892988000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-11-02",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.53,
+        "revenue": 869076000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-08-03",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.71,
+        "revenue": 871100000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-05-07",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.6,
+        "revenue": 876106000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-03-13",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.54,
+        "revenue": 883748000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-11-03",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.16,
+        "revenue": 854261000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-08-02",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.69,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-05-10",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.44,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-03-09",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 1.52,
+        "revenue": 925098000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-10-31",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": null,
+        "eps": 0.4,
+        "revenue": 742986000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-07-26",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.57,
+        "revenue": 730433000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-05-02",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.75,
+        "revenue": 738204000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-03-10",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.61,
+        "revenue": 734063000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-02-16",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.48,
+        "revenue": 711879000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-07-30",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.61,
+        "revenue": 718380000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-05-01",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.49,
+        "revenue": 712426000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-03-03",
+        "symbol": "WMK",
+        "name": "Weis Markets, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.51,
+        "revenue": 713789000,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:NVCR:2026-03-31": {
+    "ticker": "NVCR",
+    "company": "NovoCure Limited",
+    "resolvedEarningsDate": "2026-04-30",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-23",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-30",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.62,
+        "revenue": 174055000,
+        "revenueEstimate": 167771400
+      },
+      {
+        "date": "2026-02-26",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.41,
+        "eps": -0.22,
+        "revenue": 174350000,
+        "revenueEstimate": 174400000
+      },
+      {
+        "date": "2025-10-30",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.42,
+        "eps": -0.33,
+        "revenue": 167204000,
+        "revenueEstimate": 174398330
+      },
+      {
+        "date": "2025-07-24",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.39,
+        "eps": -0.36,
+        "revenue": 158805000,
+        "revenueEstimate": 158809880
+      },
+      {
+        "date": "2025-04-24",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.47,
+        "eps": -0.31,
+        "revenue": 154994000,
+        "revenueEstimate": 153872170
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.34,
+        "eps": -0.61,
+        "revenue": 161266000,
+        "revenueEstimate": 147572000
+      },
+      {
+        "date": "2024-10-30",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.34,
+        "eps": -0.28,
+        "revenue": 155095000,
+        "revenueEstimate": 153047710
+      },
+      {
+        "date": "2024-07-25",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.31,
+        "revenue": 150356000,
+        "revenueEstimate": 143850000
+      },
+      {
+        "date": "2024-05-02",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.43,
+        "eps": -0.36,
+        "revenue": 138503000,
+        "revenueEstimate": 135820000
+      },
+      {
+        "date": "2024-02-22",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.53,
+        "eps": -0.45,
+        "revenue": 133784000,
+        "revenueEstimate": 131750000
+      },
+      {
+        "date": "2023-10-26",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.52,
+        "eps": -0.46,
+        "revenue": 127321000,
+        "revenueEstimate": 129300000
+      },
+      {
+        "date": "2023-07-27",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.5,
+        "eps": -0.54,
+        "revenue": 126051000,
+        "revenueEstimate": 124260000
+      },
+      {
+        "date": "2023-05-04",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.36,
+        "eps": -0.5,
+        "revenue": 122182000,
+        "revenueEstimate": 127280000
+      },
+      {
+        "date": "2023-02-23",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.32,
+        "eps": -0.36,
+        "revenue": 128429000,
+        "revenueEstimate": 127280000
+      },
+      {
+        "date": "2022-10-27",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.3,
+        "eps": -0.25,
+        "revenue": 130998000,
+        "revenueEstimate": 130608713
+      },
+      {
+        "date": "2022-07-28",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.14,
+        "eps": -0.23,
+        "revenue": 140866000,
+        "revenueEstimate": 134966750
+      },
+      {
+        "date": "2022-04-28",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.17,
+        "eps": -0.04,
+        "revenue": 137547000,
+        "revenueEstimate": 134078125
+      },
+      {
+        "date": "2022-02-24",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.1,
+        "eps": -0.25,
+        "revenue": 133213000,
+        "revenueEstimate": 133000000
+      },
+      {
+        "date": "2021-10-28",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.06,
+        "eps": -0.13,
+        "revenue": 133606000,
+        "revenueEstimate": 106288341
+      },
+      {
+        "date": "2021-07-29",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": -0.14,
+        "revenue": 133517000,
+        "revenueEstimate": 141890000
+      },
+      {
+        "date": "2021-04-29",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": 0.01,
+        "eps": -0.04,
+        "revenue": 134695000,
+        "revenueEstimate": 139770000
+      },
+      {
+        "date": "2021-02-25",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": 0.13,
+        "eps": 0.04,
+        "revenue": 143953000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-10-29",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.09,
+        "revenue": 132660000,
+        "revenueEstimate": 44220000
+      },
+      {
+        "date": "2020-07-30",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": 0,
+        "eps": 0.02,
+        "revenue": 115925000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-04-30",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": 0.05,
+        "eps": 0.04,
+        "revenue": 101828000,
+        "revenueEstimate": 50914000
+      },
+      {
+        "date": "2020-02-27",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": 0.01,
+        "eps": 0.04,
+        "revenue": 99234000,
+        "revenueEstimate": 49617000
+      },
+      {
+        "date": "2019-10-31",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.05,
+        "eps": 0.02,
+        "revenue": 92062000,
+        "revenueEstimate": 230155000
+      },
+      {
+        "date": "2019-07-25",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.07,
+        "eps": -0.01,
+        "revenue": 86713000,
+        "revenueEstimate": 606991000
+      },
+      {
+        "date": "2019-05-02",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.13,
+        "eps": -0.13,
+        "revenue": 73309000,
+        "revenueEstimate": 78948153
+      },
+      {
+        "date": "2019-02-28",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.15,
+        "eps": -0.17,
+        "revenue": 69674000,
+        "revenueEstimate": 53280117
+      },
+      {
+        "date": "2018-10-25",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.15,
+        "eps": -0.13,
+        "revenue": 64756000,
+        "revenueEstimate": 74718461
+      },
+      {
+        "date": "2018-07-26",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.15,
+        "eps": -0.17,
+        "revenue": 61514000,
+        "revenueEstimate": 57895529
+      },
+      {
+        "date": "2018-04-26",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.13,
+        "eps": -0.23,
+        "revenue": 52125000,
+        "revenueEstimate": 44657088
+      },
+      {
+        "date": "2018-02-22",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.14,
+        "eps": -0.12,
+        "revenue": 53661000,
+        "revenueEstimate": 49189250
+      },
+      {
+        "date": "2017-10-26",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.2,
+        "eps": -0.13,
+        "revenue": 50109000,
+        "revenueEstimate": 65527153
+      },
+      {
+        "date": "2017-07-27",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.23,
+        "eps": -0.24,
+        "revenue": 38376000,
+        "revenueEstimate": 35178000
+      },
+      {
+        "date": "2017-04-27",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.25,
+        "eps": -0.21,
+        "revenue": 34880000,
+        "revenueEstimate": 39862857
+      },
+      {
+        "date": "2017-02-23",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.4,
+        "eps": -0.26,
+        "revenue": 30242000,
+        "revenueEstimate": 45363000
+      },
+      {
+        "date": "2016-11-02",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.43,
+        "eps": -0.39,
+        "revenue": 21674000,
+        "revenueEstimate": 23341230
+      },
+      {
+        "date": "2016-07-28",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-pre-market",
+        "epsEstimate": -0.39,
+        "eps": -0.48,
+        "revenue": 17919000,
+        "revenueEstimate": 14932500
+      },
+      {
+        "date": "2016-05-09",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-after-hours",
+        "epsEstimate": -0.3,
+        "eps": -0.42,
+        "revenue": 13053000,
+        "revenueEstimate": 9634357.14
+      },
+      {
+        "date": "2016-02-29",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-after-hours",
+        "epsEstimate": -0.32,
+        "eps": 2.54,
+        "revenue": 12383000,
+        "revenueEstimate": 3669037.04
+      },
+      {
+        "date": "2015-10-26",
+        "symbol": "NVCR",
+        "name": "NovoCure Limited",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -2.09,
+        "revenue": 8953000,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:ASTH:2026-03-31": {
+    "ticker": "ASTH",
+    "company": "Astrana Health, Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.29,
+        "eps": 0.74,
+        "revenue": 965100000,
+        "revenueEstimate": 949209800
+      },
+      {
+        "date": "2026-03-02",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.54,
+        "revenue": 950526000,
+        "revenueEstimate": 930430000
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.47,
+        "eps": 0.01,
+        "revenue": 956048000,
+        "revenueEstimate": 930468000
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.36,
+        "eps": 0.19,
+        "revenue": 654808000,
+        "revenueEstimate": 943736180
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.23,
+        "eps": 0.14,
+        "revenue": 620390000,
+        "revenueEstimate": 630679260
+      },
+      {
+        "date": "2025-02-27",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.09,
+        "eps": -0.15,
+        "revenue": 665209000,
+        "revenueEstimate": 617243520
+      },
+      {
+        "date": "2024-11-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.33,
+        "eps": 0.33,
+        "revenue": 478710000,
+        "revenueEstimate": 613014010
+      },
+      {
+        "date": "2024-08-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.38,
+        "eps": 0.4,
+        "revenue": 486265000,
+        "revenueEstimate": 440750000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.32,
+        "eps": 0.31,
+        "revenue": 404356000,
+        "revenueEstimate": 413850000
+      },
+      {
+        "date": "2024-02-27",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.17,
+        "eps": 0.26,
+        "revenue": 353036000,
+        "revenueEstimate": 341166892
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.27,
+        "eps": 0.47,
+        "revenue": 348173000,
+        "revenueEstimate": 349492290
+      },
+      {
+        "date": "2023-08-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.28,
+        "eps": 0.28,
+        "revenue": 348209000,
+        "revenueEstimate": 341968948
+      },
+      {
+        "date": "2023-05-08",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.35,
+        "eps": 0.42,
+        "revenue": 337244000,
+        "revenueEstimate": 318073475
+      },
+      {
+        "date": "2023-02-23",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.09,
+        "eps": 0.02,
+        "revenue": 294208000,
+        "revenueEstimate": 247350000
+      },
+      {
+        "date": "2022-11-03",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.2,
+        "eps": 0.56,
+        "revenue": 317001000,
+        "revenueEstimate": 269600000
+      },
+      {
+        "date": "2022-08-04",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.203,
+        "eps": 0.25,
+        "revenue": 269697000,
+        "revenueEstimate": 243760000
+      },
+      {
+        "date": "2022-05-05",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": 0.31,
+        "revenue": 263257999,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-02-24",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.26,
+        "eps": 0.3,
+        "revenue": 195100000,
+        "revenueEstimate": 225274000
+      },
+      {
+        "date": "2021-11-04",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": 0.74,
+        "revenue": 227117000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-05",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.21,
+        "eps": 0.28,
+        "revenue": 175638000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-05",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.22,
+        "eps": 0.3,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-03-10",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.18,
+        "eps": 0.27,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-04",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.22,
+        "eps": 0.45,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.07,
+        "eps": 0.19,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-05-27",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.04,
+        "eps": 0.11,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-03-12",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.18,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-11-07",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.14,
+        "eps": 0.14,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-08-09",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.05,
+        "eps": 0.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-05-13",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.08,
+        "eps": 0,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-03-18",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.12,
+        "eps": -0.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-11-14",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.09,
+        "eps": 0.24,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-08-14",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.1,
+        "eps": 0.07,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-05-15",
+        "symbol": "ASTH",
+        "name": "Astrana Health Inc.",
+        "time": null,
+        "epsEstimate": 0.04,
+        "eps": 0.06,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:SGRY:2026-03-31": {
+    "ticker": "SGRY",
+    "company": "Surgery Partners, Inc.",
+    "resolvedEarningsDate": "2026-05-05",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.17,
+        "eps": -0.08,
+        "revenue": 810900000,
+        "revenueEstimate": 797688000
+      },
+      {
+        "date": "2026-03-02",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.27,
+        "eps": 0.1,
+        "revenue": 885000000,
+        "revenueEstimate": 866818000
+      },
+      {
+        "date": "2025-11-10",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.12,
+        "eps": 0.11,
+        "revenue": 821500000,
+        "revenueEstimate": 866543650
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.12,
+        "revenue": 826200000,
+        "revenueEstimate": 823547910
+      },
+      {
+        "date": "2025-05-12",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.04,
+        "eps": -0.02,
+        "revenue": 776000000,
+        "revenueEstimate": 777068000
+      },
+      {
+        "date": "2025-03-03",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.39,
+        "revenue": 864400000,
+        "revenueEstimate": 800080260
+      },
+      {
+        "date": "2024-11-12",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.22,
+        "eps": 0.13,
+        "revenue": 770400000,
+        "revenueEstimate": 828993110
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.1,
+        "revenue": 762100000,
+        "revenueEstimate": 735570000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.06,
+        "revenue": 717400000,
+        "revenueEstimate": 698030000
+      },
+      {
+        "date": "2024-02-26",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.28,
+        "eps": 0.4,
+        "revenue": 735400000,
+        "revenueEstimate": 741510000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.1,
+        "eps": 0.15,
+        "revenue": 674100000,
+        "revenueEstimate": 672270000
+      },
+      {
+        "date": "2023-08-01",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.03,
+        "eps": 0.25,
+        "revenue": 667600000,
+        "revenueEstimate": 673470000
+      },
+      {
+        "date": "2023-05-01",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.04,
+        "eps": 0.05,
+        "revenue": 666200000,
+        "revenueEstimate": 657100000
+      },
+      {
+        "date": "2023-03-01",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.16,
+        "eps": 0.22,
+        "revenue": 707100000,
+        "revenueEstimate": 688056429
+      },
+      {
+        "date": "2022-11-08",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.01,
+        "eps": -0.08,
+        "revenue": 620600000,
+        "revenueEstimate": 633991667
+      },
+      {
+        "date": "2022-08-02",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.08,
+        "eps": -0.08,
+        "revenue": 615400000,
+        "revenueEstimate": 623898000
+      },
+      {
+        "date": "2022-05-03",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.11,
+        "eps": -0.13,
+        "revenue": 596200000,
+        "revenueEstimate": 576578857
+      },
+      {
+        "date": "2022-02-28",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.21,
+        "eps": 0.18,
+        "revenue": 610200000,
+        "revenueEstimate": 624378000
+      },
+      {
+        "date": "2021-11-02",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.09,
+        "eps": -0.1,
+        "revenue": 559200000,
+        "revenueEstimate": 549870000
+      },
+      {
+        "date": "2021-08-04",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.21,
+        "eps": -0.06,
+        "revenue": 543300000,
+        "revenueEstimate": 543300000
+      },
+      {
+        "date": "2021-05-05",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.3,
+        "eps": -0.4,
+        "revenue": 512400000,
+        "revenueEstimate": 545880000
+      },
+      {
+        "date": "2021-03-10",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.06,
+        "eps": 0.02,
+        "revenue": 548300000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-04",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.35,
+        "eps": -0.59,
+        "revenue": 496100000,
+        "revenueEstimate": 355622641
+      },
+      {
+        "date": "2020-08-05",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.57,
+        "eps": -0.55,
+        "revenue": 374700000,
+        "revenueEstimate": 538631250
+      },
+      {
+        "date": "2020-05-11",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.62,
+        "eps": -0.41,
+        "revenue": 441000000,
+        "revenueEstimate": 622588235
+      },
+      {
+        "date": "2020-03-05",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.07,
+        "eps": 0.05,
+        "revenue": 517200000,
+        "revenueEstimate": 620640000
+      },
+      {
+        "date": "2019-11-05",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.34,
+        "eps": -0.34,
+        "revenue": 452000000,
+        "revenueEstimate": 387428571
+      },
+      {
+        "date": "2019-08-07",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.22,
+        "eps": -0.35,
+        "revenue": 445400000,
+        "revenueEstimate": 324225000
+      },
+      {
+        "date": "2019-05-08",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.39,
+        "eps": -0.46,
+        "revenue": 416800000,
+        "revenueEstimate": 277866666
+      },
+      {
+        "date": "2019-03-13",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": -0.74,
+        "revenue": 491168000,
+        "revenueEstimate": 328503529
+      },
+      {
+        "date": "2018-11-07",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.18,
+        "eps": -0.22,
+        "revenue": 443932000,
+        "revenueEstimate": 91031578
+      },
+      {
+        "date": "2018-08-09",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.26,
+        "eps": -0.23,
+        "revenue": 444775000,
+        "revenueEstimate": 172968055
+      },
+      {
+        "date": "2018-05-09",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.21,
+        "eps": -0.3,
+        "revenue": 417369000,
+        "revenueEstimate": 208684500
+      },
+      {
+        "date": "2018-03-01",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.06,
+        "eps": -0.03,
+        "revenue": 460346000,
+        "revenueEstimate": 50595762
+      },
+      {
+        "date": "2017-11-08",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.11,
+        "eps": -0.04,
+        "revenue": 282682000,
+        "revenueEstimate": 12676254500
+      },
+      {
+        "date": "2017-08-08",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.15,
+        "eps": -0.04,
+        "revenue": 288353000,
+        "revenueEstimate": 5190354000
+      },
+      {
+        "date": "2017-05-09",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.07,
+        "eps": 0.04,
+        "revenue": 286183000,
+        "revenueEstimate": 500820250
+      },
+      {
+        "date": "2017-03-09",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.2,
+        "eps": 0.19,
+        "revenue": 306001000,
+        "revenueEstimate": 322106315
+      },
+      {
+        "date": "2016-11-09",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.14,
+        "eps": 0.21,
+        "revenue": 282682000,
+        "revenueEstimate": 188454666
+      },
+      {
+        "date": "2016-08-09",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.14,
+        "eps": 0.15,
+        "revenue": 289681000,
+        "revenueEstimate": 253470875
+      },
+      {
+        "date": "2016-05-05",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.05,
+        "eps": -0.15,
+        "revenue": 267074000,
+        "revenueEstimate": 80122199
+      },
+      {
+        "date": "2016-03-10",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.19,
+        "eps": 0.47,
+        "revenue": 263322000,
+        "revenueEstimate": 29604248
+      },
+      {
+        "date": "2015-11-12",
+        "symbol": "SGRY",
+        "name": "Surgery Partners, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.04,
+        "eps": 0.04,
+        "revenue": 239599000,
+        "revenueEstimate": 431278200
+      }
+    ],
+    "error": null,
+    "cacheHit": false
   }
 }

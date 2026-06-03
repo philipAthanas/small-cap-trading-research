@@ -4,11 +4,24 @@ export const config = {
         periodStart: "2026-01-01",
         periodEnd: "2026-03-31",
 
-        // Für historische Tests:
-        // screeningDate wird später pro Earnings Event berechnet,
-        // nicht mehr als fixer globaler Stichtag.
+        // Berichtssaison-Fenster für das untersuchte Quartal.
+        // Für 2026_Q1 liegen die Earnings typischerweise im Folgequartal.
+        earningsWindowStart: "2026-04-01",
+        earningsWindowEnd: "2026-06-30",
+
+        dataMode: "HISTORICAL_RESEARCH_SNAPSHOT",
+
+        // Für historischen Snapshot:
+        screeningDate: "2026-03-31",
+
+        // Bestehende Pipeline-Felder: vorerst behalten.
+        // Achtung: Für historische Snapshot-Archivierung nicht führend.
         screeningDateMode: "EVENT_RELATIVE",
         screeningDateOffsetTradingDays: -20,
+
+        // Neue I59-Archivierungs-/Vollständigkeitslogik:
+        measurementCutoffDate: "2026-04-30",
+        measurementCutoffMode: "PERIOD_END_PLUS_21_US_TRADING_DAYS",
     },
 
     universe: {
