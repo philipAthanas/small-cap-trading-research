@@ -74,9 +74,30 @@ function createEmptyProviderState(currentTimeMs) {
         requestCountInWindow: 0,
         totalRequests: 0,
         waits: 0,
+        lastRequestAtMs: null,
         requestsByStep: {},
         requestsByScript: {},
     };
+}
+
+async function waitForMinimumRequestSpacing(
+    providerName,
+    providerState,
+    activePlan,
+) {
+    const minDelayMs = activePlan.minDelayBetweenRequestsMs;
+
+    if (!minDelayMs || minDelayMs <= 0 || !providerState.lastRequestAtMs) {
+        return;
+    }
+
+    const currentTimeMs = nowMs();
+    const elapsedMs = currentTimeMs - providerState.lastRequestAtMs;
+    const remainingMs = minDelayMs - elapsedMs;
+
+    if (remainingMs > 0) {
+        await sleep(remainingMs);
+    }
 }
 
 function isWindowExpired(providerState, currentTimeMs) {
@@ -166,6 +187,8 @@ async function reserveRequestSlot(providerName) {
         );
     }
 
+    await waitForMinimumRequestSpacing(providerName, providerState, activePlan);
+
     const stepName = getPipelineStepName();
     const scriptName = getCurrentScriptName();
 
@@ -173,6 +196,8 @@ async function reserveRequestSlot(providerName) {
         (providerState.requestCountInWindow || 0) + 1;
 
     providerState.totalRequests = (providerState.totalRequests || 0) + 1;
+
+    providerState.lastRequestAtMs = nowMs();
 
     providerState.requestsByStep[stepName] =
         (providerState.requestsByStep[stepName] || 0) + 1;
@@ -190,9 +215,34 @@ async function reserveRequestSlot(providerName) {
 }
 
 export async function governedFetch(providerName, url, options = {}) {
-    await reserveRequestSlot(providerName);
+    const maxRetries = options.maxRetries ?? 3;
+    const retryDelayMs = options.retryDelayMs ?? 65_000;
 
-    const response = await fetch(url, options);
+    const fetchOptions = { ...options };
+    delete fetchOptions.maxRetries;
+    delete fetchOptions.retryDelayMs;
 
-    return response;
+    for (let attempt = 1; attempt <= maxRetries; attempt += 1) {
+        await reserveRequestSlot(providerName);
+
+        const response = await fetch(url, fetchOptions);
+
+        if (response.status !== 429) {
+            return response;
+        }
+
+        if (attempt >= maxRetries) {
+            return response;
+        }
+
+        console.warn(
+            `[API Governor] ${providerName}: HTTP 429 received. Waiting ${
+                retryDelayMs / 1000
+            }s before retry ${attempt + 1}/${maxRetries}...`,
+        );
+
+        await sleep(retryDelayMs);
+    }
+
+    throw new Error(`[API Governor] Unexpected retry exit for ${providerName}`);
 }

@@ -28,12 +28,43 @@ export const config = {
         source: "FMP_COMPANY_SCREENER",
         outputPath: "output/universe_candidates.json",
 
-        // Erst klein testen, nicht sofort massiv skalieren.
         limit: 200,
 
-        // Technische Vorauswahl über FMP.
         country: "US",
         isActivelyTrading: true,
+
+        marketCapBands: [
+            {
+                name: "MCAP_2000M_1500M",
+                marketCapMin: 1_500_000_000,
+                marketCapMax: 2_000_000_000,
+                limit: 200,
+            },
+            {
+                name: "MCAP_1500M_1000M",
+                marketCapMin: 1_000_000_000,
+                marketCapMax: 1_500_000_000,
+                limit: 200,
+            },
+            {
+                name: "MCAP_1000M_700M",
+                marketCapMin: 700_000_000,
+                marketCapMax: 1_000_000_000,
+                limit: 200,
+            },
+            {
+                name: "MCAP_700M_500M",
+                marketCapMin: 500_000_000,
+                marketCapMax: 700_000_000,
+                limit: 200,
+            },
+            {
+                name: "MCAP_500M_300M",
+                marketCapMin: 300_000_000,
+                marketCapMax: 500_000_000,
+                limit: 200,
+            },
+        ],
     },
 
     screening: {
@@ -65,12 +96,14 @@ export const config = {
                     starter: {
                         requestsPerMinute: 300,
                         safeRequestsPerMinute: 280,
+                        minDelayBetweenRequestsMs: 250,
                         historicalYears: 5,
                     },
 
                     premiumTemporary: {
                         requestsPerMinute: 750,
                         safeRequestsPerMinute: 700,
+                        minDelayBetweenRequestsMs: 90,
                         historicalYears: 30,
                     },
                 },
@@ -83,6 +116,7 @@ export const config = {
                     freeTrial: {
                         requestsPerMinute: 60,
                         safeRequestsPerMinute: 50,
+                        minDelayBetweenRequestsMs: 1200,
                         requestsPerDay: 100,
                         requestsPerMonth: 1000,
                         maxNewRequestsPerRun: 25,
@@ -91,6 +125,7 @@ export const config = {
                     proTemporary: {
                         requestsPerMinute: 300,
                         safeRequestsPerMinute: 280,
+                        minDelayBetweenRequestsMs: 250,
                         requestsPerDay: null,
                         requestsPerMonth: null,
                         maxNewRequestsPerRun: null,
