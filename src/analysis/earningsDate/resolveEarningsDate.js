@@ -1,11 +1,15 @@
 import dotenv from "dotenv";
 import fs from "fs";
 import path from "path";
+import { governedFetch } from "../../api/requestGovernor.js";
+import { config } from "../../config.js";
 
 dotenv.config();
 
 const EARNINGS_API_BASE_URL = "https://api.earningsapi.com/v1";
-const CACHE_PATH = path.resolve("data/cache/earnings_dates_cache.json");
+const CACHE_PATH = path.resolve(
+    config.earningsApi?.cachePath || "data/cache/earnings_dates_cache.json",
+);
 
 function requireApiKey(provider) {
     if (provider === "EARNINGS_API") {
@@ -141,7 +145,7 @@ async function fetchFromEarningsApi({ ticker, referenceDate = null }) {
 
     const url = `${EARNINGS_API_BASE_URL}/earnings?${params.toString()}`;
 
-    const response = await fetch(url, {
+    const response = await governedFetch("earningsApi", url, {
         method: "GET",
     });
 

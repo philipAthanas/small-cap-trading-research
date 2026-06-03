@@ -16,6 +16,7 @@ import "dotenv/config";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { config } from "../config.js";
+import { governedFetch } from "../api/requestGovernor.js";
 
 const FMP_API_KEY = process.env.FMP_API_KEY;
 
@@ -40,7 +41,8 @@ function buildUrl(endpoint, params = {}) {
 }
 
 async function fetchJson(url) {
-    const response = await fetch(url);
+    // const response = await fetch(url);
+    const response = await governedFetch("fmp", url);
 
     if (!response.ok) {
         const body = await response.text();

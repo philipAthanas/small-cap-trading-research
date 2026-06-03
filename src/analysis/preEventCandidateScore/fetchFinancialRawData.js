@@ -10,6 +10,7 @@
  * Keine Score-Logik.
  * Keine Excel-Logik.
  */
+import { governedFetch } from "../../api/requestGovernor.js";
 
 const FMP_BASE_URL = "https://financialmodelingprep.com";
 
@@ -29,7 +30,7 @@ function buildUrl(endpoint, params = {}, apiKey) {
 }
 
 async function fetchJson(url) {
-    const response = await fetch(url);
+    const response = await governedFetch("fmp", url);
 
     if (!response.ok) {
         throw new Error(`HTTP ${response.status} für ${url}`);
@@ -167,12 +168,9 @@ export async function fetchFinancialRawData({ ticker, apiKey, screeningDate }) {
         apiKey,
     );
 
-    const [incomeStatementRows, balanceSheetRows, cashFlowStatementRows] =
-        await Promise.all([
-            fetchJson(incomeStatementUrl),
-            fetchJson(balanceSheetUrl),
-            fetchJson(cashFlowStatementUrl),
-        ]);
+    const incomeStatementRows = await fetchJson(incomeStatementUrl);
+    const balanceSheetRows = await fetchJson(balanceSheetUrl);
+    const cashFlowStatementRows = await fetchJson(cashFlowStatementUrl);
 
     const incomeStatement = selectLatestKnownQuarter(
         incomeStatementRows,

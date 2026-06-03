@@ -11,6 +11,7 @@ import "dotenv/config";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { governedFetch } from "../../api/requestGovernor.js";
 
 import {
     preEarningsOffsets,
@@ -94,7 +95,7 @@ async function fetchJson(url, options = {}) {
     const { maxRetries = 3, retryDelayMs = 60_000 } = options;
 
     for (let attempt = 1; attempt <= maxRetries; attempt += 1) {
-        const response = await fetch(url);
+        const response = await governedFetch("fmp", url);
 
         if (response.ok) {
             return response.json();
@@ -117,8 +118,6 @@ async function fetchJson(url, options = {}) {
             `FMP request failed: ${response.status} ${response.statusText} - ${body}`,
         );
     }
-
-    throw new Error("FMP request failed after retry loop.");
 }
 
 function normalizeFmpRows(rows) {

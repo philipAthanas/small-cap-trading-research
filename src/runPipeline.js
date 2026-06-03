@@ -75,6 +75,10 @@ function runStep(step) {
         const childProcess = spawn(step.command, step.args, {
             stdio: "inherit",
             shell: true,
+            env: {
+                ...process.env,
+                PIPELINE_STEP_NAME: step.name,
+            },
         });
 
         childProcess.on("close", (exitCode) => {

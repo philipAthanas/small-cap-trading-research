@@ -12,6 +12,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { config } from "../config.js";
 import { createScreeningId } from "./utils/screeningUtils.js";
+import { governedFetch } from "../api/requestGovernor.js";
 
 const FMP_API_KEY = process.env.FMP_API_KEY;
 
@@ -36,7 +37,8 @@ function buildUrl(endpoint, params = {}) {
 }
 
 async function fetchJson(url) {
-    const response = await fetch(url);
+    // const response = await fetch(url);
+    const response = await governedFetch("fmp", url);
 
     if (!response.ok) {
         throw new Error(`HTTP ${response.status} für ${url}`);

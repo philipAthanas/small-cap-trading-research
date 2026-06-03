@@ -77,19 +77,23 @@ export const config = {
             },
 
             earningsApi: {
-                activePlan: "freeTrial",
+                activePlan: "proTemporary",
 
                 plans: {
                     freeTrial: {
-                        requestsPerMinute: 100,
-                        safeRequestsPerMinute: 90,
+                        requestsPerMinute: 60,
+                        safeRequestsPerMinute: 50,
+                        requestsPerDay: 100,
                         requestsPerMonth: 1000,
+                        maxNewRequestsPerRun: 25,
                     },
 
                     proTemporary: {
                         requestsPerMinute: 300,
                         safeRequestsPerMinute: 280,
+                        requestsPerDay: null,
                         requestsPerMonth: null,
+                        maxNewRequestsPerRun: null,
                     },
                 },
             },

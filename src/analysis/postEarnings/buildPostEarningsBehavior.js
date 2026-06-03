@@ -4,6 +4,7 @@ import "dotenv/config";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { governedFetch } from "../../api/requestGovernor.js";
 
 import {
     postEarningsOffsets,
@@ -75,7 +76,7 @@ function buildFmpUrl(endpoint, params = {}) {
 }
 
 async function fetchJson(url) {
-    const response = await fetch(url);
+    const response = await governedFetch("fmp", url);
 
     if (!response.ok) {
         const body = await response.text();
