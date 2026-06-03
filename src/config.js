@@ -52,4 +52,47 @@ export const config = {
     excel: {
         outputPath: "output/small_cap_v26_written.xlsx",
     },
+    apiGovernance: {
+        enabled: true,
+
+        statePath: "data/runtime/api_request_state.json",
+
+        providers: {
+            fmp: {
+                activePlan: "starter",
+
+                plans: {
+                    starter: {
+                        requestsPerMinute: 300,
+                        safeRequestsPerMinute: 280,
+                        historicalYears: 5,
+                    },
+
+                    premiumTemporary: {
+                        requestsPerMinute: 750,
+                        safeRequestsPerMinute: 700,
+                        historicalYears: 30,
+                    },
+                },
+            },
+
+            earningsApi: {
+                activePlan: "freeTrial",
+
+                plans: {
+                    freeTrial: {
+                        requestsPerMinute: 100,
+                        safeRequestsPerMinute: 90,
+                        requestsPerMonth: 1000,
+                    },
+
+                    proTemporary: {
+                        requestsPerMinute: 300,
+                        safeRequestsPerMinute: 280,
+                        requestsPerMonth: null,
+                    },
+                },
+            },
+        },
+    },
 };

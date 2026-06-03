@@ -21542,5 +21542,2079 @@
     ],
     "error": null,
     "cacheHit": false
+  },
+  "EARNINGS_API:HTO:2026-03-31": {
+    "ticker": "HTO",
+    "company": "H2O America",
+    "resolvedEarningsDate": "2026-04-28",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-27",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-04-28",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": "time-after-hours",
+        "epsEstimate": 0.48,
+        "eps": 0.5,
+        "revenue": 183293000,
+        "revenueEstimate": 180503600
+      },
+      {
+        "date": "2026-02-25",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": "time-after-hours",
+        "epsEstimate": 0.502,
+        "eps": 0.46,
+        "revenue": 194186000,
+        "revenueEstimate": 217401600
+      },
+      {
+        "date": "2025-10-27",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": "time-after-hours",
+        "epsEstimate": 1.15,
+        "eps": 1.27,
+        "revenue": 240550000,
+        "revenueEstimate": 206450800
+      },
+      {
+        "date": "2025-07-28",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": "time-after-hours",
+        "epsEstimate": 0.71,
+        "eps": 0.75,
+        "revenue": 198255000,
+        "revenueEstimate": 236011960
+      },
+      {
+        "date": "2025-04-28",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": "time-pre-market",
+        "epsEstimate": 0.35,
+        "eps": 0.5,
+        "revenue": 167599000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2025-02-26",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.55,
+        "eps": 0.74,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-10-28",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": "time-pre-market",
+        "epsEstimate": 1.18,
+        "eps": 1.18,
+        "revenue": 225063000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-07-24",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.57,
+        "eps": 0.66,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-04-25",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.35,
+        "eps": 0.36,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2024-02-21",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.6,
+        "eps": 0.59,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-10-30",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.94,
+        "eps": 1.13,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-07-31",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.58,
+        "eps": 0.58,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-01",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.24,
+        "eps": 0.37,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-22",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 1.03,
+        "eps": 1.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-10-27",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.67,
+        "eps": 0.83,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-07-27",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.61,
+        "eps": 0.39,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-04-27",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.07,
+        "eps": 0.09,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-02-17",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.48,
+        "eps": 0.42,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-10-28",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.71,
+        "eps": 0.64,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-07-29",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.63,
+        "eps": 0.6,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-04-28",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.12,
+        "eps": 0.12,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-02-18",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.34,
+        "eps": 0.46,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-11-04",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.93,
+        "eps": 0.92,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-08-06",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.71,
+        "eps": 0.69,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-05-04",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.34,
+        "eps": 0.15,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-02-26",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.33,
+        "eps": 0.34,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-10-30",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.79,
+        "eps": 0.38,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-07-24",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.53,
+        "eps": 0.58,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-04-24",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.15,
+        "eps": 0.28,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2019-02-20",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.4,
+        "eps": 0.5,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-10-24",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.96,
+        "eps": 1.08,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-07-25",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.72,
+        "eps": 0.72,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-04-25",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.19,
+        "eps": 0.19,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2018-02-21",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.44,
+        "eps": 0.46,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-10-25",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.79,
+        "eps": 0.94,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-07-26",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.64,
+        "eps": 0.68,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-04-26",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.22,
+        "eps": 0.18,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-02-22",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.65,
+        "eps": 0.67,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-10-26",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.45,
+        "eps": 0.92,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-07-27",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.41,
+        "eps": 0.66,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-04-27",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.21,
+        "eps": 0.16,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-02-18",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.29,
+        "eps": 0.79,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-10-28",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.57,
+        "eps": 0.46,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-07-29",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.42,
+        "eps": 0.36,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-04-29",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.06,
+        "eps": 0.23,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2015-02-19",
+        "symbol": "HTO",
+        "name": "H2O America ",
+        "time": null,
+        "epsEstimate": 0.23,
+        "eps": 0.28,
+        "revenue": null,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:GRND:2026-03-31": {
+    "ticker": "GRND",
+    "company": "Grindr Inc.",
+    "resolvedEarningsDate": "2026-05-07",
+    "earningsTime": "AMC",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-06",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-07",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.13,
+        "eps": 0.14,
+        "revenue": 129941000,
+        "revenueEstimate": 119417800
+      },
+      {
+        "date": "2026-03-02",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.13,
+        "eps": 0.1,
+        "revenue": 126194000,
+        "revenueEstimate": 122031300
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.12,
+        "eps": 0.16,
+        "revenue": 115766000,
+        "revenueEstimate": 122031250
+      },
+      {
+        "date": "2025-08-07",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.1,
+        "eps": 0.08,
+        "revenue": 104220000,
+        "revenueEstimate": 104775000
+      },
+      {
+        "date": "2025-05-08",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.09,
+        "eps": 0.09,
+        "revenue": 93938000,
+        "revenueEstimate": 95941750
+      },
+      {
+        "date": "2025-03-07",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.09,
+        "eps": 0.09,
+        "revenue": 97621000,
+        "revenueEstimate": 96433330
+      },
+      {
+        "date": "2024-11-07",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.07,
+        "eps": 0.05,
+        "revenue": 89325000,
+        "revenueEstimate": 91166670
+      },
+      {
+        "date": "2024-08-08",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.05,
+        "eps": 0.07,
+        "revenue": 82345000,
+        "revenueEstimate": 86280000
+      },
+      {
+        "date": "2024-05-09",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.03,
+        "eps": 0.03,
+        "revenue": 75345000,
+        "revenueEstimate": 72700000
+      },
+      {
+        "date": "2024-03-11",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": 0.04,
+        "revenue": 72086000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-11-13",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": 0.06,
+        "revenue": 70258000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-08-14",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": 0.13,
+        "revenue": 61538000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-15",
+        "symbol": "GRND",
+        "name": "Grindr Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": null,
+        "eps": -0.19,
+        "revenue": 55809000,
+        "revenueEstimate": null
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:AMBQ:2026-03-31": {
+    "ticker": "AMBQ",
+    "company": "Ambiq Micro, Inc.",
+    "resolvedEarningsDate": "2026-05-12",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-07-20",
+        "symbol": "AMBQ",
+        "name": "Ambiq Micro, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-12",
+        "symbol": "AMBQ",
+        "name": "Ambiq Micro, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.52,
+        "eps": -0.41,
+        "revenue": 25060000,
+        "revenueEstimate": 21493230
+      },
+      {
+        "date": "2026-03-05",
+        "symbol": "AMBQ",
+        "name": "Ambiq Micro, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.61,
+        "eps": -0.49,
+        "revenue": 20744000,
+        "revenueEstimate": 18997800
+      },
+      {
+        "date": "2025-11-06",
+        "symbol": "AMBQ",
+        "name": "Ambiq Micro, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.47,
+        "eps": -0.39,
+        "revenue": 18165000,
+        "revenueEstimate": 18997800
+      },
+      {
+        "date": "2025-09-04",
+        "symbol": "AMBQ",
+        "name": "Ambiq Micro, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": -0.44,
+        "eps": -0.43,
+        "revenue": 17873000,
+        "revenueEstimate": 17469880
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:ADNT:2026-03-31": {
+    "ticker": "ADNT",
+    "company": "Adient plc",
+    "resolvedEarningsDate": "2026-05-06",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-05",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-06",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.37,
+        "eps": 0.52,
+        "revenue": 3865000000,
+        "revenueEstimate": 3615603000
+      },
+      {
+        "date": "2026-02-04",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.2,
+        "eps": 0.35,
+        "revenue": 3644000000,
+        "revenueEstimate": 3462251000
+      },
+      {
+        "date": "2025-11-05",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.55,
+        "eps": 0.52,
+        "revenue": 3688000000,
+        "revenueEstimate": 3525273900
+      },
+      {
+        "date": "2025-08-06",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.47,
+        "eps": 0.45,
+        "revenue": 3741000000,
+        "revenueEstimate": 3519980020
+      },
+      {
+        "date": "2025-05-07",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.36,
+        "eps": 0.69,
+        "revenue": 3611000000,
+        "revenueEstimate": 3512180960
+      },
+      {
+        "date": "2025-01-28",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.24,
+        "eps": 0.27,
+        "revenue": 3495000000,
+        "revenueEstimate": 3391636680
+      },
+      {
+        "date": "2024-11-08",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.56,
+        "eps": 0.68,
+        "revenue": 3562000000,
+        "revenueEstimate": 3438650000
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.67,
+        "eps": 0.32,
+        "revenue": 3716000000,
+        "revenueEstimate": 3478660000
+      },
+      {
+        "date": "2024-05-03",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.39,
+        "eps": 0.54,
+        "revenue": 3750000000,
+        "revenueEstimate": 3858760000
+      },
+      {
+        "date": "2024-02-07",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.47,
+        "eps": 0.31,
+        "revenue": 3660000000,
+        "revenueEstimate": 3800080000
+      },
+      {
+        "date": "2023-11-08",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.52,
+        "eps": 0.51,
+        "revenue": 3729000000,
+        "revenueEstimate": 3685930000
+      },
+      {
+        "date": "2023-08-02",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.39,
+        "eps": 0.98,
+        "revenue": 4055000000,
+        "revenueEstimate": 3890310000
+      },
+      {
+        "date": "2023-05-03",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.41,
+        "eps": 0.32,
+        "revenue": 3912000000,
+        "revenueEstimate": 3756680000
+      },
+      {
+        "date": "2023-02-07",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.4,
+        "eps": 0.34,
+        "revenue": 3699000000,
+        "revenueEstimate": 3751480000
+      },
+      {
+        "date": "2022-11-04",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.51,
+        "eps": 0.53,
+        "revenue": 3650000000,
+        "revenueEstimate": 3538403685
+      },
+      {
+        "date": "2022-08-05",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.02,
+        "eps": 0.08,
+        "revenue": 3485000000,
+        "revenueEstimate": 3435842176
+      },
+      {
+        "date": "2022-05-05",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.02,
+        "eps": -0.13,
+        "revenue": 3506000000,
+        "revenueEstimate": 3496880583
+      },
+      {
+        "date": "2022-02-04",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.08,
+        "eps": -0.38,
+        "revenue": 3480000000,
+        "revenueEstimate": 3207813804
+      },
+      {
+        "date": "2021-11-10",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": -0.65,
+        "eps": -0.24,
+        "revenue": 2771000000,
+        "revenueEstimate": 4066975384
+      },
+      {
+        "date": "2021-08-05",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.08,
+        "eps": -0.53,
+        "revenue": 3242000000,
+        "revenueEstimate": 3367630000
+      },
+      {
+        "date": "2021-05-06",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.59,
+        "eps": 1.15,
+        "revenue": 3819000000,
+        "revenueEstimate": 2563439812
+      },
+      {
+        "date": "2021-02-05",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.95,
+        "eps": 1.71,
+        "revenue": 3848000000,
+        "revenueEstimate": 3214282500
+      },
+      {
+        "date": "2020-11-30",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.96,
+        "eps": 1.15,
+        "revenue": 3597000000,
+        "revenueEstimate": 1504660563
+      },
+      {
+        "date": "2020-08-06",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": -2.11,
+        "eps": -2.78,
+        "revenue": 1626000000,
+        "revenueEstimate": 1216575539
+      },
+      {
+        "date": "2020-05-05",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.32,
+        "eps": 0.62,
+        "revenue": 3511000000,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2020-01-31",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 0.96,
+        "revenue": 3936000000,
+        "revenueEstimate": 1435000000
+      },
+      {
+        "date": "2019-11-07",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.25,
+        "eps": 0.63,
+        "revenue": 3921000000,
+        "revenueEstimate": 1618190476
+      },
+      {
+        "date": "2019-08-06",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 0.38,
+        "revenue": 4219000000,
+        "revenueEstimate": 3774894736
+      },
+      {
+        "date": "2019-05-07",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.39,
+        "eps": 0.31,
+        "revenue": 4228000000,
+        "revenueEstimate": 5455483870
+      },
+      {
+        "date": "2019-02-07",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 0.48,
+        "eps": 0.31,
+        "revenue": 4158000000,
+        "revenueEstimate": 5096903225
+      },
+      {
+        "date": "2018-11-09",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 1.26,
+        "eps": 1.3,
+        "revenue": 4145000000,
+        "revenueEstimate": 3762384615
+      },
+      {
+        "date": "2018-07-26",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 1.56,
+        "eps": 1.45,
+        "revenue": 4494000000,
+        "revenueEstimate": 4927903448
+      },
+      {
+        "date": "2018-05-03",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 1.89,
+        "eps": 1.85,
+        "revenue": 4596000000,
+        "revenueEstimate": 4745059459
+      },
+      {
+        "date": "2018-01-29",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 1.11,
+        "eps": 1.06,
+        "revenue": 4204000000,
+        "revenueEstimate": 5036867924
+      },
+      {
+        "date": "2017-11-02",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 2.21,
+        "eps": 2.34,
+        "revenue": 3946000000,
+        "revenueEstimate": 3777367521
+      },
+      {
+        "date": "2017-07-27",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 2.5,
+        "eps": 2.52,
+        "revenue": 4017000000,
+        "revenueEstimate": 3975198412
+      },
+      {
+        "date": "2017-04-28",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 2.44,
+        "eps": 2.5,
+        "revenue": 4212000000,
+        "revenueEstimate": 4066568000
+      },
+      {
+        "date": "2017-02-03",
+        "symbol": "ADNT",
+        "name": "Adient plc",
+        "time": "time-pre-market",
+        "epsEstimate": 2.09,
+        "eps": 2.12,
+        "revenue": 4038000000,
+        "revenueEstimate": 3874075471
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:MD:2026-03-31": {
+    "ticker": "MD",
+    "company": "Pediatrix Medical Group, Inc.",
+    "resolvedEarningsDate": "2026-05-05",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-05",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.41,
+        "revenue": 476196000,
+        "revenueEstimate": 465827800
+      },
+      {
+        "date": "2026-02-19",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.5,
+        "eps": 0.5,
+        "revenue": 493771000,
+        "revenueEstimate": 486228300
+      },
+      {
+        "date": "2025-11-03",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.43,
+        "eps": 0.64,
+        "revenue": 492875000,
+        "revenueEstimate": 486229810
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.4,
+        "eps": 0.51,
+        "revenue": 468844000,
+        "revenueEstimate": 473668620
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.23,
+        "eps": 0.31,
+        "revenue": 458359000,
+        "revenueEstimate": 459738590
+      },
+      {
+        "date": "2025-02-20",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.34,
+        "eps": 0.49,
+        "revenue": 502364000,
+        "revenueEstimate": 473265500
+      },
+      {
+        "date": "2024-11-01",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.35,
+        "eps": 0.41,
+        "revenue": 511158000,
+        "revenueEstimate": 487061670
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.29,
+        "eps": 0.32,
+        "revenue": 504296000,
+        "revenueEstimate": 505490000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.17,
+        "revenue": 495101000,
+        "revenueEstimate": 499080000
+      },
+      {
+        "date": "2024-02-20",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.29,
+        "revenue": 496443000,
+        "revenueEstimate": 523340000
+      },
+      {
+        "date": "2023-11-02",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.4,
+        "eps": 0.29,
+        "revenue": 506612000,
+        "revenueEstimate": 508250000
+      },
+      {
+        "date": "2023-08-03",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.36,
+        "eps": 0.37,
+        "revenue": 500577000,
+        "revenueEstimate": 495860000
+      },
+      {
+        "date": "2023-05-02",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.2,
+        "eps": 0.2,
+        "revenue": 491008000,
+        "revenueEstimate": 490780000
+      },
+      {
+        "date": "2023-02-17",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.46,
+        "eps": 0.46,
+        "revenue": 513844000,
+        "revenueEstimate": 501974764
+      },
+      {
+        "date": "2022-11-03",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.49,
+        "eps": 0.37,
+        "revenue": 489915000,
+        "revenueEstimate": 511751317
+      },
+      {
+        "date": "2022-08-04",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.43,
+        "eps": 0.43,
+        "revenue": 486033000,
+        "revenueEstimate": 491513853
+      },
+      {
+        "date": "2022-04-28",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.23,
+        "eps": 0.29,
+        "revenue": 482229000,
+        "revenueEstimate": 474210708
+      },
+      {
+        "date": "2022-02-17",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.41,
+        "eps": 0.5,
+        "revenue": 498530000,
+        "revenueEstimate": 483853270
+      },
+      {
+        "date": "2021-10-28",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.38,
+        "eps": 0.42,
+        "revenue": 492949000,
+        "revenueEstimate": 478280000
+      },
+      {
+        "date": "2021-08-06",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.36,
+        "revenue": 472959000,
+        "revenueEstimate": 448940000
+      },
+      {
+        "date": "2021-05-07",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.13,
+        "eps": 0.2,
+        "revenue": 446753000,
+        "revenueEstimate": 382747037
+      },
+      {
+        "date": "2021-02-18",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.22,
+        "revenue": 416630000,
+        "revenueEstimate": 459540000
+      },
+      {
+        "date": "2020-11-06",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.33,
+        "revenue": 460635000,
+        "revenueEstimate": 495182625
+      },
+      {
+        "date": "2020-07-30",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.02,
+        "eps": 0.26,
+        "revenue": 509203000,
+        "revenueEstimate": 143213343
+      },
+      {
+        "date": "2020-05-07",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.25,
+        "revenue": 845918000,
+        "revenueEstimate": 948123562
+      },
+      {
+        "date": "2020-02-20",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.83,
+        "eps": 0.86,
+        "revenue": 905375000,
+        "revenueEstimate": 895425824
+      },
+      {
+        "date": "2019-11-01",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.83,
+        "eps": 0.84,
+        "revenue": 888675000,
+        "revenueEstimate": 888675000
+      },
+      {
+        "date": "2019-08-01",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.78,
+        "eps": 0.8,
+        "revenue": 868309000,
+        "revenueEstimate": 542318898
+      },
+      {
+        "date": "2019-05-02",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.63,
+        "eps": 0.58,
+        "revenue": 851183000,
+        "revenueEstimate": 916658615
+      },
+      {
+        "date": "2019-02-07",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.83,
+        "eps": 0.84,
+        "revenue": 932696000,
+        "revenueEstimate": 869122173
+      },
+      {
+        "date": "2018-11-01",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.91,
+        "eps": 0.87,
+        "revenue": 896652000,
+        "revenueEstimate": 875847053
+      },
+      {
+        "date": "2018-08-02",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1,
+        "eps": 0.99,
+        "revenue": 915918000,
+        "revenueEstimate": 856915887
+      },
+      {
+        "date": "2018-04-30",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.79,
+        "eps": 0.81,
+        "revenue": 901857000,
+        "revenueEstimate": 823860674
+      },
+      {
+        "date": "2018-02-08",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.78,
+        "eps": 0.82,
+        "revenue": 910820000,
+        "revenueEstimate": 868924137
+      },
+      {
+        "date": "2017-11-01",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.78,
+        "eps": 0.82,
+        "revenue": 868951000,
+        "revenueEstimate": 849022988
+      },
+      {
+        "date": "2017-07-28",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.81,
+        "eps": 0.8,
+        "revenue": 842944000,
+        "revenueEstimate": 872649411
+      },
+      {
+        "date": "2017-04-20",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.81,
+        "eps": 0.7,
+        "revenue": 835597000,
+        "revenueEstimate": 913589333
+      },
+      {
+        "date": "2017-02-07",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1,
+        "eps": 0.95,
+        "revenue": 830770000,
+        "revenueEstimate": 864032000
+      },
+      {
+        "date": "2016-10-27",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.05,
+        "eps": 1.07,
+        "revenue": 828006000,
+        "revenueEstimate": 843192660
+      },
+      {
+        "date": "2016-07-28",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.01,
+        "eps": 0.98,
+        "revenue": 771759000,
+        "revenueEstimate": 794279611
+      },
+      {
+        "date": "2016-04-28",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.82,
+        "eps": 0.82,
+        "revenue": 752624000,
+        "revenueEstimate": 743949425
+      },
+      {
+        "date": "2016-02-04",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 1.06,
+        "eps": 1.07,
+        "revenue": 741740000,
+        "revenueEstimate": 722008849
+      },
+      {
+        "date": "2015-10-29",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.97,
+        "eps": 1.04,
+        "revenue": 722273000,
+        "revenueEstimate": 722300000
+      },
+      {
+        "date": "2015-07-30",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.88,
+        "eps": 0.97,
+        "revenue": 676588000,
+        "revenueEstimate": 583733333
+      },
+      {
+        "date": "2015-04-30",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.71,
+        "eps": 0.72,
+        "revenue": 639395000,
+        "revenueEstimate": 546956626
+      },
+      {
+        "date": "2015-01-29",
+        "symbol": "MD",
+        "name": "Pediatrix Medical Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.87,
+        "eps": 0.89,
+        "revenue": 650525000,
+        "revenueEstimate": 628573033
+      }
+    ],
+    "error": null,
+    "cacheHit": false
+  },
+  "EARNINGS_API:VPG:2026-03-31": {
+    "ticker": "VPG",
+    "company": "Vishay Precision Group, Inc.",
+    "resolvedEarningsDate": "2026-05-12",
+    "earningsTime": "BMO",
+    "earningsDateStatus": "FOUND",
+    "earningsDateSource": "EARNINGS_API",
+    "earningsDateConfidence": "HIGH",
+    "providerAgreement": false,
+    "rawProviderResponse": [
+      {
+        "date": "2026-08-04",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": null,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-05-12",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0,
+        "eps": 0.07,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2026-02-11",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.21,
+        "eps": 0.07,
+        "revenue": 80573000,
+        "revenueEstimate": 78074670
+      },
+      {
+        "date": "2025-11-04",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.21,
+        "eps": 0.26,
+        "revenue": 79728000,
+        "revenueEstimate": 78074670
+      },
+      {
+        "date": "2025-08-05",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.04,
+        "eps": 0.17,
+        "revenue": 75161000,
+        "revenueEstimate": 76568000
+      },
+      {
+        "date": "2025-05-06",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.05,
+        "eps": 0.04,
+        "revenue": 71741000,
+        "revenueEstimate": 75712000
+      },
+      {
+        "date": "2025-02-12",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.14,
+        "eps": 0.03,
+        "revenue": 72653000,
+        "revenueEstimate": 73639000
+      },
+      {
+        "date": "2024-11-05",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.19,
+        "eps": 0.19,
+        "revenue": 75727000,
+        "revenueEstimate": 73670000
+      },
+      {
+        "date": "2024-08-06",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.32,
+        "eps": 0.31,
+        "revenue": 77359000,
+        "revenueEstimate": 79610000
+      },
+      {
+        "date": "2024-05-07",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.32,
+        "eps": 0.42,
+        "revenue": 80783000,
+        "revenueEstimate": 84860000
+      },
+      {
+        "date": "2024-02-14",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 0.61,
+        "revenue": 89528000,
+        "revenueEstimate": 79690000
+      },
+      {
+        "date": "2023-11-07",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.56,
+        "eps": 0.47,
+        "revenue": 85854000,
+        "revenueEstimate": 90110000
+      },
+      {
+        "date": "2023-08-08",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.51,
+        "eps": 0.58,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-05-09",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.53,
+        "eps": 0.52,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2023-02-14",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.62,
+        "eps": 0.76,
+        "revenue": 96240000,
+        "revenueEstimate": 92091000
+      },
+      {
+        "date": "2022-11-07",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.69,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-08-08",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.68,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-05-09",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": null,
+        "eps": 0.49,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2022-02-15",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-after-hours",
+        "epsEstimate": 0.52,
+        "eps": 0.56,
+        "revenue": 90017000,
+        "revenueEstimate": 87519333
+      },
+      {
+        "date": "2021-11-10",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.5,
+        "eps": 0.52,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-08-10",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.35,
+        "eps": 0.49,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-05-11",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.28,
+        "eps": 0.31,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2021-02-17",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.42,
+        "eps": 0.43,
+        "revenue": 75445000,
+        "revenueEstimate": 75445000
+      },
+      {
+        "date": "2020-11-03",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.22,
+        "eps": 0.4,
+        "revenue": 67525000,
+        "revenueEstimate": 42203125
+      },
+      {
+        "date": "2020-08-04",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": -0.02,
+        "eps": 0.19,
+        "revenue": 59146000,
+        "revenueEstimate": 6225894.74
+      },
+      {
+        "date": "2020-05-05",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.08,
+        "eps": 0.29,
+        "revenue": 67696000,
+        "revenueEstimate": 60586404
+      },
+      {
+        "date": "2020-02-19",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.3,
+        "eps": 0.27,
+        "revenue": 69142000,
+        "revenueEstimate": 76824444
+      },
+      {
+        "date": "2019-11-05",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.29,
+        "eps": 0.37,
+        "revenue": 67421000,
+        "revenueEstimate": 67421000
+      },
+      {
+        "date": "2019-08-06",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.47,
+        "eps": 0.45,
+        "revenue": 70870000,
+        "revenueEstimate": 81894222
+      },
+      {
+        "date": "2019-05-07",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.52,
+        "eps": 0.61,
+        "revenue": 76525000,
+        "revenueEstimate": 65234426
+      },
+      {
+        "date": "2019-02-20",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.54,
+        "eps": 0.54,
+        "revenue": 76982000,
+        "revenueEstimate": 76982000
+      },
+      {
+        "date": "2018-11-06",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.49,
+        "eps": 0.57,
+        "revenue": 75490000,
+        "revenueEstimate": 64894912
+      },
+      {
+        "date": "2018-08-07",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.42,
+        "eps": 0.57,
+        "revenue": 74231000,
+        "revenueEstimate": 57301122
+      },
+      {
+        "date": "2018-05-08",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.33,
+        "eps": 0.37,
+        "revenue": 73091000,
+        "revenueEstimate": 65189270
+      },
+      {
+        "date": "2018-02-21",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.31,
+        "eps": 0.39,
+        "revenue": 69439000,
+        "revenueEstimate": 55195102
+      },
+      {
+        "date": "2017-11-07",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.26,
+        "eps": 0.27,
+        "revenue": 62805000,
+        "revenueEstimate": 60478888
+      },
+      {
+        "date": "2017-08-08",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.24,
+        "eps": 0.29,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-05-09",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.22,
+        "eps": 0.19,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2017-02-21",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.23,
+        "eps": 0.26,
+        "revenue": 55814000,
+        "revenueEstimate": 51520615
+      },
+      {
+        "date": "2016-11-08",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.18,
+        "eps": 0.21,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-08-09",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.18,
+        "eps": 0.15,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-05-10",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": null,
+        "epsEstimate": 0.17,
+        "eps": 0.13,
+        "revenue": null,
+        "revenueEstimate": null
+      },
+      {
+        "date": "2016-02-18",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.2,
+        "revenue": 58913000,
+        "revenueEstimate": 47130399
+      },
+      {
+        "date": "2015-11-03",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.11,
+        "eps": 0.18,
+        "revenue": 57149000,
+        "revenueEstimate": 38099333
+      },
+      {
+        "date": "2015-09-03",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.15,
+        "eps": 0.13,
+        "revenue": 59508000,
+        "revenueEstimate": 81147272
+      },
+      {
+        "date": "2015-05-05",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.11,
+        "eps": 0.05,
+        "revenue": 56608000,
+        "revenueEstimate": 124537600
+      },
+      {
+        "date": "2015-02-11",
+        "symbol": "VPG",
+        "name": "Vishay Precision Group, Inc.",
+        "time": "time-pre-market",
+        "epsEstimate": 0.13,
+        "eps": 0.12,
+        "revenue": 61218000,
+        "revenueEstimate": 66319500
+      }
+    ],
+    "error": null,
+    "cacheHit": false
   }
 }
