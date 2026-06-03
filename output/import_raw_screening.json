@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-06-03T11:55:02.268Z",
+    "createdAt": "2026-06-03T12:16:24.507Z",
     "source": "fetchScreeningData.js",
     "rowCount": 50,
     "tickers": [
@@ -58,7 +58,7 @@
   },
   "data": [
     {
-      "screeningId": "GRC_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "GRC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "GRC",
       "company": "The Gorman-Rupp Company",
       "sector": "Industrials",
@@ -73,10 +73,10 @@
       "avgDailyDollarVolume": 12640301.52,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "APPN_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "APPN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "APPN",
       "company": "Appian Corporation",
       "sector": "Technology",
@@ -91,10 +91,10 @@
       "avgDailyDollarVolume": 23003470.44,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "XRAY_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "XRAY_PENDING_2026-06-03T12-16-01Z",
       "ticker": "XRAY",
       "company": "DENTSPLY SIRONA Inc.",
       "sector": "Healthcare",
@@ -109,10 +109,10 @@
       "avgDailyDollarVolume": 47255611.55,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "PGNY_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "PGNY_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PGNY",
       "company": "Progyny, Inc.",
       "sector": "Healthcare",
@@ -127,10 +127,10 @@
       "avgDailyDollarVolume": 39151152.800000004,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "WTTR_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "WTTR_PENDING_2026-06-03T12-16-01Z",
       "ticker": "WTTR",
       "company": "Select Water Solutions, Inc.",
       "sector": "Utilities",
@@ -145,10 +145,10 @@
       "avgDailyDollarVolume": 34932416.56,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "SKYT_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "SKYT_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SKYT",
       "company": "SkyWater Technology, Inc.",
       "sector": "Technology",
@@ -163,10 +163,10 @@
       "avgDailyDollarVolume": 46019303.06999999,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "SONO_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "SONO_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SONO",
       "company": "Sonos, Inc.",
       "sector": "Technology",
@@ -181,10 +181,10 @@
       "avgDailyDollarVolume": 23612511.959999997,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "LCID_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "LCID_PENDING_2026-06-03T12-16-01Z",
       "ticker": "LCID",
       "company": "Lucid Group, Inc.",
       "sector": "Consumer Cyclical",
@@ -199,10 +199,10 @@
       "avgDailyDollarVolume": 86044728.37,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "LWLG_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "LWLG_PENDING_2026-06-03T12-16-01Z",
       "ticker": "LWLG",
       "company": "Lightwave Logic, Inc.",
       "sector": "Basic Materials",
@@ -217,10 +217,10 @@
       "avgDailyDollarVolume": 104286624.48,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "PLAB_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "PLAB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PLAB",
       "company": "Photronics, Inc.",
       "sector": "Technology",
@@ -235,10 +235,10 @@
       "avgDailyDollarVolume": 38227354.54,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "CLOV_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "CLOV_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CLOV",
       "company": "Clover Health Investments, Corp.",
       "sector": "Healthcare",
@@ -253,10 +253,10 @@
       "avgDailyDollarVolume": 24245801.95,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "INTA_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "INTA_PENDING_2026-06-03T12-16-01Z",
       "ticker": "INTA",
       "company": "Intapp, Inc.",
       "sector": "Technology",
@@ -271,10 +271,10 @@
       "avgDailyDollarVolume": 25622079.119999997,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "INVX_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "INVX_PENDING_2026-06-03T12-16-01Z",
       "ticker": "INVX",
       "company": "Innovex International, Inc.",
       "sector": "Energy",
@@ -289,10 +289,10 @@
       "avgDailyDollarVolume": 13926598.76,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "CLDX_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "CLDX_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CLDX",
       "company": "Celldex Therapeutics, Inc.",
       "sector": "Healthcare",
@@ -307,10 +307,10 @@
       "avgDailyDollarVolume": 27832116.099999998,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "TRVI_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "TRVI_PENDING_2026-06-03T12-16-01Z",
       "ticker": "TRVI",
       "company": "Trevi Therapeutics, Inc.",
       "sector": "Healthcare",
@@ -325,10 +325,10 @@
       "avgDailyDollarVolume": 20318499,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "FIVN_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "FIVN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "FIVN",
       "company": "Five9, Inc.",
       "sector": "Technology",
@@ -343,10 +343,10 @@
       "avgDailyDollarVolume": 75707189.74000001,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "MLYS_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "MLYS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "MLYS",
       "company": "Mineralys Therapeutics, Inc.",
       "sector": "Healthcare",
@@ -361,10 +361,10 @@
       "avgDailyDollarVolume": 36728646.5,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "AMRC_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "AMRC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "AMRC",
       "company": "Ameresco, Inc.",
       "sector": "Industrials",
@@ -379,10 +379,10 @@
       "avgDailyDollarVolume": 21153143.29,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "FIGS_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "FIGS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "FIGS",
       "company": "FIGS, Inc.",
       "sector": "Consumer Cyclical",
@@ -397,10 +397,10 @@
       "avgDailyDollarVolume": 37876219.65,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "CTS_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "CTS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CTS",
       "company": "CTS Corporation",
       "sector": "Technology",
@@ -415,10 +415,10 @@
       "avgDailyDollarVolume": 16219898.879999999,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "OMCL_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "OMCL_PENDING_2026-06-03T12-16-01Z",
       "ticker": "OMCL",
       "company": "Omnicell, Inc.",
       "sector": "Healthcare",
@@ -433,10 +433,10 @@
       "avgDailyDollarVolume": 23679149.999999996,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "NEOG_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "NEOG_PENDING_2026-06-03T12-16-01Z",
       "ticker": "NEOG",
       "company": "Neogen Corporation",
       "sector": "Healthcare",
@@ -451,10 +451,10 @@
       "avgDailyDollarVolume": 23718826.25,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "ALKT_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "ALKT_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ALKT",
       "company": "Alkami Technology, Inc.",
       "sector": "Technology",
@@ -469,10 +469,10 @@
       "avgDailyDollarVolume": 30247234.02,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "GEL_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "GEL_PENDING_2026-06-03T12-16-01Z",
       "ticker": "GEL",
       "company": "Genesis Energy, L.P.",
       "sector": "Energy",
@@ -487,10 +487,10 @@
       "avgDailyDollarVolume": 4490933.3,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "PRKS_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "PRKS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PRKS",
       "company": "United Parks & Resorts Inc.",
       "sector": "Consumer Cyclical",
@@ -505,10 +505,10 @@
       "avgDailyDollarVolume": 41062166.58,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "PLPC_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "PLPC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PLPC",
       "company": "Preformed Line Products Company",
       "sector": "Industrials",
@@ -523,10 +523,10 @@
       "avgDailyDollarVolume": 58299517.800000004,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "ENVX_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "ENVX_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ENVX",
       "company": "Enovix Corporation",
       "sector": "Industrials",
@@ -541,10 +541,10 @@
       "avgDailyDollarVolume": 56777353.99999999,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "CMRE_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "CMRE_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CMRE",
       "company": "Costamare Inc.",
       "sector": "Industrials",
@@ -559,10 +559,10 @@
       "avgDailyDollarVolume": 6799854.96,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "PRLB_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "PRLB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PRLB",
       "company": "Proto Labs, Inc.",
       "sector": "Industrials",
@@ -577,10 +577,10 @@
       "avgDailyDollarVolume": 13612996,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "ALG_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "ALG_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ALG",
       "company": "Alamo Group Inc.",
       "sector": "Industrials",
@@ -595,10 +595,10 @@
       "avgDailyDollarVolume": 28329342,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "SPB_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "SPB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SPB",
       "company": "Spectrum Brands Holdings, Inc.",
       "sector": "Consumer Defensive",
@@ -613,10 +613,10 @@
       "avgDailyDollarVolume": 29906372.1,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "IMNM_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "IMNM_PENDING_2026-06-03T12-16-01Z",
       "ticker": "IMNM",
       "company": "Immunome, Inc.",
       "sector": "Healthcare",
@@ -631,10 +631,10 @@
       "avgDailyDollarVolume": 23080220.62,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "AIN_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "AIN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "AIN",
       "company": "Albany International Corp.",
       "sector": "Consumer Cyclical",
@@ -649,10 +649,10 @@
       "avgDailyDollarVolume": 16216691.4,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "WLTH_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "WLTH_PENDING_2026-06-03T12-16-01Z",
       "ticker": "WLTH",
       "company": "Wealthfront Corporation",
       "sector": "Technology",
@@ -667,10 +667,10 @@
       "avgDailyDollarVolume": 16347286.08,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "FLYW_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "FLYW_PENDING_2026-06-03T12-16-01Z",
       "ticker": "FLYW",
       "company": "Flywire Corporation",
       "sector": "Technology",
@@ -685,10 +685,10 @@
       "avgDailyDollarVolume": 30019652.560000002,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "WMK_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "WMK_PENDING_2026-06-03T12-16-01Z",
       "ticker": "WMK",
       "company": "Weis Markets, Inc.",
       "sector": "Consumer Defensive",
@@ -703,10 +703,10 @@
       "avgDailyDollarVolume": 10898077.450000001,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "TIC_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "TIC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "TIC",
       "company": "TIC Solutions, Inc.",
       "sector": "Industrials",
@@ -721,10 +721,10 @@
       "avgDailyDollarVolume": 25094950.400000002,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "JBLU_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "JBLU_PENDING_2026-06-03T12-16-01Z",
       "ticker": "JBLU",
       "company": "JetBlue Airways Corporation",
       "sector": "Industrials",
@@ -739,10 +739,10 @@
       "avgDailyDollarVolume": 138526911.45,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "BBAI_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "BBAI_PENDING_2026-06-03T12-16-01Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "sector": "Technology",
@@ -757,10 +757,10 @@
       "avgDailyDollarVolume": 235698780.66000003,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "NVCR_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "NVCR_PENDING_2026-06-03T12-16-01Z",
       "ticker": "NVCR",
       "company": "NovoCure Limited",
       "sector": "Healthcare",
@@ -775,10 +775,10 @@
       "avgDailyDollarVolume": 23529402.400000002,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "ASTH_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "ASTH_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ASTH",
       "company": "Astrana Health, Inc.",
       "sector": "Healthcare",
@@ -793,10 +793,10 @@
       "avgDailyDollarVolume": 16724363.919999998,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "GLOB_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "GLOB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "GLOB",
       "company": "Globant S.A.",
       "sector": "Technology",
@@ -811,10 +811,10 @@
       "avgDailyDollarVolume": 64347369.52,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "NCNO_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "NCNO_PENDING_2026-06-03T12-16-01Z",
       "ticker": "NCNO",
       "company": "nCino, Inc.",
       "sector": "Technology",
@@ -829,10 +829,10 @@
       "avgDailyDollarVolume": 53512163.669999994,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "CNXN_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "CNXN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CNXN",
       "company": "PC Connection, Inc.",
       "sector": "Technology",
@@ -847,10 +847,10 @@
       "avgDailyDollarVolume": 5804538.06,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "OCUL_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "OCUL_PENDING_2026-06-03T12-16-01Z",
       "ticker": "OCUL",
       "company": "Ocular Therapeutix, Inc.",
       "sector": "Healthcare",
@@ -865,10 +865,10 @@
       "avgDailyDollarVolume": 28440717.39,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "CBZ_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "CBZ_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CBZ",
       "company": "CBIZ, Inc.",
       "sector": "Industrials",
@@ -883,10 +883,10 @@
       "avgDailyDollarVolume": 35165968.96,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "EVCM_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "EVCM_PENDING_2026-06-03T12-16-01Z",
       "ticker": "EVCM",
       "company": "EverCommerce Inc.",
       "sector": "Technology",
@@ -901,10 +901,10 @@
       "avgDailyDollarVolume": 1334493.27,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "SGRY_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "SGRY_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SGRY",
       "company": "Surgery Partners, Inc.",
       "sector": "Healthcare",
@@ -919,10 +919,10 @@
       "avgDailyDollarVolume": 20459548.62,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "STRA_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "STRA_PENDING_2026-06-03T12-16-01Z",
       "ticker": "STRA",
       "company": "Strategic Education, Inc.",
       "sector": "Consumer Defensive",
@@ -937,10 +937,10 @@
       "avgDailyDollarVolume": 24201032.68,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     },
     {
-      "screeningId": "LKFT_PENDING_2026-06-03T11-54-43Z",
+      "screeningId": "LKFT_PENDING_2026-06-03T12-16-01Z",
       "ticker": "LKFT",
       "company": "Galapagos N.V. Sponsored ADR",
       "sector": "Healthcare",
@@ -955,7 +955,7 @@
       "avgDailyDollarVolume": 4505113.08,
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "fetchedAt": "2026-06-03T11:54:43.320Z"
+      "fetchedAt": "2026-06-03T12:16:01.930Z"
     }
   ]
 }

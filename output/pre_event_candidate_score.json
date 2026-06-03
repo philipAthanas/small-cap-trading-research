@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-06-03T11:55:14.167Z",
+    "createdAt": "2026-06-03T12:16:36.724Z",
     "source": "buildCandidateScore.js",
     "inputPath": "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\output\\screening.json",
     "totalInputRows": 50,
@@ -14,8 +14,8 @@
   },
   "data": [
     {
-      "analysisId": "AN_GRC_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "GRC_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_GRC_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "GRC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "GRC",
       "company": "The Gorman-Rupp Company",
       "sector": "Industrials",
@@ -36,7 +36,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 35083000,
       "totalDebt": 327531000,
       "netCash": -292448000,
@@ -84,7 +84,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:04.180Z",
+      "financialFetchedAt": "2026-06-03T12:16:26.515Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -107,8 +107,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_APPN_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "APPN_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_APPN_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "APPN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "APPN",
       "company": "Appian Corporation",
       "sector": "Technology",
@@ -129,7 +129,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 135810000,
       "totalDebt": 345393000,
       "netCash": -209583000,
@@ -177,7 +177,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:04.437Z",
+      "financialFetchedAt": "2026-06-03T12:16:26.740Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -200,8 +200,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_XRAY_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "XRAY_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_XRAY_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "XRAY_PENDING_2026-06-03T12-16-01Z",
       "ticker": "XRAY",
       "company": "DENTSPLY SIRONA Inc.",
       "sector": "Healthcare",
@@ -222,7 +222,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 326000000,
       "totalDebt": 2468000000,
       "netCash": -2142000000,
@@ -270,7 +270,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:04.608Z",
+      "financialFetchedAt": "2026-06-03T12:16:26.897Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -293,8 +293,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_PGNY_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "PGNY_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_PGNY_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "PGNY_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PGNY",
       "company": "Progyny, Inc.",
       "sector": "Healthcare",
@@ -315,7 +315,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 112238000,
       "totalDebt": 27726000,
       "netCash": 84512000,
@@ -363,7 +363,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:04.968Z",
+      "financialFetchedAt": "2026-06-03T12:16:27.380Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -386,8 +386,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_WTTR_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "WTTR_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_WTTR_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "WTTR_PENDING_2026-06-03T12-16-01Z",
       "ticker": "WTTR",
       "company": "Select Water Solutions, Inc.",
       "sector": "Utilities",
@@ -408,7 +408,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 18084000,
       "totalDebt": 352723000,
       "netCash": -334639000,
@@ -456,7 +456,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:05.125Z",
+      "financialFetchedAt": "2026-06-03T12:16:27.560Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -479,8 +479,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_SKYT_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "SKYT_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_SKYT_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "SKYT_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SKYT",
       "company": "SkyWater Technology, Inc.",
       "sector": "Technology",
@@ -501,7 +501,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 23224000,
       "totalDebt": 250343000,
       "netCash": -227119000,
@@ -549,7 +549,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:05.697Z",
+      "financialFetchedAt": "2026-06-03T12:16:27.716Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -572,8 +572,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_SONO_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "SONO_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_SONO_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "SONO_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SONO",
       "company": "Sonos, Inc.",
       "sector": "Technology",
@@ -594,7 +594,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 312504000,
       "totalDebt": 59219000,
       "netCash": 253285000,
@@ -642,7 +642,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:05.900Z",
+      "financialFetchedAt": "2026-06-03T12:16:27.863Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -665,8 +665,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_LCID_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "LCID_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_LCID_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "LCID_PENDING_2026-06-03T12-16-01Z",
       "ticker": "LCID",
       "company": "Lucid Group, Inc.",
       "sector": "Consumer Cyclical",
@@ -687,7 +687,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 997827000,
       "totalDebt": 860527000,
       "netCash": 137300000,
@@ -735,7 +735,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:06.047Z",
+      "financialFetchedAt": "2026-06-03T12:16:28.011Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -758,8 +758,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_LWLG_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "LWLG_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_LWLG_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "LWLG_PENDING_2026-06-03T12-16-01Z",
       "ticker": "LWLG",
       "company": "Lightwave Logic, Inc.",
       "sector": "Basic Materials",
@@ -780,7 +780,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 69017354,
       "totalDebt": 2598681,
       "netCash": 66418673,
@@ -828,7 +828,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:06.203Z",
+      "financialFetchedAt": "2026-06-03T12:16:28.154Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -851,8 +851,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_PLAB_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "PLAB_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_PLAB_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "PLAB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PLAB",
       "company": "Photronics, Inc.",
       "sector": "Technology",
@@ -873,7 +873,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 544133000,
       "totalDebt": 21000,
       "netCash": 544112000,
@@ -921,7 +921,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:06.379Z",
+      "financialFetchedAt": "2026-06-03T12:16:28.303Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -944,8 +944,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_CLOV_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "CLOV_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_CLOV_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "CLOV_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CLOV",
       "company": "Clover Health Investments, Corp.",
       "sector": "Healthcare",
@@ -966,7 +966,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 78301000,
       "totalDebt": 0,
       "netCash": 78301000,
@@ -1014,7 +1014,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:06.523Z",
+      "financialFetchedAt": "2026-06-03T12:16:28.446Z",
       "hasFullTtmData": true,
       "growthSignal": 1,
       "netCashSignal": 1,
@@ -1037,8 +1037,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_INTA_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "INTA_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_INTA_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "INTA_PENDING_2026-06-03T12-16-01Z",
       "ticker": "INTA",
       "company": "Intapp, Inc.",
       "sector": "Technology",
@@ -1059,7 +1059,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 191352000,
       "totalDebt": 36772000,
       "netCash": 154580000,
@@ -1107,7 +1107,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:06.674Z",
+      "financialFetchedAt": "2026-06-03T12:16:28.593Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -1130,8 +1130,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_INVX_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "INVX_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_INVX_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "INVX_PENDING_2026-06-03T12-16-01Z",
       "ticker": "INVX",
       "company": "Innovex International, Inc.",
       "sector": "Energy",
@@ -1152,7 +1152,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 203407000,
       "totalDebt": 120273000,
       "netCash": 83134000,
@@ -1200,7 +1200,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:07.163Z",
+      "financialFetchedAt": "2026-06-03T12:16:28.741Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -1223,8 +1223,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_CLDX_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "CLDX_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_CLDX_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "CLDX_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CLDX",
       "company": "Celldex Therapeutics, Inc.",
       "sector": "Healthcare",
@@ -1245,7 +1245,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 28871000,
       "totalDebt": 2336000,
       "netCash": 26535000,
@@ -1293,7 +1293,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:07.305Z",
+      "financialFetchedAt": "2026-06-03T12:16:28.929Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -1316,8 +1316,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_TRVI_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "TRVI_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_TRVI_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "TRVI_PENDING_2026-06-03T12-16-01Z",
       "ticker": "TRVI",
       "company": "Trevi Therapeutics, Inc.",
       "sector": "Healthcare",
@@ -1338,7 +1338,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 18914000,
       "totalDebt": 753000,
       "netCash": 18161000,
@@ -1386,7 +1386,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:07.452Z",
+      "financialFetchedAt": "2026-06-03T12:16:29.475Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -1409,8 +1409,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_FIVN_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "FIVN_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_FIVN_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "FIVN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "FIVN",
       "company": "Five9, Inc.",
       "sector": "Technology",
@@ -1431,7 +1431,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 232084000,
       "totalDebt": 847214000,
       "netCash": -615130000,
@@ -1479,7 +1479,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:07.591Z",
+      "financialFetchedAt": "2026-06-03T12:16:30.027Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -1502,8 +1502,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_MLYS_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "MLYS_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_MLYS_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "MLYS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "MLYS",
       "company": "Mineralys Therapeutics, Inc.",
       "sector": "Healthcare",
@@ -1524,7 +1524,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 172921000,
       "totalDebt": 0,
       "netCash": 172921000,
@@ -1572,7 +1572,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:07.739Z",
+      "financialFetchedAt": "2026-06-03T12:16:30.178Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -1595,8 +1595,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_AMRC_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "AMRC_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_AMRC_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "AMRC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "AMRC",
       "company": "Ameresco, Inc.",
       "sector": "Industrials",
@@ -1617,7 +1617,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 71785000,
       "totalDebt": 1945730000,
       "netCash": -1873945000,
@@ -1665,7 +1665,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:07.881Z",
+      "financialFetchedAt": "2026-06-03T12:16:30.338Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -1688,8 +1688,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_FIGS_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "FIGS_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_FIGS_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "FIGS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "FIGS",
       "company": "FIGS, Inc.",
       "sector": "Consumer Cyclical",
@@ -1710,7 +1710,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 81985000,
       "totalDebt": 60004000,
       "netCash": 21981000,
@@ -1758,7 +1758,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:08.020Z",
+      "financialFetchedAt": "2026-06-03T12:16:30.489Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -1781,8 +1781,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_CTS_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "CTS_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_CTS_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "CTS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CTS",
       "company": "CTS Corporation",
       "sector": "Technology",
@@ -1803,7 +1803,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 82295000,
       "totalDebt": 121914000,
       "netCash": -39619000,
@@ -1851,7 +1851,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:08.254Z",
+      "financialFetchedAt": "2026-06-03T12:16:30.655Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -1874,8 +1874,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_OMCL_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "OMCL_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_OMCL_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "OMCL_PENDING_2026-06-03T12-16-01Z",
       "ticker": "OMCL",
       "company": "Omnicell, Inc.",
       "sector": "Healthcare",
@@ -1896,7 +1896,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 196520000,
       "totalDebt": 204345000,
       "netCash": -7825000,
@@ -1944,7 +1944,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:08.765Z",
+      "financialFetchedAt": "2026-06-03T12:16:30.806Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -1967,8 +1967,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_NEOG_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "NEOG_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_NEOG_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "NEOG_PENDING_2026-06-03T12-16-01Z",
       "ticker": "NEOG",
       "company": "Neogen Corporation",
       "sector": "Healthcare",
@@ -1989,7 +1989,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 145340000,
       "totalDebt": 792926000,
       "netCash": -647586000,
@@ -2037,7 +2037,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:08.904Z",
+      "financialFetchedAt": "2026-06-03T12:16:30.955Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -2060,8 +2060,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_ALKT_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "ALKT_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_ALKT_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "ALKT_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ALKT",
       "company": "Alkami Technology, Inc.",
       "sector": "Technology",
@@ -2082,7 +2082,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 63457000,
       "totalDebt": 353545000,
       "netCash": -290088000,
@@ -2130,7 +2130,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:09.042Z",
+      "financialFetchedAt": "2026-06-03T12:16:31.103Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -2153,8 +2153,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_GEL_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "GEL_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_GEL_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "GEL_PENDING_2026-06-03T12-16-01Z",
       "ticker": "GEL",
       "company": "Genesis Energy, L.P.",
       "sector": "Energy",
@@ -2175,7 +2175,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 6437000,
       "totalDebt": 3040415000,
       "netCash": -3033978000,
@@ -2223,7 +2223,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:09.192Z",
+      "financialFetchedAt": "2026-06-03T12:16:31.253Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -2246,8 +2246,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_PRKS_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "PRKS_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_PRKS_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "PRKS_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PRKS",
       "company": "United Parks & Resorts Inc.",
       "sector": "Consumer Cyclical",
@@ -2268,7 +2268,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 99762000,
       "totalDebt": 2353866000,
       "netCash": -2254104000,
@@ -2316,7 +2316,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:09.331Z",
+      "financialFetchedAt": "2026-06-03T12:16:31.429Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -2339,8 +2339,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_PLPC_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "PLPC_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_PLPC_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "PLPC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PLPC",
       "company": "Preformed Line Products Company",
       "sector": "Industrials",
@@ -2361,7 +2361,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 83389000,
       "totalDebt": 47892000,
       "netCash": 35497000,
@@ -2409,7 +2409,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:09.516Z",
+      "financialFetchedAt": "2026-06-03T12:16:31.656Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -2432,8 +2432,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_ENVX_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "ENVX_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_ENVX_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "ENVX_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ENVX",
       "company": "Enovix Corporation",
       "sector": "Industrials",
@@ -2454,7 +2454,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 106014000,
       "totalDebt": 540380000,
       "netCash": -434366000,
@@ -2502,7 +2502,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:09.685Z",
+      "financialFetchedAt": "2026-06-03T12:16:31.867Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -2525,8 +2525,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_CMRE_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "CMRE_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_CMRE_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "CMRE_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CMRE",
       "company": "Costamare Inc.",
       "sector": "Industrials",
@@ -2547,7 +2547,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 527970000,
       "totalDebt": 1514837999,
       "netCash": -986867999,
@@ -2595,7 +2595,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:09.833Z",
+      "financialFetchedAt": "2026-06-03T12:16:32.050Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -2618,8 +2618,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_PRLB_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "PRLB_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_PRLB_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "PRLB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "PRLB",
       "company": "Proto Labs, Inc.",
       "sector": "Industrials",
@@ -2640,7 +2640,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 110826000,
       "totalDebt": 4653000,
       "netCash": 106173000,
@@ -2688,7 +2688,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:09.980Z",
+      "financialFetchedAt": "2026-06-03T12:16:32.211Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -2711,8 +2711,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_ALG_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "ALG_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_ALG_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "ALG_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ALG",
       "company": "Alamo Group Inc.",
       "sector": "Industrials",
@@ -2733,7 +2733,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 309659000,
       "totalDebt": 220290000,
       "netCash": 89369000,
@@ -2781,7 +2781,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:10.290Z",
+      "financialFetchedAt": "2026-06-03T12:16:32.360Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -2804,8 +2804,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_SPB_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "SPB_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_SPB_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "SPB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SPB",
       "company": "Spectrum Brands Holdings, Inc.",
       "sector": "Consumer Defensive",
@@ -2826,7 +2826,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 126600000,
       "totalDebt": 809100000,
       "netCash": -682500000,
@@ -2874,7 +2874,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:10.441Z",
+      "financialFetchedAt": "2026-06-03T12:16:32.504Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -2897,8 +2897,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_IMNM_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "IMNM_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_IMNM_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "IMNM_PENDING_2026-06-03T12-16-01Z",
       "ticker": "IMNM",
       "company": "Immunome, Inc.",
       "sector": "Healthcare",
@@ -2919,7 +2919,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 653482000,
       "totalDebt": 3855000,
       "netCash": 649627000,
@@ -2967,7 +2967,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:10.587Z",
+      "financialFetchedAt": "2026-06-03T12:16:32.648Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -2990,8 +2990,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_AIN_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "AIN_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_AIN_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "AIN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "AIN",
       "company": "Albany International Corp.",
       "sector": "Consumer Cyclical",
@@ -3012,7 +3012,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 112350000,
       "totalDebt": 455663000,
       "netCash": -343313000,
@@ -3060,7 +3060,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:11.084Z",
+      "financialFetchedAt": "2026-06-03T12:16:32.810Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -3083,8 +3083,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_WLTH_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "WLTH_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_WLTH_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "WLTH_PENDING_2026-06-03T12-16-01Z",
       "ticker": "WLTH",
       "company": "Wealthfront Corporation",
       "sector": "Technology",
@@ -3105,7 +3105,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 451180000,
       "totalDebt": 10393000,
       "netCash": 440787000,
@@ -3153,7 +3153,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:11.389Z",
+      "financialFetchedAt": "2026-06-03T12:16:32.954Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -3176,8 +3176,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_FLYW_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "FLYW_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_FLYW_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "FLYW_PENDING_2026-06-03T12-16-01Z",
       "ticker": "FLYW",
       "company": "Flywire Corporation",
       "sector": "Technology",
@@ -3198,7 +3198,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 330303000,
       "totalDebt": 0,
       "netCash": 330303000,
@@ -3246,7 +3246,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:11.530Z",
+      "financialFetchedAt": "2026-06-03T12:16:33.101Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -3269,8 +3269,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_WMK_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "WMK_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_WMK_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "WMK_PENDING_2026-06-03T12-16-01Z",
       "ticker": "WMK",
       "company": "Weis Markets, Inc.",
       "sector": "Consumer Defensive",
@@ -3291,7 +3291,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 117091000,
       "totalDebt": 172094000,
       "netCash": -55003000,
@@ -3339,7 +3339,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:11.731Z",
+      "financialFetchedAt": "2026-06-03T12:16:33.258Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -3362,8 +3362,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_TIC_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "TIC_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_TIC_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "TIC_PENDING_2026-06-03T12-16-01Z",
       "ticker": "TIC",
       "company": "TIC Solutions, Inc.",
       "sector": "Industrials",
@@ -3384,7 +3384,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 439536000,
       "totalDebt": 125144000,
       "netCash": 314392000,
@@ -3432,7 +3432,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:11.869Z",
+      "financialFetchedAt": "2026-06-03T12:16:33.400Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -3455,8 +3455,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_JBLU_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "JBLU_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_JBLU_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "JBLU_PENDING_2026-06-03T12-16-01Z",
       "ticker": "JBLU",
       "company": "JetBlue Airways Corporation",
       "sector": "Industrials",
@@ -3477,7 +3477,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 2046000000,
       "totalDebt": 10255000000,
       "netCash": -8209000000,
@@ -3525,7 +3525,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:12.200Z",
+      "financialFetchedAt": "2026-06-03T12:16:33.541Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -3548,8 +3548,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_BBAI_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "BBAI_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_BBAI_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "BBAI_PENDING_2026-06-03T12-16-01Z",
       "ticker": "BBAI",
       "company": "BigBear.ai Holdings, Inc.",
       "sector": "Technology",
@@ -3570,7 +3570,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 87126000,
       "totalDebt": 24328000,
       "netCash": 62798000,
@@ -3618,7 +3618,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:12.337Z",
+      "financialFetchedAt": "2026-06-03T12:16:33.709Z",
       "hasFullTtmData": true,
       "growthSignal": 1,
       "netCashSignal": 1,
@@ -3641,8 +3641,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_NVCR_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "NVCR_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_NVCR_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "NVCR_PENDING_2026-06-03T12-16-01Z",
       "ticker": "NVCR",
       "company": "NovoCure Limited",
       "sector": "Healthcare",
@@ -3663,7 +3663,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 103390000,
       "totalDebt": 290000000,
       "netCash": -186610000,
@@ -3711,7 +3711,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:12.479Z",
+      "financialFetchedAt": "2026-06-03T12:16:33.867Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -3734,8 +3734,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_ASTH_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "ASTH_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_ASTH_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "ASTH_PENDING_2026-06-03T12-16-01Z",
       "ticker": "ASTH",
       "company": "Astrana Health, Inc.",
       "sector": "Healthcare",
@@ -3756,7 +3756,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 429474000,
       "totalDebt": 1078130000,
       "netCash": -648656000,
@@ -3804,7 +3804,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:12.618Z",
+      "financialFetchedAt": "2026-06-03T12:16:34.016Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -3827,8 +3827,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_GLOB_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "GLOB_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_GLOB_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "GLOB_PENDING_2026-06-03T12-16-01Z",
       "ticker": "GLOB",
       "company": "Globant S.A.",
       "sector": "Technology",
@@ -3849,7 +3849,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 243742000,
       "totalDebt": 473645000,
       "netCash": -229903000,
@@ -3897,7 +3897,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:12.932Z",
+      "financialFetchedAt": "2026-06-03T12:16:34.189Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -3920,8 +3920,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_NCNO_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "NCNO_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_NCNO_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "NCNO_PENDING_2026-06-03T12-16-01Z",
       "ticker": "NCNO",
       "company": "nCino, Inc.",
       "sector": "Technology",
@@ -3942,7 +3942,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 87590000,
       "totalDebt": 269371000,
       "netCash": -181781000,
@@ -3990,7 +3990,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:13.072Z",
+      "financialFetchedAt": "2026-06-03T12:16:34.360Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -4013,8 +4013,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_CNXN_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "CNXN_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_CNXN_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "CNXN_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CNXN",
       "company": "PC Connection, Inc.",
       "sector": "Technology",
@@ -4035,7 +4035,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 193221000,
       "totalDebt": 996000,
       "netCash": 192225000,
@@ -4083,7 +4083,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:13.228Z",
+      "financialFetchedAt": "2026-06-03T12:16:34.524Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -4106,8 +4106,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_OCUL_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "OCUL_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_OCUL_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "OCUL_PENDING_2026-06-03T12-16-01Z",
       "ticker": "OCUL",
       "company": "Ocular Therapeutix, Inc.",
       "sector": "Healthcare",
@@ -4128,7 +4128,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 737060000,
       "totalDebt": 76968000,
       "netCash": 660092000,
@@ -4176,7 +4176,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:13.367Z",
+      "financialFetchedAt": "2026-06-03T12:16:34.694Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -4199,8 +4199,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_CBZ_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "CBZ_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_CBZ_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "CBZ_PENDING_2026-06-03T12-16-01Z",
       "ticker": "CBZ",
       "company": "CBIZ, Inc.",
       "sector": "Industrials",
@@ -4221,7 +4221,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 56524000,
       "totalDebt": 1828502999,
       "netCash": -1771978999,
@@ -4269,7 +4269,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:13.506Z",
+      "financialFetchedAt": "2026-06-03T12:16:34.871Z",
       "hasFullTtmData": true,
       "growthSignal": 1,
       "netCashSignal": 0,
@@ -4292,8 +4292,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_EVCM_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "EVCM_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_EVCM_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "EVCM_PENDING_2026-06-03T12-16-01Z",
       "ticker": "EVCM",
       "company": "EverCommerce Inc.",
       "sector": "Technology",
@@ -4314,7 +4314,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 129730000,
       "totalDebt": 537204000,
       "netCash": -407474000,
@@ -4362,7 +4362,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:13.647Z",
+      "financialFetchedAt": "2026-06-03T12:16:35.019Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -4385,8 +4385,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_SGRY_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "SGRY_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_SGRY_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "SGRY_PENDING_2026-06-03T12-16-01Z",
       "ticker": "SGRY",
       "company": "Surgery Partners, Inc.",
       "sector": "Healthcare",
@@ -4407,7 +4407,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 239900000,
       "totalDebt": 4024800000,
       "netCash": -3784900000,
@@ -4455,7 +4455,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:13.793Z",
+      "financialFetchedAt": "2026-06-03T12:16:36.212Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 0,
@@ -4478,8 +4478,8 @@
       "balanceSheetRiskFlag": "YES"
     },
     {
-      "analysisId": "AN_STRA_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "STRA_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_STRA_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "STRA_PENDING_2026-06-03T12-16-01Z",
       "ticker": "STRA",
       "company": "Strategic Education, Inc.",
       "sector": "Consumer Defensive",
@@ -4500,7 +4500,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 140757000,
       "totalDebt": 109121000,
       "netCash": 31636000,
@@ -4548,7 +4548,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:14.017Z",
+      "financialFetchedAt": "2026-06-03T12:16:36.367Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,
@@ -4571,8 +4571,8 @@
       "balanceSheetRiskFlag": "NO"
     },
     {
-      "analysisId": "AN_LKFT_PENDING_2026-06-03T11-54-43Z",
-      "screeningId": "LKFT_PENDING_2026-06-03T11-54-43Z",
+      "analysisId": "AN_LKFT_PENDING_2026-06-03T12-16-01Z",
+      "screeningId": "LKFT_PENDING_2026-06-03T12-16-01Z",
       "ticker": "LKFT",
       "company": "Galapagos N.V. Sponsored ADR",
       "sector": "Healthcare",
@@ -4593,7 +4593,7 @@
       "coverageQualityFlag": "OK",
       "screeningDataSource": "FMP",
       "earningsDateSource": null,
-      "screeningFetchedAt": "2026-06-03T11:54:43.320Z",
+      "screeningFetchedAt": "2026-06-03T12:16:01.930Z",
       "cashAndEquivalents": 66805000,
       "totalDebt": 6435000,
       "netCash": 60370000,
@@ -4641,7 +4641,7 @@
         }
       ],
       "financialDataSource": "FMP",
-      "financialFetchedAt": "2026-06-03T11:55:14.167Z",
+      "financialFetchedAt": "2026-06-03T12:16:36.724Z",
       "hasFullTtmData": true,
       "growthSignal": 0,
       "netCashSignal": 1,

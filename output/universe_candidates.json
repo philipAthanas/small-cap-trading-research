@@ -1,6 +1,6 @@
 {
   "meta": {
-    "createdAt": "2026-06-03T11:54:42.760Z",
+    "createdAt": "2026-06-03T12:15:59.852Z",
     "source": "buildUniverse.js",
     "provider": "FMP",
     "endpoint": "/stable/company-screener",
@@ -1353,15 +1353,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "AEDMX",
-        "company": "American Century Emerging Markets Fund",
-        "marketCap": 1957572483,
-        "price": 20.95,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "TWMIX",
         "company": "American Century Emerging Markets Investor Class",
         "marketCap": 1957262592,
@@ -1675,6 +1666,15 @@
         "averageVolume": 121802,
         "avgDailyDollarVolume": 9866668.451599998,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "AEDMX",
+        "company": "American Century Emerging Markets Fund",
+        "marketCap": 1899639532,
+        "price": 20.95,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "OILGX",

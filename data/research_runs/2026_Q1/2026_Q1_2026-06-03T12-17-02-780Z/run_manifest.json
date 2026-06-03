@@ -1,0 +1,18 @@
+{
+  "runId": "2026_Q1_2026-06-03T12-17-02-780Z",
+  "researchPeriod": "2026_Q1",
+  "periodStart": "2026-01-01",
+  "periodEnd": "2026-03-31",
+  "earningsWindowStart": "2026-04-01",
+  "earningsWindowEnd": "2026-06-30",
+  "dataMode": "HISTORICAL_RESEARCH_SNAPSHOT",
+  "screeningDate": "2026-03-31",
+  "screeningDateMode": "EVENT_RELATIVE",
+  "screeningDateOffsetTradingDays": -20,
+  "measurementCutoffDate": "2026-07-29",
+  "measurementCutoffMode": "EARNINGS_WINDOW_END_PLUS_20_US_TRADING_DAYS",
+  "universeLimit": 200,
+  "createdAt": "2026-06-03T12:17:02.781Z",
+  "pipelineVersion": "P5_I59",
+  "notes": "Historical research snapshot. Not a trading simulation."
+}
