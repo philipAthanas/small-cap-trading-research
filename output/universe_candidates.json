@@ -1,12 +1,12 @@
 {
   "meta": {
-    "createdAt": "2026-06-04T10:30:17.422Z",
+    "createdAt": "2026-06-04T12:22:54.173Z",
     "source": "buildUniverse.js",
     "provider": "FMP",
     "endpoint": "/stable/company-screener",
-    "researchPeriod": "2025_Q3",
-    "periodStart": "2025-07-01",
-    "periodEnd": "2025-09-30",
+    "researchPeriod": "2025_Q2",
+    "periodStart": "2025-04-01",
+    "periodEnd": "2025-06-30",
     "filters": {
       "marketCapBands": [
         {
@@ -53,7 +53,7 @@
         "maximumMarketCap": 2000000000
       }
     },
-    "rowCountRaw": 3601,
+    "rowCountRaw": 3600,
     "rowCountAfterLocalFilters": 781,
     "rowCountOutput": 781,
     "duplicateCount": 0,
@@ -17255,9 +17255,9 @@
           "isActivelyTrading": true,
           "limit": 1000
         },
-        "rawRows": 509,
+        "rawRows": 508,
         "passedRows": 125,
-        "rejectedRows": 384
+        "rejectedRows": 383
       },
       {
         "bandName": "MCAP_1500M_1000M",
@@ -17269,9 +17269,9 @@
           "isActivelyTrading": true,
           "limit": 1000
         },
-        "rawRows": 745,
+        "rawRows": 746,
         "passedRows": 196,
-        "rejectedRows": 549
+        "rejectedRows": 550
       },
       {
         "bandName": "MCAP_1000M_700M",
@@ -17283,9 +17283,9 @@
           "isActivelyTrading": true,
           "limit": 1000
         },
-        "rawRows": 643,
+        "rawRows": 642,
         "passedRows": 131,
-        "rejectedRows": 512
+        "rejectedRows": 511
       },
       {
         "bandName": "MCAP_700M_500M",
@@ -17297,9 +17297,9 @@
           "isActivelyTrading": true,
           "limit": 1000
         },
-        "rawRows": 649,
+        "rawRows": 650,
         "passedRows": 130,
-        "rejectedRows": 519
+        "rejectedRows": 520
       },
       {
         "bandName": "MCAP_500M_400M",
@@ -17311,9 +17311,9 @@
           "isActivelyTrading": true,
           "limit": 1000
         },
-        "rawRows": 442,
+        "rawRows": 443,
         "passedRows": 93,
-        "rejectedRows": 349
+        "rejectedRows": 350
       },
       {
         "bandName": "MCAP_400M_300M",
@@ -17325,9 +17325,9 @@
           "isActivelyTrading": true,
           "limit": 1000
         },
-        "rawRows": 613,
+        "rawRows": 611,
         "passedRows": 106,
-        "rejectedRows": 507
+        "rejectedRows": 505
       }
     ],
     "duplicateCount": 0,
@@ -17776,7 +17776,7 @@
         "ticker": "XHLF",
         "company": "BondBloxx Bloomberg Six Month Target Duration US Treasury ETF",
         "universeBand": "MCAP_2000M_1500M",
-        "marketCap": 1916559414,
+        "marketCap": 1916312880,
         "price": 50.18,
         "averageVolume": 245482,
         "avgDailyDollarVolume": 12318286.76,
@@ -18523,16 +18523,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "GABUX",
-        "company": "Gabelli Utilities Fd Class AAA",
-        "universeBand": "MCAP_2000M_1500M",
-        "marketCap": 1835882479,
-        "price": 4.81,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "TCMSX",
         "company": "TCM Small Cap Growth Fund",
         "universeBand": "MCAP_2000M_1500M",
@@ -18693,6 +18683,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "GABUX",
+        "company": "Gabelli Utilities Fd Class AAA",
+        "universeBand": "MCAP_2000M_1500M",
+        "marketCap": 1816798462,
+        "price": 4.81,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "MCNVX",
         "company": "MainStay MacKay Convertible Fund Class I",
         "universeBand": "MCAP_2000M_1500M",
@@ -18720,6 +18720,16 @@
         "price": 33.83,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "DGS",
+        "company": "WisdomTree Emerging Markets SmallCap Dividend Fund",
+        "universeBand": "MCAP_2000M_1500M",
+        "marketCap": 1809752886,
+        "price": 65.34,
+        "averageVolume": 65212,
+        "avgDailyDollarVolume": 4260952.08,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -19110,16 +19120,6 @@
         "price": 5.61,
         "averageVolume": 759527,
         "avgDailyDollarVolume": 4260946.470000001,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "DGS",
-        "company": "WisdomTree Emerging Markets SmallCap Dividend Fund",
-        "universeBand": "MCAP_2000M_1500M",
-        "marketCap": 1745031002,
-        "price": 65.34,
-        "averageVolume": 65212,
-        "avgDailyDollarVolume": 4260952.08,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -19713,16 +19713,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "MTBA",
-        "company": "Simplify MBS ETF",
-        "universeBand": "MCAP_2000M_1500M",
-        "marketCap": 1667297465,
-        "price": 49.08,
-        "averageVolume": 91229,
-        "avgDailyDollarVolume": 4477519.32,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "SVSPX",
         "company": "State Street S&P 500 Index Fund Class N",
         "universeBand": "MCAP_2000M_1500M",
@@ -19741,16 +19731,6 @@
         "averageVolume": 224785,
         "avgDailyDollarVolume": 8094507.85,
         "universeFilterReason": "EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "PGTAX",
-        "company": "Putnam Global Technology A",
-        "universeBand": "MCAP_2000M_1500M",
-        "marketCap": 1665701544,
-        "price": 108.3,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "FSCOX",
@@ -19831,6 +19811,16 @@
         "averageVolume": 1180806,
         "avgDailyDollarVolume": 37100924.52,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "PGTAX",
+        "company": "Putnam Global Technology A",
+        "universeBand": "MCAP_2000M_1500M",
+        "marketCap": 1656780873,
+        "price": 108.3,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "TCNNF",
@@ -20583,6 +20573,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "MTBA",
+        "company": "Simplify MBS ETF",
+        "universeBand": "MCAP_2000M_1500M",
+        "marketCap": 1567288916,
+        "price": 49.08,
+        "averageVolume": 91229,
+        "avgDailyDollarVolume": 4477519.32,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "DTD",
         "company": "WisdomTree U.S. Total Dividend Fund",
         "universeBand": "MCAP_2000M_1500M",
@@ -20638,6 +20638,16 @@
         "universeBand": "MCAP_2000M_1500M",
         "marketCap": 1564868495,
         "price": 17.54,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "IFPUX",
+        "company": "Independent Franchise Partners US Equity Fund",
+        "universeBand": "MCAP_2000M_1500M",
+        "marketCap": 1564570367,
+        "price": 20.21,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -21113,16 +21123,6 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "IFPUX",
-        "company": "Independent Franchise Partners US Equity Fund",
-        "universeBand": "MCAP_2000M_1500M",
-        "marketCap": 1503149974,
-        "price": 20.21,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "HBIA",
         "company": "Hills Bancorporation",
         "universeBand": "MCAP_2000M_1500M",
@@ -21160,16 +21160,6 @@
         "price": 34.9045,
         "averageVolume": 81,
         "avgDailyDollarVolume": 2827.2644999999998,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "FFGCX",
-        "company": "Fidelity Global Commodity Stock Fund",
-        "universeBand": "MCAP_2000M_1500M",
-        "marketCap": 1501091317,
-        "price": 28.08,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -21238,6 +21228,16 @@
         "universeBand": "MCAP_1500M_1000M",
         "marketCap": 1495622482,
         "price": 34.38,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "MWEFX",
+        "company": "MFS Global Equity Fund Class A",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1494863337,
+        "price": 40.06,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -21343,16 +21343,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "MWEFX",
-        "company": "MFS Global Equity Fund Class A",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1485319002,
-        "price": 40.06,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "PWV",
         "company": "Invesco Large Cap Value ETF",
         "universeBand": "MCAP_1500M_1000M",
@@ -21391,6 +21381,16 @@
         "averageVolume": 209780,
         "avgDailyDollarVolume": 5261282.399999999,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "FFGCX",
+        "company": "Fidelity Global Commodity Stock Fund",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1481311990,
+        "price": 28.08,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "RODM",
@@ -21923,16 +21923,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "IVOV",
-        "company": "Vanguard S&P Mid-Cap 400 Value ETF",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1408849293,
-        "price": 110.18,
-        "averageVolume": 13115,
-        "avgDailyDollarVolume": 1445010.7000000002,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "FLDR",
         "company": "Fidelity Low Duration Bond Factor ETF",
         "universeBand": "MCAP_1500M_1000M",
@@ -22003,16 +21993,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "RYCCX",
-        "company": "Rydex NASDAQ-100 2x Strategy Fund",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1398669898,
-        "price": 634.52,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "WFGGX",
         "company": "WCM Focused Global Growth Fund - Investor Class",
         "universeBand": "MCAP_1500M_1000M",
@@ -22030,6 +22010,16 @@
         "price": 20.98,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "IVOV",
+        "company": "Vanguard S&P Mid-Cap 400 Value ETF",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1397873603,
+        "price": 110.18,
+        "averageVolume": 13115,
+        "avgDailyDollarVolume": 1445010.7000000002,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -22138,6 +22128,16 @@
         "universeBand": "MCAP_1500M_1000M",
         "marketCap": 1393710826,
         "price": 941.21,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "RYCCX",
+        "company": "Rydex NASDAQ-100 2x Strategy Fund",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1393710490,
+        "price": 634.52,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -22296,7 +22296,7 @@
         "ticker": "DVGR",
         "company": "DAC 3D Dividend Growth ETF",
         "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1381936363,
+        "marketCap": 1381936230,
         "price": 26.7332,
         "averageVolume": 589,
         "avgDailyDollarVolume": 15745.8548,
@@ -22903,6 +22903,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "QUERX",
+        "company": "AQR Large Cap Defensive Style Fund Class R6",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1306192249,
+        "price": 18.72,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "PYVAX",
         "company": "Payden Equity Income Fund Adviser Cl",
         "universeBand": "MCAP_1500M_1000M",
@@ -22968,16 +22978,6 @@
         "universeBand": "MCAP_1500M_1000M",
         "marketCap": 1301054445,
         "price": 20.94,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "QUERX",
-        "company": "AQR Large Cap Defensive Style Fund Class R6",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1298561809,
-        "price": 18.72,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -24083,6 +24083,16 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "BKIE",
+        "company": "BNY Mellon International Equity ETF",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1200159726,
+        "price": 99.57,
+        "averageVolume": 22349,
+        "avgDailyDollarVolume": 2225289.9299999997,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "EDIV",
         "company": "State Street SPDR S&P Emerging Markets Dividend ETF",
         "universeBand": "MCAP_1500M_1000M",
@@ -24111,16 +24121,6 @@
         "averageVolume": 861066,
         "avgDailyDollarVolume": 8782873.2,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "BKIE",
-        "company": "BNY Mellon International Equity ETF",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1196222032,
-        "price": 99.57,
-        "averageVolume": 22349,
-        "avgDailyDollarVolume": 2225289.9299999997,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "GINDX",
@@ -25203,6 +25203,16 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "PABFX",
+        "company": "PGIM Balanced Fund",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1101378685,
+        "price": 19.78,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "NWHZX",
         "company": "Nationwide Geneva Small Cap Growth Fund Class A",
         "universeBand": "MCAP_1500M_1000M",
@@ -25513,6 +25523,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "HNTVX",
+        "company": "Heartland Value Fund Insti Class Shs",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1076780919,
+        "price": 62.19,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "SIYYX",
         "company": "SEI Institutional Managed Trust High Yield Bond Fund Class Y",
         "universeBand": "MCAP_1500M_1000M",
@@ -25553,16 +25573,6 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "PABFX",
-        "company": "PGIM Balanced Fund",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1074606178,
-        "price": 19.78,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "PABCX",
         "company": "PGIM Balanced Fund- Class C",
         "universeBand": "MCAP_1500M_1000M",
@@ -25580,16 +25590,6 @@
         "price": 19.44,
         "averageVolume": 188130,
         "avgDailyDollarVolume": 3657247.2,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "HNTVX",
-        "company": "Heartland Value Fund Insti Class Shs",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1073845489,
-        "price": 62.19,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -25953,16 +25953,6 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
       },
       {
-        "ticker": "BOSOX",
-        "company": "Boston Trust Walden Small Cap Fund",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1042610869,
-        "price": 17.62,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "HILVX",
         "company": "Harbor Large Cap Value Fund",
         "universeBand": "MCAP_1500M_1000M",
@@ -25978,16 +25968,6 @@
         "universeBand": "MCAP_1500M_1000M",
         "marketCap": 1041808567,
         "price": 19.61,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "FJPNX",
-        "company": "Fidelity Japan Fund",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1041561106,
-        "price": 24.75,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -26048,6 +26028,26 @@
         "universeBand": "MCAP_1500M_1000M",
         "marketCap": 1039694327,
         "price": 21.45,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "BOSOX",
+        "company": "Boston Trust Walden Small Cap Fund",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1037877115,
+        "price": 17.62,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "FJPNX",
+        "company": "Fidelity Japan Fund",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1036931965,
+        "price": 24.75,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -26180,16 +26180,6 @@
         "price": 12.73,
         "averageVolume": 143437,
         "avgDailyDollarVolume": 1825953.01,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "SMDIX",
-        "company": "Hartford Schroders US MidCap Opportunities Fund",
-        "universeBand": "MCAP_1500M_1000M",
-        "marketCap": 1027339403,
-        "price": 21.9,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -26381,6 +26371,16 @@
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "SMDIX",
+        "company": "Hartford Schroders US MidCap Opportunities Fund",
+        "universeBand": "MCAP_1500M_1000M",
+        "marketCap": 1018426431,
+        "price": 21.9,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "HFDTX",
@@ -30473,6 +30473,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "SCHJ",
+        "company": "Schwab 1-5 Year Corporate Bond ETF",
+        "universeBand": "MCAP_1000M_700M",
+        "marketCap": 758393099,
+        "price": 24.57,
+        "averageVolume": 112054,
+        "avgDailyDollarVolume": 2753166.7800000003,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "RSMC",
         "company": "Rockefeller U.S. Small-Mid Cap ETF",
         "universeBand": "MCAP_1000M_700M",
@@ -30541,16 +30551,6 @@
         "averageVolume": 12842,
         "avgDailyDollarVolume": 552591.26,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
-      },
-      {
-        "ticker": "SCHJ",
-        "company": "Schwab 1-5 Year Corporate Bond ETF",
-        "universeBand": "MCAP_1000M_700M",
-        "marketCap": 755017009,
-        "price": 24.57,
-        "averageVolume": 112054,
-        "avgDailyDollarVolume": 2753166.7800000003,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "MCEM",
@@ -31203,16 +31203,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE"
       },
       {
-        "ticker": "FERIX",
-        "company": "Fidelity Advisor Emerging Asia Fund",
-        "universeBand": "MCAP_1000M_700M",
-        "marketCap": 725665375,
-        "price": 93.61,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "MYI",
         "company": "BlackRock MuniYield Quality Fund III, Inc.",
         "universeBand": "MCAP_1000M_700M",
@@ -31348,6 +31338,16 @@
         "universeBand": "MCAP_1000M_700M",
         "marketCap": 718301022,
         "price": 84.2,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "FERIX",
+        "company": "Fidelity Advisor Emerging Asia Fund",
+        "universeBand": "MCAP_1000M_700M",
+        "marketCap": 718300983,
+        "price": 93.61,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -31603,16 +31603,6 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_EXCHANGE"
       },
       {
-        "ticker": "FNJHX",
-        "company": "Fidelity  New Jersey Municipal Income Fund",
-        "universeBand": "MCAP_1000M_700M",
-        "marketCap": 705922889,
-        "price": 11.74,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "MAPIX",
         "company": "Matthews Asia Dividend Fund Investor Class",
         "universeBand": "MCAP_1000M_700M",
@@ -31683,6 +31673,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "FNJHX",
+        "company": "Fidelity  New Jersey Municipal Income Fund",
+        "universeBand": "MCAP_1000M_700M",
+        "marketCap": 705321590,
+        "price": 11.74,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "GDOT",
         "company": "Green Dot Corporation",
         "universeBand": "MCAP_1000M_700M",
@@ -31721,16 +31721,6 @@
         "averageVolume": 2493566,
         "avgDailyDollarVolume": 28277038.44,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "PFANX",
-        "company": "PIMCO Preferred and Capital Securities Fund Class A",
-        "universeBand": "MCAP_1000M_700M",
-        "marketCap": 703358873,
-        "price": 9.69,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "SPYU",
@@ -31951,6 +31941,16 @@
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "PFANX",
+        "company": "PIMCO Preferred and Capital Securities Fund Class A",
+        "universeBand": "MCAP_700M_500M",
+        "marketCap": 694203771,
+        "price": 9.69,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "PCKAX",
@@ -32573,6 +32573,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "SWYDX",
+        "company": "Schwab Target 2025 Index Fund Institutional Shares",
+        "universeBand": "MCAP_700M_500M",
+        "marketCap": 662612595,
+        "price": 16.22,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "FAMEX",
         "company": "FAM Dividend Focus Fund Investor",
         "universeBand": "MCAP_700M_500M",
@@ -32608,16 +32618,6 @@
         "universeBand": "MCAP_700M_500M",
         "marketCap": 661561098,
         "price": 63.5,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "SWYDX",
-        "company": "Schwab Target 2025 Index Fund Institutional Shares",
-        "universeBand": "MCAP_700M_500M",
-        "marketCap": 660982550,
-        "price": 16.22,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -32793,16 +32793,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "RSPG",
-        "company": "Invesco S&P 500 Equal Weight Energy ETF",
-        "universeBand": "MCAP_700M_500M",
-        "marketCap": 648833480,
-        "price": 106.35,
-        "averageVolume": 64242,
-        "avgDailyDollarVolume": 6832136.699999999,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "PFFFX",
         "company": "PFG Fidelity Institutional AM Equity Index Strategy Fund Class R",
         "universeBand": "MCAP_700M_500M",
@@ -32973,16 +32963,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
       },
       {
-        "ticker": "FBCVX",
-        "company": "Fidelity Blue Chip Value",
-        "universeBand": "MCAP_700M_500M",
-        "marketCap": 643201323,
-        "price": 29.98,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "PJUN",
         "company": "Innovator U.S. Equity Power Buffer ETF",
         "universeBand": "MCAP_700M_500M",
@@ -33011,6 +32991,16 @@
         "averageVolume": 345057,
         "avgDailyDollarVolume": 16069304.49,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
+      },
+      {
+        "ticker": "FBCVX",
+        "company": "Fidelity Blue Chip Value",
+        "universeBand": "MCAP_700M_500M",
+        "marketCap": 640626791,
+        "price": 29.98,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "BAEIX",
@@ -33311,6 +33301,16 @@
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "RSPG",
+        "company": "Invesco S&P 500 Equal Weight Energy ETF",
+        "universeBand": "MCAP_700M_500M",
+        "marketCap": 632209380,
+        "price": 106.35,
+        "averageVolume": 64242,
+        "avgDailyDollarVolume": 6832136.699999999,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
       },
       {
         "ticker": "IBMP",
@@ -35256,7 +35256,7 @@
         "ticker": "BIASX",
         "company": "Brown Advisory Small-Cap Growth Fd Investor Shs",
         "universeBand": "MCAP_700M_500M",
-        "marketCap": 560254188,
+        "marketCap": 560518963,
         "price": 21.16,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
@@ -35423,6 +35423,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "AGZ",
+        "company": "iShares Agency Bond ETF",
+        "universeBand": "MCAP_700M_500M",
+        "marketCap": 552489160,
+        "price": 108.78,
+        "averageVolume": 13333,
+        "avgDailyDollarVolume": 1450363.74,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "EWN",
         "company": "iShares MSCI Netherlands ETF",
         "universeBand": "MCAP_700M_500M",
@@ -35520,16 +35530,6 @@
         "price": 15.73,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "AGZ",
-        "company": "iShares Agency Bond ETF",
-        "universeBand": "MCAP_700M_500M",
-        "marketCap": 550526769,
-        "price": 108.78,
-        "averageVolume": 13333,
-        "avgDailyDollarVolume": 1450363.74,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -35943,16 +35943,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "ARYCX",
-        "company": "American Century Real Estate Fund",
-        "universeBand": "MCAP_700M_500M",
-        "marketCap": 534326192,
-        "price": 27.29,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER"
-      },
-      {
         "ticker": "SFLO",
         "company": "VictoryShares Small Cap Free Cash Flow ETF",
         "universeBand": "MCAP_700M_500M",
@@ -36001,6 +35991,16 @@
         "averageVolume": 23316,
         "avgDailyDollarVolume": 1815383.76,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "ARYCX",
+        "company": "American Century Real Estate Fund",
+        "universeBand": "MCAP_700M_500M",
+        "marketCap": 532564023,
+        "price": 27.29,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER"
       },
       {
         "ticker": "REACX",
@@ -36361,16 +36361,6 @@
         "averageVolume": 409377,
         "avgDailyDollarVolume": 7765881.6899999995,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "NXTG",
-        "company": "First Trust Indxx NextG ETF",
-        "universeBand": "MCAP_700M_500M",
-        "marketCap": 521241348,
-        "price": 166.2013,
-        "averageVolume": 25301,
-        "avgDailyDollarVolume": 4205059.0913,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "DMBS",
@@ -36933,6 +36923,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "BTCO",
+        "company": "Invesco Galaxy Bitcoin ETF",
+        "universeBand": "MCAP_700M_500M",
+        "marketCap": 501873772,
+        "price": 65.03,
+        "averageVolume": 113330,
+        "avgDailyDollarVolume": 7369849.9,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
+      },
+      {
         "ticker": "VALIX",
         "company": "Value Line Capital Appreciation Fund, Inc. Investor Class",
         "universeBand": "MCAP_700M_500M",
@@ -37053,6 +37053,16 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "NXTG",
+        "company": "First Trust Indxx NextG ETF",
+        "universeBand": "MCAP_500M_400M",
+        "marketCap": 496488490,
+        "price": 166.2013,
+        "averageVolume": 25301,
+        "avgDailyDollarVolume": 4205059.0913,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "DBIN",
         "company": "Dacotah Banks, Inc.",
         "universeBand": "MCAP_500M_400M",
@@ -37090,16 +37100,6 @@
         "price": 8.83,
         "averageVolume": 146981,
         "avgDailyDollarVolume": 1297842.23,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "CCSGX",
-        "company": "Conestoga SMid Cap Fund Institutional Class",
-        "universeBand": "MCAP_500M_400M",
-        "marketCap": 495422020,
-        "price": 22.47,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -37318,6 +37318,16 @@
         "universeBand": "MCAP_500M_400M",
         "marketCap": 489570374,
         "price": 20.94,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "CCSGX",
+        "company": "Conestoga SMid Cap Fund Institutional Class",
+        "universeBand": "MCAP_500M_400M",
+        "marketCap": 489334942,
+        "price": 22.47,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
@@ -37623,6 +37633,26 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "JPRE",
+        "company": "JPMorgan Realty Income ETF",
+        "universeBand": "MCAP_500M_400M",
+        "marketCap": 484587516,
+        "price": 50.77,
+        "averageVolume": 12101,
+        "avgDailyDollarVolume": 614367.77,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "HYGH",
+        "company": "iShares Interest Rate Hedged High Yield Bond ETF",
+        "universeBand": "MCAP_500M_400M",
+        "marketCap": 484150777,
+        "price": 86.27,
+        "averageVolume": 39663,
+        "avgDailyDollarVolume": 3421727.01,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "UMI",
         "company": "USCF Midstream Energy Income Fund",
         "universeBand": "MCAP_500M_400M",
@@ -37650,16 +37680,6 @@
         "price": 9.67,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "HYGH",
-        "company": "iShares Interest Rate Hedged High Yield Bond ETF",
-        "universeBand": "MCAP_500M_400M",
-        "marketCap": 482126193,
-        "price": 86.27,
-        "averageVolume": 39663,
-        "avgDailyDollarVolume": 3421727.01,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -37851,16 +37871,6 @@
         "averageVolume": 26568,
         "avgDailyDollarVolume": 1124402.9256,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
-      },
-      {
-        "ticker": "JPRE",
-        "company": "JPMorgan Realty Income ETF",
-        "universeBand": "MCAP_500M_400M",
-        "marketCap": 476656379,
-        "price": 50.77,
-        "averageVolume": 12101,
-        "avgDailyDollarVolume": 614367.77,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "BGIG",
@@ -38353,16 +38363,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "BTCO",
-        "company": "Invesco Galaxy Bitcoin ETF",
-        "universeBand": "MCAP_500M_400M",
-        "marketCap": 459552898,
-        "price": 65.03,
-        "averageVolume": 113330,
-        "avgDailyDollarVolume": 7369849.9,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
-      },
-      {
         "ticker": "CPTNX",
         "company": "American Century Government Bond Investor Class",
         "universeBand": "MCAP_500M_400M",
@@ -38663,16 +38663,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "NBOS",
-        "company": "Neuberger Berman Option Strategy ETF",
-        "universeBand": "MCAP_500M_400M",
-        "marketCap": 448940391,
-        "price": 28.02,
-        "averageVolume": 42835.7979,
-        "avgDailyDollarVolume": 1200259.0571579998,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "ICLO",
         "company": "Invesco AAA CLO Floating Rate Note ETF",
         "universeBand": "MCAP_500M_400M",
@@ -38681,6 +38671,16 @@
         "averageVolume": 126870,
         "avgDailyDollarVolume": 3246603.3,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
+      },
+      {
+        "ticker": "NBOS",
+        "company": "Neuberger Berman Option Strategy ETF",
+        "universeBand": "MCAP_500M_400M",
+        "marketCap": 448398652,
+        "price": 28.02,
+        "averageVolume": 42835.7979,
+        "avgDailyDollarVolume": 1200259.0571579998,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "OBT",
@@ -40213,16 +40213,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "SSAGX",
-        "company": "Virtus Seix U.S. Government Securities Ultra Short Bond Fund Class A",
-        "universeBand": "MCAP_500M_400M",
-        "marketCap": 408544665,
-        "price": 9.92,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "CNND",
         "company": "Canandaigua National Corporation",
         "universeBand": "MCAP_500M_400M",
@@ -40250,6 +40240,16 @@
         "price": 35.1127,
         "averageVolume": 161,
         "avgDailyDollarVolume": 5653.1447,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "SSAGX",
+        "company": "Virtus Seix U.S. Government Securities Ultra Short Bond Fund Class A",
+        "universeBand": "MCAP_500M_400M",
+        "marketCap": 408132826,
+        "price": 9.92,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -40450,6 +40450,16 @@
         "price": 17.51,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "GQRE",
+        "company": "FlexShares Global Quality Real Estate Index Fund",
+        "universeBand": "MCAP_500M_400M",
+        "marketCap": 401417717,
+        "price": 63.1,
+        "averageVolume": 9323,
+        "avgDailyDollarVolume": 588281.3,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -41163,6 +41173,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "PRCPX",
+        "company": "T. Rowe Price Credit Opportunities Fund, Inc.",
+        "universeBand": "MCAP_400M_300M",
+        "marketCap": 386578748,
+        "price": 7.99,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "XBB",
         "company": "BondBloxx BB Rated USD High Yield Corporate Bond ETF",
         "universeBand": "MCAP_400M_300M",
@@ -41191,16 +41211,6 @@
         "averageVolume": 5333,
         "avgDailyDollarVolume": 143884.34,
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "PRCPX",
-        "company": "T. Rowe Price Credit Opportunities Fund, Inc.",
-        "universeBand": "MCAP_400M_300M",
-        "marketCap": 386095529,
-        "price": 7.99,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "WENN",
@@ -41363,16 +41373,6 @@
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "NJTFX",
-        "company": "New Jersey Tax-Free Bond Fund",
-        "universeBand": "MCAP_400M_300M",
-        "marketCap": 382158228,
-        "price": 11.47,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "PFL",
         "company": "PIMCO Income Strategy Fund",
         "universeBand": "MCAP_400M_300M",
@@ -41400,6 +41400,16 @@
         "price": 55.9751,
         "averageVolume": 35538,
         "avgDailyDollarVolume": 1989243.1038,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "NJTFX",
+        "company": "New Jersey Tax-Free Bond Fund",
+        "universeBand": "MCAP_400M_300M",
+        "marketCap": 381491867,
+        "price": 11.47,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
@@ -41533,16 +41543,6 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
-        "ticker": "GQRE",
-        "company": "FlexShares Global Quality Real Estate Index Fund",
-        "universeBand": "MCAP_400M_300M",
-        "marketCap": 377421671,
-        "price": 63.1,
-        "averageVolume": 9323,
-        "avgDailyDollarVolume": 588281.3,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
         "ticker": "GCBLX",
         "company": "Green Century Balanced Fund",
         "universeBand": "MCAP_400M_300M",
@@ -41636,7 +41636,7 @@
         "ticker": "GSXCX",
         "company": "abrdn U.S. Small Cap Equity Fund",
         "universeBand": "MCAP_400M_300M",
-        "marketCap": 374792186,
+        "marketCap": 374329184,
         "price": 32.38,
         "averageVolume": 0,
         "avgDailyDollarVolume": 0,
@@ -41933,6 +41933,16 @@
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
+        "ticker": "MYIMX",
+        "company": "Victory Integrity Mid-Cap Value Fund",
+        "universeBand": "MCAP_400M_300M",
+        "marketCap": 365768966,
+        "price": 27.13,
+        "averageVolume": 0,
+        "avgDailyDollarVolume": 0,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
         "ticker": "DJAN",
         "company": "FT Vest U.S. Equity Deep Buffer ETF - January",
         "universeBand": "MCAP_400M_300M",
@@ -42051,16 +42061,6 @@
         "averageVolume": 53075,
         "avgDailyDollarVolume": 2772107.25,
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "MYIMX",
-        "company": "Victory Integrity Mid-Cap Value Fund",
-        "universeBand": "MCAP_400M_300M",
-        "marketCap": 363840484,
-        "price": 27.13,
-        "averageVolume": 0,
-        "avgDailyDollarVolume": 0,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "NCBGX",
@@ -42291,16 +42291,6 @@
         "averageVolume": 2,
         "avgDailyDollarVolume": 20.32,
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
-      },
-      {
-        "ticker": "IAK",
-        "company": "iShares U.S. Insurance ETF",
-        "universeBand": "MCAP_400M_300M",
-        "marketCap": 358317152,
-        "price": 127.97,
-        "averageVolume": 27447,
-        "avgDailyDollarVolume": 3512392.59,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "JPIN",
@@ -42611,6 +42601,16 @@
         "averageVolume": 1,
         "avgDailyDollarVolume": 9.985,
         "universeFilterReason": "LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
+      },
+      {
+        "ticker": "IAK",
+        "company": "iShares U.S. Insurance ETF",
+        "universeBand": "MCAP_400M_300M",
+        "marketCap": 351909694,
+        "price": 127.97,
+        "averageVolume": 27447,
+        "avgDailyDollarVolume": 3512392.59,
+        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "PAII",
@@ -45281,16 +45281,6 @@
         "averageVolume": 6105,
         "avgDailyDollarVolume": 359767.65,
         "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR;EXCLUDED_EXCHANGE"
-      },
-      {
-        "ticker": "BSMQ",
-        "company": "Invesco BulletShares 2026 Municipal Bond ETF",
-        "universeBand": "MCAP_400M_300M",
-        "marketCap": 303713595,
-        "price": 23.545,
-        "averageVolume": 67875,
-        "avgDailyDollarVolume": 1598116.875,
-        "universeFilterReason": "EXCLUDED_SECURITY_TYPE;LIQUIDITY_BELOW_MINIMUM_IN_SCREENER;EXCLUDED_SECTOR"
       },
       {
         "ticker": "EMEAX",
