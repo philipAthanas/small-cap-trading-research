@@ -20,7 +20,7 @@ export const config = {
         screeningDateOffsetTradingDays: -20,
 
         // Neue I59-Archivierungs-/Vollständigkeitslogik:
-        measurementCutoffDate: "2026-04-30",
+        measurementCutoffDate: "2026-07-30",
         measurementCutoffMode: "PERIOD_END_PLUS_21_US_TRADING_DAYS",
     },
 
@@ -38,31 +38,37 @@ export const config = {
                 name: "MCAP_2000M_1500M",
                 marketCapMin: 1_500_000_000,
                 marketCapMax: 2_000_000_000,
-                limit: 200,
+                limit: 1000,
             },
             {
                 name: "MCAP_1500M_1000M",
                 marketCapMin: 1_000_000_000,
                 marketCapMax: 1_500_000_000,
-                limit: 200,
+                limit: 1000,
             },
             {
                 name: "MCAP_1000M_700M",
                 marketCapMin: 700_000_000,
                 marketCapMax: 1_000_000_000,
-                limit: 200,
+                limit: 1000,
             },
             {
                 name: "MCAP_700M_500M",
                 marketCapMin: 500_000_000,
                 marketCapMax: 700_000_000,
-                limit: 200,
+                limit: 1000,
             },
             {
-                name: "MCAP_500M_300M",
-                marketCapMin: 300_000_000,
+                name: "MCAP_500M_400M",
+                marketCapMin: 400_000_000,
                 marketCapMax: 500_000_000,
-                limit: 200,
+                limit: 1000,
+            },
+            {
+                name: "MCAP_400M_300M",
+                marketCapMin: 300_000_000,
+                marketCapMax: 400_000_000,
+                limit: 1000,
             },
         ],
     },
