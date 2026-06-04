@@ -6,6 +6,11 @@ const DATABASE_PATH = "data/research.duckdb";
 
 const RESEARCH_RUNS_ROOT = "data/research_runs";
 const MANIFEST_FILE = "run_manifest.json";
+const FORCE_IMPORT = process.argv.includes("--force");
+
+if (FORCE_IMPORT) {
+    console.log("Force-Modus aktiv: vorhandene Runs werden neu importiert.");
+}
 
 const STAGE_FILES = [
     {
@@ -268,7 +273,13 @@ function getRowsFromStageJson(stageJson, stageFile) {
     throw new Error(`Unsupported dataPath: ${stageFile.dataPath}`);
 }
 
-async function importStageFile({ connection, runFolder, manifest, stageFile }) {
+async function importStageFile({
+    connection,
+    runFolder,
+    manifest,
+    stageFile,
+    force = false,
+}) {
     const stagePath = path.join(runFolder, stageFile.fileName);
     const stageJson = JSON.parse(await fs.readFile(stagePath, "utf8"));
 
@@ -285,13 +296,15 @@ async function importStageFile({ connection, runFolder, manifest, stageFile }) {
 
     await addMissingColumns(connection, stageFile.tableName, columnDefinitions);
 
-    await connection.run(
-        `
+    if (force) {
+        await connection.run(
+            `
         DELETE FROM ${quoteIdentifier(stageFile.tableName)}
         WHERE run_id = ? AND source_file = ?;
         `,
-        [manifest.runId, stageFile.fileName],
-    );
+            [manifest.runId, stageFile.fileName],
+        );
+    }
 
     const insertSql = buildInsertSql(stageFile.tableName, columnDefinitions);
 
@@ -323,7 +336,11 @@ async function importStageFile({ connection, runFolder, manifest, stageFile }) {
     );
 }
 
-async function importResearchRunManifest({ connection, manifest }) {
+async function importResearchRunManifest({
+    connection,
+    manifest,
+    force = false,
+}) {
     const tableName = "research_runs";
     const importedAt = new Date().toISOString();
 
@@ -336,13 +353,15 @@ async function importResearchRunManifest({ connection, manifest }) {
     await createTableIfMissing(connection, tableName, columnDefinitions);
     await addMissingColumns(connection, tableName, columnDefinitions);
 
-    await connection.run(
-        `
+    if (force) {
+        await connection.run(
+            `
         DELETE FROM ${quoteIdentifier(tableName)}
         WHERE run_id = ?;
         `,
-        [manifest.runId],
-    );
+            [manifest.runId],
+        );
+    }
 
     const insertSql = buildInsertSql(tableName, columnDefinitions);
 
@@ -403,10 +422,21 @@ async function importResearchRunFolder({ connection, runFolder }) {
     const manifestPath = path.join(runFolder, MANIFEST_FILE);
     const manifest = JSON.parse(await fs.readFile(manifestPath, "utf8"));
 
+    const alreadyImported = await researchRunExists(connection, manifest.runId);
+
+    if (alreadyImported && !FORCE_IMPORT) {
+        console.log(
+            `Überspringe bereits importierten Research Run: ${manifest.runId}`,
+        );
+
+        return {
+            status: "SKIPPED",
+            runId: manifest.runId,
+        };
+    }
+
     console.log("");
     console.log(`Importiere Research Run: ${manifest.runId}`);
-
-    await importResearchRunManifest({ connection, manifest });
 
     for (const stageFile of STAGE_FILES) {
         await importStageFile({
@@ -414,10 +444,41 @@ async function importResearchRunFolder({ connection, runFolder }) {
             runFolder,
             manifest,
             stageFile,
+            force: FORCE_IMPORT,
         });
     }
 
+    await importResearchRunManifest({
+        connection,
+        manifest,
+        force: FORCE_IMPORT,
+    });
+
     console.log(`Research Run abgeschlossen: ${manifest.runId}`);
+
+    return {
+        status: "IMPORTED",
+        runId: manifest.runId,
+    };
+}
+
+async function researchRunExists(connection, runId) {
+    const exists = await tableExists(connection, "research_runs");
+
+    if (!exists) {
+        return false;
+    }
+
+    const result = await connection.runAndReadAll(
+        `
+        SELECT COUNT(*) AS run_count
+        FROM research_runs
+        WHERE run_id = ?;
+        `,
+        [runId],
+    );
+
+    return Number(result.getRows()[0][0]) > 0;
 }
 
 async function main() {
@@ -437,11 +498,22 @@ async function main() {
     const instance = await DuckDBInstance.create(DATABASE_PATH);
     const connection = await instance.connect();
 
+    let importedCount = 0;
+    let skippedCount = 0;
+
     for (const runFolder of runFolders) {
-        await importResearchRunFolder({
+        const result = await importResearchRunFolder({
             connection,
             runFolder,
         });
+
+        if (result.status === "IMPORTED") {
+            importedCount += 1;
+        }
+
+        if (result.status === "SKIPPED") {
+            skippedCount += 1;
+        }
     }
 
     connection.closeSync();
@@ -449,6 +521,9 @@ async function main() {
 
     console.log("");
     console.log("Alle Research Runs importiert.");
+
+    console.log(`Imported: ${importedCount}`);
+    console.log(`Skipped: ${skippedCount}`);
 }
 
 main().catch((error) => {
