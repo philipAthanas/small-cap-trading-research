@@ -18,6 +18,7 @@
 
 import ExcelJS from "exceljs";
 import fs from "node:fs/promises";
+import path from "node:path";
 import { config } from "../config.js";
 
 const OUTPUT_EXCEL_PATH = config.excel.outputPath;
@@ -643,6 +644,22 @@ function createSheet(workbook, sheetConfig, rows) {
     ];
 }
 
+async function writeResearchPeriodExcelCopy(workbook) {
+    const researchPeriod = config.research.researchPeriod;
+    const year = researchPeriod.split("_")[0];
+
+    const excelOutputDir = path.join("output", "excel", year);
+    const excelOutputPath = path.join(
+        excelOutputDir,
+        `small-caps_${researchPeriod}.xlsx`,
+    );
+
+    await fs.mkdir(excelOutputDir, { recursive: true });
+    await workbook.xlsx.writeFile(excelOutputPath);
+
+    console.log(`Excel-Kontrolldatei geschrieben: ${excelOutputPath}`);
+}
+
 async function main() {
     const importRawScreeningRows = await readDataArray(
         INPUTS.importRawScreening,
@@ -667,8 +684,9 @@ async function main() {
     createSheet(workbook, SHEETS.prePostCombined, prePostCombinedRows);
 
     await workbook.xlsx.writeFile(OUTPUT_EXCEL_PATH);
-
     console.log(`Workbook geschrieben: ${OUTPUT_EXCEL_PATH}`);
+    await writeResearchPeriodExcelCopy(workbook);
+
     console.log(
         `Import_Raw_Screening Zeilen: ${importRawScreeningRows.length}`,
     );

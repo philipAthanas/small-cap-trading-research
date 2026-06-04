@@ -1,27 +1,21 @@
 export const config = {
     research: {
-        researchPeriod: "2026_Q1",
-        periodStart: "2026-01-01",
-        periodEnd: "2026-03-31",
-
-        // Berichtssaison-Fenster für das untersuchte Quartal.
-        // Für 2026_Q1 liegen die Earnings typischerweise im Folgequartal.
-        earningsWindowStart: "2026-04-01",
-        earningsWindowEnd: "2026-06-30",
-
         dataMode: "HISTORICAL_RESEARCH_SNAPSHOT",
 
-        // Für historischen Snapshot:
-        screeningDate: "2026-03-31",
+        researchPeriod: "2025_Q4",
 
-        // Bestehende Pipeline-Felder: vorerst behalten.
-        // Achtung: Für historische Snapshot-Archivierung nicht führend.
+        periodStart: "2025-10-01",
+        periodEnd: "2025-12-31",
+
+        earningsWindowStart: "2026-01-01",
+        earningsWindowEnd: "2026-03-31",
+
+        screeningDate: "2025-12-31",
         screeningDateMode: "EVENT_RELATIVE",
         screeningDateOffsetTradingDays: -20,
 
-        // Neue I59-Archivierungs-/Vollständigkeitslogik:
-        measurementCutoffDate: "2026-07-30",
-        measurementCutoffMode: "PERIOD_END_PLUS_21_US_TRADING_DAYS",
+        measurementCutoffDate: "2026-04-29",
+        measurementCutoffMode: "EARNINGS_WINDOW_END_PLUS_20_US_TRADING_DAYS",
     },
 
     universe: {
