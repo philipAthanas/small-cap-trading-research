@@ -1,38 +1,38 @@
 {
   "providers": {
     "fmp": {
-      "windowStartedAtMs": 1780917718858,
-      "requestCountInWindow": 63,
-      "totalRequests": 75666,
+      "windowStartedAtMs": 1780923322587,
+      "requestCountInWindow": 65,
+      "totalRequests": 80543,
       "waits": 0,
-      "lastRequestAtMs": 1780917735249,
+      "lastRequestAtMs": 1780923339347,
       "requestsByStep": {
-        "Build Universe": 95,
-        "Fetch Screening Raw Data": 23742,
-        "Build Candidate Score": 35610,
-        "Build Pre-Earnings Behavior": 8106,
-        "Build Post-Earnings Behavior": 8097,
+        "Build Universe": 101,
+        "Fetch Screening Raw Data": 25292,
+        "Build Candidate Score": 37935,
+        "Build Pre-Earnings Behavior": 8604,
+        "Build Post-Earnings Behavior": 8595,
         "UNKNOWN_PIPELINE_STEP": 16
       },
       "requestsByScript": {
-        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\universe\\buildUniverse.js": 111,
-        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\screening\\fetchScreeningData.js": 23742,
-        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\preEventCandidateScore\\buildCandidateScore.js": 35610,
-        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\preEarnings\\buildPreEarningsBehavior.js": 8106,
-        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\postEarnings\\buildPostEarningsBehavior.js": 8097
+        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\universe\\buildUniverse.js": 117,
+        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\screening\\fetchScreeningData.js": 25292,
+        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\preEventCandidateScore\\buildCandidateScore.js": 37935,
+        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\preEarnings\\buildPreEarningsBehavior.js": 8604,
+        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\postEarnings\\buildPostEarningsBehavior.js": 8595
       }
     },
     "earningsApi": {
-      "windowStartedAtMs": 1780917454335,
-      "requestCountInWindow": 9,
-      "totalRequests": 8944,
+      "windowStartedAtMs": 1780923048875,
+      "requestCountInWindow": 12,
+      "totalRequests": 9526,
       "waits": 0,
-      "lastRequestAtMs": 1780917476614,
+      "lastRequestAtMs": 1780923079947,
       "requestsByStep": {
-        "Resolve Earnings Dates": 8944
+        "Resolve Earnings Dates": 9526
       },
       "requestsByScript": {
-        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\earningsDate\\buildEarningsDateResolution.js": 8944
+        "C:\\Users\\athan\\Documents\\Trading\\small-cap-trading-app\\src\\analysis\\earningsDate\\buildEarningsDateResolution.js": 9526
       }
     }
   }

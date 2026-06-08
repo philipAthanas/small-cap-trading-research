@@ -1,15 +1,15 @@
 export const config = {
     research: {
         dataMode: "HISTORICAL_RESEARCH_SNAPSHOT",
-        researchPeriod: "2022_Q1",
-        periodStart: "2022-01-01",
-        periodEnd: "2022-03-31",
-        earningsWindowStart: "2022-04-01",
-        earningsWindowEnd: "2022-06-30",
-        screeningDate: "2022-03-31",
+        researchPeriod: "2021_Q4",
+        periodStart: "2021-10-01",
+        periodEnd: "2021-12-31",
+        earningsWindowStart: "2022-01-01",
+        earningsWindowEnd: "2022-03-31",
+        screeningDate: "2021-12-31",
         screeningDateMode: "EVENT_RELATIVE",
         screeningDateOffsetTradingDays: -20,
-        measurementCutoffDate: "2022-07-29",
+        measurementCutoffDate: "2022-04-29",
         measurementCutoffMode: "EARNINGS_WINDOW_END_PLUS_20_US_TRADING_DAYS",
     },
 
