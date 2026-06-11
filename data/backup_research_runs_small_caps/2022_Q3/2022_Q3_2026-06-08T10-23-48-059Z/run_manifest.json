@@ -1,0 +1,18 @@
+{
+  "runId": "2022_Q3_2026-06-08T10-23-48-059Z",
+  "researchPeriod": "2022_Q3",
+  "periodStart": "2022-07-01",
+  "periodEnd": "2022-09-30",
+  "earningsWindowStart": "2022-10-01",
+  "earningsWindowEnd": "2022-12-31",
+  "dataMode": "HISTORICAL_RESEARCH_SNAPSHOT",
+  "screeningDate": "2022-09-30",
+  "screeningDateMode": "EVENT_RELATIVE",
+  "screeningDateOffsetTradingDays": -20,
+  "measurementCutoffDate": "2023-02-01",
+  "measurementCutoffMode": "EARNINGS_WINDOW_END_PLUS_20_US_TRADING_DAYS",
+  "universeLimit": 200,
+  "createdAt": "2026-06-08T10:23:48.059Z",
+  "pipelineVersion": "P5_I59",
+  "notes": "Historical research snapshot. Not a trading simulation."
+}

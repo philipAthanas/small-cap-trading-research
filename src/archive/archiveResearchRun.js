@@ -19,8 +19,7 @@ function buildRunId() {
 function buildResearchRunDir(runId) {
     return path.join(
         projectRoot,
-        "data",
-        "research_runs",
+        config.storage.researchRunsRoot,
         config.research.researchPeriod,
         runId,
     );
@@ -49,6 +48,9 @@ function buildRunManifest() {
 
         dataMode: config.research.dataMode ?? "HISTORICAL_RESEARCH_SNAPSHOT",
 
+        universeSegment: config.research.universeSegment ?? null,
+        researchObjective: config.research.researchObjective ?? null,
+
         screeningDate: config.research.screeningDate ?? null,
         screeningDateMode: config.research.screeningDateMode ?? null,
         screeningDateOffsetTradingDays:
@@ -64,34 +66,32 @@ function buildRunManifest() {
     };
 }
 
-const outputFilesToArchive = [
-    "universe_candidates.json",
-    "import_raw_screening.json",
-    "screening.json",
-    "pre_event_candidate_score.json",
-    "earnings_date_resolution.json",
-    "historical_pre_event_price_behavior.json",
-    "historical_post_event_price_behavior.json",
-    "pre_post_behavior_preview.json",
-    "small_cap_v26_written.xlsx",
+const filesToArchive = [
+    config.universe.outputPath,
+    "output/import_raw_screening.json",
+    "output/screening.json",
+    "output/pre_event_candidate_score.json",
+    "output/earnings_date_resolution.json",
+    "output/historical_pre_event_price_behavior.json",
+    "output/historical_post_event_price_behavior.json",
+    "output/pre_post_behavior_preview.json",
+    config.excel.outputPath,
 ];
 
 async function copyOutputFiles(runDir) {
-    const outputDir = path.join(projectRoot, "output");
-
     const copiedFiles = [];
     const missingFiles = [];
 
-    for (const fileName of outputFilesToArchive) {
-        const sourcePath = path.join(outputDir, fileName);
-        const targetPath = path.join(runDir, fileName);
+    for (const filePath of filesToArchive) {
+        const sourcePath = path.join(projectRoot, filePath);
+        const targetPath = path.join(runDir, path.basename(filePath));
 
         try {
             await fs.copyFile(sourcePath, targetPath);
-            copiedFiles.push(fileName);
+            copiedFiles.push(filePath);
         } catch (error) {
             if (error.code === "ENOENT") {
-                missingFiles.push(fileName);
+                missingFiles.push(filePath);
             } else {
                 throw error;
             }

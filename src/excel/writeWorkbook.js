@@ -648,10 +648,12 @@ async function writeResearchPeriodExcelCopy(workbook) {
     const researchPeriod = config.research.researchPeriod;
     const year = researchPeriod.split("_")[0];
 
+    const excelControlFilePrefix = config.excel.controlFilePrefix ?? "research";
+
     const excelOutputDir = path.join("output", "excel", year);
     const excelOutputPath = path.join(
         excelOutputDir,
-        `small-caps_${researchPeriod}.xlsx`,
+        `${excelControlFilePrefix}_${researchPeriod}.xlsx`,
     );
 
     await fs.mkdir(excelOutputDir, { recursive: true });

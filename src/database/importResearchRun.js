@@ -1,10 +1,16 @@
 import { DuckDBInstance } from "@duckdb/node-api";
 import fs from "fs/promises";
 import path from "path";
+import { config } from "../config.js";
 
-const DATABASE_PATH = "data/research.duckdb";
+const DATABASE_PATH = config.storage.databasePath;
+const RESEARCH_RUNS_ROOT = config.storage.researchRunsRoot;
 
-const RESEARCH_RUNS_ROOT = "data/research_runs";
+// const DATABASE_PATH = "data/research.duckdb";
+// const DATABASE_PATH = "data/research_mid_caps.duckdb";
+// const RESEARCH_RUNS_ROOT = "data/research_runs";
+// const RESEARCH_RUNS_ROOT = "data/research_runs_mid_caps";
+
 const MANIFEST_FILE = "run_manifest.json";
 const FORCE_IMPORT = process.argv.includes("--force");
 

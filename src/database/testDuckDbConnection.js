@@ -1,8 +1,9 @@
 import { DuckDBInstance } from "@duckdb/node-api";
 import fs from "fs/promises";
 import path from "path";
+import { config } from "../config.js";
 
-const DATABASE_PATH = "data/research.duckdb";
+const DATABASE_PATH = config.storage.databasePath;
 
 async function main() {
     await fs.mkdir(path.dirname(DATABASE_PATH), { recursive: true });

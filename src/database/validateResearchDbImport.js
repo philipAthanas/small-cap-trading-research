@@ -1,6 +1,7 @@
 import { DuckDBInstance } from "@duckdb/node-api";
+import { config } from "../config.js";
 
-const DATABASE_PATH = "data/research.duckdb";
+const DATABASE_PATH = config.storage.databasePath;
 
 const TABLES = [
     {

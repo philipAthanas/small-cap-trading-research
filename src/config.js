@@ -1,21 +1,24 @@
 export const config = {
     research: {
         dataMode: "HISTORICAL_RESEARCH_SNAPSHOT",
-        researchPeriod: "2021_Q4",
-        periodStart: "2021-10-01",
-        periodEnd: "2021-12-31",
-        earningsWindowStart: "2022-01-01",
-        earningsWindowEnd: "2022-03-31",
-        screeningDate: "2021-12-31",
+        universeSegment: "MID_CAP",
+        researchObjective: "MID_CAP_EARNINGS_COMPARISON",
+
+        researchPeriod: "2025_Q4",
+        periodStart: "2025-10-01",
+        periodEnd: "2025-12-31",
+        earningsWindowStart: "2026-01-01",
+        earningsWindowEnd: "2026-03-31",
+        screeningDate: "2025-12-31",
         screeningDateMode: "EVENT_RELATIVE",
         screeningDateOffsetTradingDays: -20,
-        measurementCutoffDate: "2022-04-29",
+        measurementCutoffDate: "2026-04-29",
         measurementCutoffMode: "EARNINGS_WINDOW_END_PLUS_20_US_TRADING_DAYS",
     },
 
     universe: {
         source: "FMP_COMPANY_SCREENER",
-        outputPath: "output/universe_candidates.json",
+        outputPath: "output/mid_cap/universe_candidates.json",
 
         limit: 200,
 
@@ -24,39 +27,27 @@ export const config = {
 
         marketCapBands: [
             {
-                name: "MCAP_2000M_1500M",
-                marketCapMin: 1_500_000_000,
-                marketCapMax: 2_000_000_000,
+                name: "MCAP_10000M_7500M",
+                marketCapMin: 7_500_000_000,
+                marketCapMax: 10_000_000_000,
                 limit: 1000,
             },
             {
-                name: "MCAP_1500M_1000M",
-                marketCapMin: 1_000_000_000,
-                marketCapMax: 1_500_000_000,
+                name: "MCAP_7500M_5000M",
+                marketCapMin: 5_000_000_000,
+                marketCapMax: 7_500_000_000,
                 limit: 1000,
             },
             {
-                name: "MCAP_1000M_700M",
-                marketCapMin: 700_000_000,
-                marketCapMax: 1_000_000_000,
+                name: "MCAP_5000M_3500M",
+                marketCapMin: 3_500_000_000,
+                marketCapMax: 5_000_000_000,
                 limit: 1000,
             },
             {
-                name: "MCAP_700M_500M",
-                marketCapMin: 500_000_000,
-                marketCapMax: 700_000_000,
-                limit: 1000,
-            },
-            {
-                name: "MCAP_500M_400M",
-                marketCapMin: 400_000_000,
-                marketCapMax: 500_000_000,
-                limit: 1000,
-            },
-            {
-                name: "MCAP_400M_300M",
-                marketCapMin: 300_000_000,
-                marketCapMax: 400_000_000,
+                name: "MCAP_3500M_2000M",
+                marketCapMin: 2_000_000_000,
+                marketCapMax: 3_500_000_000,
                 limit: 1000,
             },
         ],
@@ -65,8 +56,8 @@ export const config = {
     screening: {
         minimumPrice: 2,
         minimumAvgDailyDollarVolume: 5000000,
-        minimumMarketCap: 300000000,
-        maximumMarketCap: 2000000000,
+        minimumMarketCap: 2_000_000_000,
+        maximumMarketCap: 10_000_000_000,
     },
 
     earningsApi: {
@@ -76,8 +67,19 @@ export const config = {
     },
 
     excel: {
-        outputPath: "output/small_cap_v26_written.xlsx",
+        outputPath: "output/mid_cap/mid_cap_v01_written.xlsx",
+        controlFilePrefix: "mid-caps",
     },
+
+    storage: {
+        databasePath: "data/research_mid_caps.duckdb",
+        researchRunsRoot: "data/research_runs_mid_caps",
+    },
+    // const DATABASE_PATH = "data/research.duckdb";
+    // const DATABASE_PATH = "data/research_mid_caps.duckdb";
+    // const RESEARCH_RUNS_ROOT = "data/research_runs";
+    // const RESEARCH_RUNS_ROOT = "data/research_runs_mid_caps";
+
     apiGovernance: {
         enabled: true,
 
