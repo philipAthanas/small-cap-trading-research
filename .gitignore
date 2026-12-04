@@ -1,4 +1,11 @@
+# Dependencies
 node_modules/
+
+# Credentials
 .env
+.env.*
+!.env.example
 
-
+# Research data and generated files
+/data/
+/output/
